@@ -98,3 +98,11 @@
 .season-sources { padding-inline-start:18px; }
 .season-sources li { margin-block:8px; }
 @media(max-width:540px) { .teacher-shortcut > a { display:flex; width:fit-content; margin-inline-start:0; } }
+
+.job-keyword {display:grid; gap:6px; max-width:34rem; margin-block-end:16px; font-weight:600;}
+.job-keyword input {width:100%; min-height:42px; padding:8px 12px; font:inherit; font-weight:400; color:var(--ink); border:1px solid #b9c8b8; border-radius:10px; background:white;}
+.nj-portals {margin:12px 0 20px; padding:12px 16px; border:1px solid var(--line); border-radius:12px;}
+.nj-portals summary {cursor:pointer; font-weight:650; color:var(--forest);}
+.nj-portals p, .nj-portals li span {font-size:14px; color:#506153; line-height:1.6;}
+.nj-portals ul {list-style:none; padding:0; display:grid; gap:12px 22px; grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));}
+.nj-portals li {display:grid; gap:3px; align-content:start; border-top:1px solid var(--line); padding-top:8px;}

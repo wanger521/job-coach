@@ -821,8 +821,18 @@ root.addEventListener("change", (ev) => {
       .dispatchEvent(new Event("input", { bubbles: true }));
   }
 });
+root.addEventListener("submit", (ev) => {
+  if (ev.target.id === "job-filters") {
+    ev.preventDefault();
+    updateJobs(ev.target);
+  }
+});
 root.addEventListener("input", (ev) => {
   const el = ev.target;
+  if (el.name === "job-query" && !ev.isComposing) {
+    updateJobs(el.form);
+    return;
+  }
   if (el.id === "city-query") {
     cityQuery = el.value;
     updateCityResults();

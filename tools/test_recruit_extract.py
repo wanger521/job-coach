@@ -420,5 +420,23 @@ class RereadTests(unittest.TestCase):
                              ('unknown', 'stale', False, ''))
 
 
+class CoverageTests(unittest.TestCase):
+    def test_literal_attachment_links_stay_in_scope(self):
+        table = updater.PositionTables(BASE, {'school.example'})
+        table.feed("""<script>document.write('<a href="school.xlsx">岗位信息表（一）.xlsx</a><BR/><a href="https://other.example/b.xlsx">岗位表</a>');</script>""")
+        self.assertEqual(table.tables, [{'title': '岗位信息表（一）.xlsx', 'url': 'https://school.example/list/school.xlsx'}])
+
+    def test_only_complete_employer_lists_can_delist_jobs(self):
+        module = updater.check_board.__module__
+        data = dict(SOURCE, adapter='lever', apiUrl=BASE, employer='单位', locations=['Nanjing'], postingHost='school.example', postingPath='/info/')
+        original = {'url': URL, 'title': '岗位', 'activeListing': True}
+        for response, expected in [([], 'empty'), ([{}], 'failed')]:
+            with patch(module + '.read_json', return_value=response):
+                items, status = updater.check_board(None, data, [original], {}, 10, CHECKED)
+                self.assertEqual(status['status'], expected)
+                self.assertFalse(items[0]['activeListing'])
+                self.assertEqual(bool(items[0].get('delisted')), expected == 'empty')
+
+
 if __name__ == '__main__':
     unittest.main()

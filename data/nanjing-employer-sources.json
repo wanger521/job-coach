@@ -1,0 +1,65 @@
+[
+  {
+    "id": "nj-employer-anpe",
+    "name": "优倍电气（南京）",
+    "city": "",
+    "kind": "企业直招",
+    "url": "https://www.anpe.cn/join/join.html",
+    "include": [
+      "工作地点：南京"
+    ],
+    "detailPattern": "^/join/detail/[0-9]+\\.html$"
+  },
+  {
+    "id": "nj-employer-bus",
+    "name": "南京公共交通（集团）有限公司",
+    "city": "南京",
+    "kind": "国企集团招聘",
+    "url": "https://www.njgongjiao.com/zpqs",
+    "include": [
+      "招聘"
+    ],
+    "detailPattern": "^/zpqs/[0-9]+$"
+  },
+  {
+    "id": "nj-employer-wjw",
+    "name": "南京市卫生健康委员会所属事业单位",
+    "city": "南京",
+    "kind": "卫健部门招聘",
+    "url": "https://wjw.nanjing.gov.cn/",
+    "include": [
+      "公开招聘高层次人才公告",
+      "公开招聘工作人员公告",
+      "公开招聘卫技人员公告"
+    ],
+    "detailPattern": "^/njswshjhsywyh/[0-9]{6}/t[0-9]{8}_[0-9]+\\.html$"
+  },
+  {
+    "id": "nj-employer-niaot",
+    "name": "中国科学院南京天文光学技术研究所",
+    "city": "",
+    "kind": "科研院所官网",
+    "url": "https://niaot.cas.cn/xwzx/tzgg_185187/",
+    "include": [
+      "招聘公告",
+      "招聘启事",
+      "招聘劳务派遣人员公告"
+    ],
+    "detailPattern": "^/xwzx/tzgg_185187/[0-9]{6}/t[0-9]{8}_[0-9]+\\.html$"
+  },
+  {
+    "id": "nj-employer-market",
+    "name": "南京市人力资源和社会保障局 · 市市场监管局所属单位招聘",
+    "city": "南京",
+    "kind": "政府招聘公告",
+    "url": "https://rsj.nanjing.gov.cn/",
+    "include": [
+      "市场监督管理局所属事业单位",
+      "市场监督管理局所属南京市"
+    ],
+    "detailPattern": "^/njsrlzyhshbzj/[0-9]{6}/t[0-9]{8}_[0-9]+\\.html$",
+    "localEmployerPrefixes": [
+      "南京市市场监督管理局所属"
+    ]
+  }
+]

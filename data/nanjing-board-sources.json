@@ -1,0 +1,12 @@
+[
+  {
+    "id": "nj-genscript-board", "city": "南京", "kind": "企业直招", "name": "金斯瑞 · 南京岗位", "employer": "金斯瑞 GenScript",
+    "adapter": "greenhouse", "url": "https://job-boards.greenhouse.io/genscript", "apiUrl": "https://boards-api.greenhouse.io/v1/boards/genscript/jobs",
+    "allowedHosts": ["boards-api.greenhouse.io"], "locations": ["Nanjing, Jiangsu, China"], "postingHost": "job-boards.greenhouse.io", "postingPath": "/genscript/jobs/"
+  },
+  {
+    "id": "nj-cargo-partner-board", "city": "南京", "kind": "企业直招", "name": "cargo-partner · 南京岗位", "employer": "cargo-partner",
+    "adapter": "lever", "url": "https://jobs.lever.co/cargo-partner?location=Nanjing%2C%20Jiangsu", "apiUrl": "https://api.lever.co/v0/postings/cargo-partner?mode=json&limit=100&location=Nanjing%2C%20Jiangsu",
+    "allowedHosts": ["api.lever.co"], "locations": ["Nanjing, Jiangsu"], "postingHost": "jobs.lever.co", "postingPath": "/cargo-partner/"
+  }
+]

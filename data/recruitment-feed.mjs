@@ -1,171 +1,19 @@
 export const recruitmentFeed = {
-  "updatedAt": "2026-11-30T16:46:04+08:00",
+  "updatedAt": "2026-12-01T17:07:28+08:00",
   "sources": [
-    {
-      "id": "nj-city-edu",
-      "name": "南京市教育局 · 教师招聘",
-      "city": "南京",
-      "kind": "教育部门",
-      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/",
-      "status": "ok",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-30T16:46:04+08:00",
-      "discovered": 1,
-      "verified": 1,
-      "added": 0,
-      "errors": []
-    },
-    {
-      "id": "nj-nsfz-jiangning",
-      "name": "南京师范大学附属中学江宁分校 · 招聘信息",
-      "city": "南京",
-      "kind": "学校官网",
-      "url": "https://www.nsfz.cn/index/articlelists/lists/pid/25/article_cate_id/57.html",
-      "status": "failed",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-23T13:04:44+08:00",
-      "discovered": 0,
-      "verified": 0,
-      "added": 0,
-      "errors": [
-        "<urlopen error timed out>"
-      ]
-    },
-    {
-      "id": "nj-nfls",
-      "name": "南京外国语学校 · 通知公告",
-      "city": "南京",
-      "kind": "学校官网",
-      "url": "https://www.nfls.com.cn/164/list.htm",
-      "status": "ok",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-30T16:46:04+08:00",
-      "discovered": 4,
-      "verified": 5,
-      "added": 0,
-      "errors": []
-    },
-    {
-      "id": "nj-no1-middle",
-      "name": "南京市第一中学 · 教职工招聘",
-      "city": "南京",
-      "kind": "学校官网",
-      "url": "https://www.njyz.net/zszp/jzgzp",
-      "status": "ok",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-30T16:46:04+08:00",
-      "discovered": 4,
-      "verified": 4,
-      "added": 0,
-      "errors": []
-    },
-    {
-      "id": "nj-njupt",
-      "name": "南京邮电大学 · 校外招聘",
-      "city": "南京",
-      "kind": "学校官网",
-      "url": "https://rsc.njupt.edu.cn/587/list.htm",
-      "status": "failed",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-29T15:45:34+08:00",
-      "discovered": 0,
-      "verified": 0,
-      "added": 0,
-      "errors": [
-        "<urlopen error [Errno 101] Network is unreachable>"
-      ]
-    },
-    {
-      "id": "nj-njou",
-      "name": "南京城市职业学院（南京开放大学） · 学校通知",
-      "city": "南京",
-      "kind": "学校官网",
-      "url": "https://www.njou.edu.cn/5809/list.htm",
-      "status": "failed",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-29T15:45:34+08:00",
-      "discovered": 0,
-      "verified": 0,
-      "added": 0,
-      "errors": [
-        "<urlopen error [Errno 101] Network is unreachable>"
-      ]
-    },
-    {
-      "id": "nj-niit",
-      "name": "南京工业职业技术大学 · 招聘需求",
-      "city": "南京",
-      "kind": "学校官网",
-      "url": "https://www.niit.edu.cn/11/list.htm",
-      "status": "ok",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-30T16:46:04+08:00",
-      "discovered": 7,
-      "verified": 7,
-      "added": 0,
-      "errors": []
-    },
-    {
-      "id": "nj-cpu",
-      "name": "中国药科大学人事处 · 招聘信息",
-      "city": "南京",
-      "kind": "学校官网",
-      "url": "https://rsc.cpu.edu.cn/4821/list.htm",
-      "status": "failed",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-29T15:45:34+08:00",
-      "discovered": 0,
-      "verified": 0,
-      "added": 0,
-      "errors": [
-        "<urlopen error [Errno 101] Network is unreachable>"
-      ]
-    },
-    {
-      "id": "nj-jmi",
-      "name": "江苏海事职业技术学院 · 长期招聘",
-      "city": "南京",
-      "kind": "学校官网",
-      "url": "https://www.jmi.edu.cn/zqzp/list.htm",
-      "status": "ok",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-30T16:46:04+08:00",
-      "discovered": 3,
-      "verified": 3,
-      "added": 0,
-      "errors": []
-    },
-    {
-      "id": "nj-nju-faculty-list",
-      "name": "南京大学人才招聘网 · 专任教师岗位列表",
-      "city": "南京",
-      "kind": "学校官网",
-      "url": "https://rczp.nju.edu.cn/zrjs/zrjsgwlb/index.html",
-      "status": "failed",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-29T15:45:34+08:00",
-      "discovered": 0,
-      "verified": 0,
-      "added": 0,
-      "errors": [
-        "<urlopen error [Errno 101] Network is unreachable>"
-      ]
-    },
     {
       "id": "general-sicau-employment",
       "name": "四川农业大学研究生院就业信息",
       "city": "",
       "kind": "高校就业信息",
       "url": "https://yan.sicau.edu.cn/jygz/jyxx.htm",
-      "status": "failed",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-29T15:45:34+08:00",
-      "discovered": 0,
-      "verified": 0,
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 8,
+      "verified": 13,
       "added": 0,
-      "errors": [
-        "<urlopen error [Errno 101] Network is unreachable>"
-      ]
+      "errors": []
     },
     {
       "id": "general-chengdu-xingcheng",
@@ -173,15 +21,13 @@ export const recruitmentFeed = {
       "city": "",
       "kind": "国企集团招聘",
       "url": "https://www.cdxctz.com/rczphome.aspx?t=69&commpany=%E5%85%A8%E9%83%A8&type=%E6%8B%9B%E8%81%98%E5%85%AC%E5%91%8A",
-      "status": "failed",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-23T13:04:44+08:00",
-      "discovered": 0,
-      "verified": 0,
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 10,
+      "verified": 16,
       "added": 0,
-      "errors": [
-        "<urlopen error timed out>"
-      ]
+      "errors": []
     },
     {
       "id": "general-nanjing-palaeontology",
@@ -190,8 +36,8 @@ export const recruitmentFeed = {
       "kind": "科研院所官网",
       "url": "https://nigpas.cas.cn/yjdw/cyyc/zpgg/",
       "status": "ok",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-30T16:46:04+08:00",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
       "discovered": 6,
       "verified": 6,
       "added": 0,
@@ -204,10 +50,10 @@ export const recruitmentFeed = {
       "kind": "科研院所官网",
       "url": "https://niglas.cas.cn/yjdw_164152/rczp/",
       "status": "partial",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-30T16:46:04+08:00",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
       "discovered": 13,
-      "verified": 9,
+      "verified": 13,
       "added": 0,
       "errors": [
         "HTTP 404 · https://niglas.cas.cn/yjdw_164152/rczp/202610/t20261030_8300597.html"
@@ -219,15 +65,13 @@ export const recruitmentFeed = {
       "city": "",
       "kind": "银行官网",
       "url": "https://www.boc.cn/aboutboc/bi4/index.html",
-      "status": "failed",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-29T15:45:34+08:00",
-      "discovered": 0,
-      "verified": 0,
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 13,
+      "verified": 13,
       "added": 0,
-      "errors": [
-        "<urlopen error [Errno 101] Network is unreachable>"
-      ]
+      "errors": []
     },
     {
       "id": "general-chengdu-mountain",
@@ -236,10 +80,388 @@ export const recruitmentFeed = {
       "kind": "科研院所官网",
       "url": "https://imde.cas.cn/rczp/",
       "status": "ok",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-30T16:46:04+08:00",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
       "discovered": 6,
       "verified": 5,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-genscript-board",
+      "name": "金斯瑞 · 南京岗位",
+      "city": "南京",
+      "kind": "企业直招",
+      "url": "https://job-boards.greenhouse.io/genscript",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 3,
+      "verified": 3,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-cargo-partner-board",
+      "name": "cargo-partner · 南京岗位",
+      "city": "南京",
+      "kind": "企业直招",
+      "url": "https://jobs.lever.co/cargo-partner?location=Nanjing%2C%20Jiangsu",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 1,
+      "verified": 1,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-employer-anpe",
+      "name": "优倍电气（南京）",
+      "city": "",
+      "kind": "企业直招",
+      "url": "https://www.anpe.cn/join/join.html",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 5,
+      "verified": 5,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-employer-bus",
+      "name": "南京公共交通（集团）有限公司",
+      "city": "南京",
+      "kind": "国企集团招聘",
+      "url": "https://www.njgongjiao.com/zpqs",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 3,
+      "verified": 3,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-employer-wjw",
+      "name": "南京市卫生健康委员会所属事业单位",
+      "city": "南京",
+      "kind": "卫健部门招聘",
+      "url": "https://wjw.nanjing.gov.cn/",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 1,
+      "verified": 1,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-employer-niaot",
+      "name": "中国科学院南京天文光学技术研究所",
+      "city": "",
+      "kind": "科研院所官网",
+      "url": "https://niaot.cas.cn/xwzx/tzgg_185187/",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 5,
+      "verified": 5,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-employer-market",
+      "name": "南京市人力资源和社会保障局 · 市市场监管局所属单位招聘",
+      "city": "南京",
+      "kind": "政府招聘公告",
+      "url": "https://rsj.nanjing.gov.cn/",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 2,
+      "verified": 2,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-market-hecingp-social",
+      "name": "南京合信自动化有限公司 · 社会招聘",
+      "city": "",
+      "kind": "企业官网",
+      "url": "https://www.hecingp.com/job_1/2.html",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 8,
+      "verified": 8,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-city-edu",
+      "name": "南京市教育局 · 教师招聘",
+      "city": "南京",
+      "kind": "教育部门",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 15,
+      "verified": 15,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-city-rsj",
+      "name": "南京市人力资源和社会保障局 · 事业单位招聘（公示公告）",
+      "city": "南京",
+      "kind": "公共招聘",
+      "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/214/228/index_17435.html",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 2,
+      "verified": 2,
+      "added": 2,
+      "errors": []
+    },
+    {
+      "id": "nj-city-health",
+      "name": "南京市卫生健康委员会 · 所属事业单位招聘",
+      "city": "南京",
+      "kind": "公共招聘",
+      "url": "https://wjw.nanjing.gov.cn/njswshjhsywyh/214/228/index_17489.html",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 3,
+      "verified": 3,
+      "added": 1,
+      "errors": []
+    },
+    {
+      "id": "nj-jiangbei-public",
+      "name": "南京江北新区管委会、浦口区人民政府 · 通知公告",
+      "city": "南京",
+      "kind": "公共招聘",
+      "url": "https://njna.nanjing.gov.cn/xwzx/tzgg/",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 2,
+      "verified": 2,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-xuanwu-public",
+      "name": "南京市玄武区人民政府 · 公示公告",
+      "city": "南京",
+      "kind": "公共招聘",
+      "url": "http://www.xwzf.gov.cn/xwqrmzf/214/228/index_17974.html",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 1,
+      "verified": 1,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-qinhuai-public",
+      "name": "南京市秦淮区人民政府 · 公示公告",
+      "city": "南京",
+      "kind": "公共招聘",
+      "url": "http://www.njqh.gov.cn/qhqrmzf/214/228/index_17662.html",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 1,
+      "verified": 1,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-luhe-public",
+      "name": "南京市六合区人民政府 · 公示公告与人事信息",
+      "city": "南京",
+      "kind": "公共招聘",
+      "url": "http://www.njlh.gov.cn/lhqrmzf/214/228/index_17537.html",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 3,
+      "verified": 3,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-lishui-public",
+      "name": "南京市溧水区人民政府 · 招聘信息",
+      "city": "南京",
+      "kind": "公共招聘",
+      "url": "http://www.njls.gov.cn/lsqrmzf/214/252/259/index_17658.html?tp=GROUPCAT",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 5,
+      "verified": 5,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-yuhuatai-public",
+      "name": "南京市雨花台区人民政府 · 网上公示",
+      "city": "南京",
+      "kind": "公共招聘",
+      "url": "https://www.njyh.gov.cn/ywdt/wsgs/",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 8,
+      "verified": 3,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-jiangning-public",
+      "name": "南京市江宁区人民政府 · 通知公告",
+      "city": "南京",
+      "kind": "公共招聘",
+      "url": "http://www.jiangning.gov.cn/xwzx/tzgg/",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 2,
+      "verified": 2,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-nsfz-jiangning",
+      "name": "南京师范大学附属中学江宁分校 · 招聘信息",
+      "city": "南京",
+      "kind": "学校官网",
+      "url": "https://www.nsfz.cn/index/articlelists/lists/pid/25/article_cate_id/57.html",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 15,
+      "verified": 15,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-nfls",
+      "name": "南京外国语学校 · 通知公告",
+      "city": "南京",
+      "kind": "学校官网",
+      "url": "https://www.nfls.com.cn/164/list.htm",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 4,
+      "verified": 5,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-no1-middle",
+      "name": "南京市第一中学 · 教职工招聘",
+      "city": "南京",
+      "kind": "学校官网",
+      "url": "https://www.njyz.net/zszp/jzgzp",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 4,
+      "verified": 4,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-njupt",
+      "name": "南京邮电大学 · 校外招聘",
+      "city": "南京",
+      "kind": "学校官网",
+      "url": "https://rsc.njupt.edu.cn/587/list.htm",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 14,
+      "verified": 14,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-njou",
+      "name": "南京城市职业学院（南京开放大学） · 学校通知",
+      "city": "南京",
+      "kind": "学校官网",
+      "url": "https://www.njou.edu.cn/5809/list.htm",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 4,
+      "verified": 4,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-niit",
+      "name": "南京工业职业技术大学 · 招聘需求",
+      "city": "南京",
+      "kind": "学校官网",
+      "url": "https://www.niit.edu.cn/11/list.htm",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 7,
+      "verified": 7,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-cpu",
+      "name": "中国药科大学人事处 · 招聘信息",
+      "city": "南京",
+      "kind": "学校官网",
+      "url": "https://rsc.cpu.edu.cn/4821/list.htm",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 14,
+      "verified": 16,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-jmi",
+      "name": "江苏海事职业技术学院 · 长期招聘",
+      "city": "南京",
+      "kind": "学校官网",
+      "url": "https://www.jmi.edu.cn/zqzp/list.htm",
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 3,
+      "verified": 3,
+      "added": 0,
+      "errors": []
+    },
+    {
+      "id": "nj-nju-faculty-list",
+      "name": "南京大学人才招聘网 · 专任教师岗位列表",
+      "city": "南京",
+      "kind": "学校官网",
+      "url": "https://rczp.nju.edu.cn/zrjs/zrjsgwlb/index.html",
+      "status": "empty",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 0,
+      "verified": 0,
       "added": 0,
       "errors": []
     },
@@ -250,8 +472,8 @@ export const recruitmentFeed = {
       "kind": "学校官网",
       "url": "https://www.hankaiedu.com/%E6%95%99%E5%B8%88%E6%8B%9B%E8%81%98/",
       "status": "ok",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-30T16:46:04+08:00",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
       "discovered": 1,
       "verified": 1,
       "added": 0,
@@ -263,15 +485,13 @@ export const recruitmentFeed = {
       "city": "南京",
       "kind": "学校官网",
       "url": "https://rczp.nju.edu.cn/zrjs/zrjsgwlb/20261027/i427499.html",
-      "status": "failed",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-29T15:45:34+08:00",
-      "discovered": 0,
-      "verified": 0,
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 1,
+      "verified": 1,
       "added": 0,
-      "errors": [
-        "<urlopen error [Errno 101] Network is unreachable>"
-      ]
+      "errors": []
     },
     {
       "id": "nj-nis-2027-design",
@@ -280,8 +500,8 @@ export const recruitmentFeed = {
       "kind": "学校官网",
       "url": "https://www.nischina.org/join-our-school/careers/vacancies",
       "status": "ok",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-30T16:46:04+08:00",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
       "discovered": 1,
       "verified": 1,
       "added": 0,
@@ -293,15 +513,13 @@ export const recruitmentFeed = {
       "city": "南京",
       "kind": "学校官网",
       "url": "https://rczp.nju.edu.cn/zrjs/zrjsgwlb/20261118/i432483.html",
-      "status": "failed",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-29T15:45:34+08:00",
-      "discovered": 0,
-      "verified": 0,
+      "status": "ok",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-12-01T17:07:28+08:00",
+      "discovered": 1,
+      "verified": 1,
       "added": 0,
-      "errors": [
-        "<urlopen error [Errno 101] Network is unreachable>"
-      ]
+      "errors": []
     },
     {
       "id": "nj-njtech-post22",
@@ -310,8 +528,8 @@ export const recruitmentFeed = {
       "kind": "主管部门",
       "url": "https://jshrss.jiangsu.gov.cn/art/2026/4/20/art_57210_11759874.html",
       "status": "failed",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "lastSuccess": "2026-11-24T18:09:43+08:00",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
+      "lastSuccess": "2026-11-24T08:30:02+08:00",
       "discovered": 0,
       "verified": 0,
       "added": 0,
@@ -321,6 +539,56 @@ export const recruitmentFeed = {
     }
   ],
   "notices": [
+    {
+      "id": "notice-2d5d0e05ffa7418d100d",
+      "title": "南京市市场监督管理局所属事业单位2026年12月公开招聘工作人员公告",
+      "employer": "南京市人力资源和社会保障局",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "| | > 索 引 号： 555506312/2026-69762 信息分类： 劳动、人事 / 公示公告 / 公告 发布机构： 南京市人力资源和社会保障局 生成日期： 生效日期： 废止日期： 信息名称： 文 号： 关 键 词： 公示公告 内容概览： 在线链接地址： 文件下载： 宁事招公告(R)﹝2026﹞23号 根据《江苏省事业单位公开招聘人员办法》（苏办发﹝2020﹞9号）等规定，为更好地选拔优秀人才，优化人员结构，南京市市场监督管理局下属事业单位面向社会公开招聘6名编制…",
+      "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/t20261201_6052767.html",
+      "published": "2026-12-01",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-employer-market",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "附件1：南京市市场监督管理局所属事业单位2026年12月公开招聘工作人员岗位信息表.xls南京市市场监督管理局所属事业单位2026年12月公开招聘工作人员岗位信息表",
+          "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/P020261201422978337251.xls"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-ea3002517bfd4c852255",
+      "title": "南京市市场监督管理局所属南京市锅炉压力容器检验研究院2026年公开招聘高层次人才公告",
+      "employer": "南京市人力资源和社会保障局",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "| | > 索 引 号： 555506312/2026-69761 信息分类： 劳动、人事 / 公示公告 / 公告 发布机构： 南京市人力资源和社会保障局 生成日期： 生效日期： 废止日期： 信息名称： 文 号： 关 键 词： 公示公告 内容概览： 在线链接地址： 文件下载： 宁事招公告（R）〔2026〕22号 根据《江苏省事业单位公开招聘人员办法》（苏办发﹝2020﹞9号）精神，为更好地选拔优秀适岗人才，优化事业单位人员结构，南京市市场监督管理局所属南京市锅炉压力容器检验…",
+      "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/t20261201_6052766.html",
+      "published": "2026-12-01",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-employer-market",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "附件1：南京市市场管理局所属南京市锅炉压力容器检验研究院2026年公开招聘高层次人才岗位信息表.xls南京市市场监督管理局所属南京市锅炉压力容器检验研究院2026年公开招聘高层次人才岗位信息表",
+          "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/P020261201421382209621.xls"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
     {
       "id": "notice-9f1db6a12ab4bedcf3f9",
       "title": "中国药科大学体育部专任教师招聘启事",
@@ -335,11 +603,60 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-28",
+      "checked": "2026-12-01",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-11-28T16:10:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:05:26+08:00"
+    },
+    {
+      "id": "notice-5fd4b81375ad4d365a66",
+      "title": "南京市玄武区教育局所属学校2026年11月公开招聘教师公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "网站支持IPv6 | > 索 引 号： 012965803/2026-69002 主题分类： 科技、教育 组配分类： 公示公告 体裁分类： 公告 发布机构： 玄武区教育局 生成日期： 生效日期： 废止日期： 信息名称： 文 号： 玄事招公告（R）﹝2026﹞3号 关 键 词： 招聘;报名;南京市;玄武区;教育局 内容概览： 在线链接地址： 文件下载： 根据教育事业发展和教师队伍建设需要，按照国家和省有关公开招聘事业单位工作人员规定，南京市玄武区教育局所属学校面向社会公开招聘…",
+      "url": "http://www.xwzf.gov.cn/xwqrmzf/202611/t20261126_6049832.html",
+      "published": "2026-11-26",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-xuanwu-public",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "附件1：南京市玄武区教育局所属学校2026年11月公开招聘教师岗位信息表.xlsx",
+          "url": "http://www.xwzf.gov.cn/xwqrmzf/202611/P020261126603817854970.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-fb109de6a5f1caad9f36",
+      "title": "南京江北新区教育局所属事业单位2026年11月公开招聘教师公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "> > 】【 】【 】 浏览量：显示稿件总访问量 宁新区事招公告（R）〔2026〕10号 南京江北新区是第十三个国家级新区、中国（江苏）自由贸易试验区南京片区。为更好地选拔优秀教育人才，优化师资结构，促进教师队伍高质量发展，根据《江苏省事业单位公开招聘人员办法》（苏办发〔2020〕9号）等精神，南京江北新区教育局所属事业单位面向社会公开招聘编制内30名教师，现就有关事项公告如下。 一、招聘岗位 本次招聘相关信息在南京江北新区管理委员会 南京市浦口区人民政府网（http://…",
+      "url": "https://njna.nanjing.gov.cn/xwzx/tzgg/202611/t20261125_6048334.html",
+      "published": "2026-11-25",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-jiangbei-public",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "附件1：南京江北新区教育局所属事业单位2026年11月公开招聘教师岗位信息表.xlsx",
+          "url": "https://njna.nanjing.gov.cn/xwzx/tzgg/202611/P020261125526939859893.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-c2a6be1f56196abe0bea",
@@ -355,11 +672,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-74b723f7cd01b8676536",
@@ -371,15 +687,41 @@ export const recruitmentFeed = {
       "url": "https://rsc.cpu.edu.cn/c9/8a/c4821a248202/page.htm",
       "published": "2026-11-24",
       "applicationStart": "",
-      "deadline": "",
+      "deadline": "2026-12-02",
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-fbaa2832938ced948a13",
+      "title": "南京江北新区管理委员会卫生健康局所属部分事业单位2026年11月公开招聘高层次人才公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "> > 】【 】【 】 浏览量：显示稿件总访问量 宁新区事招公告（R）〔2026〕9号 为更好选拔优秀人才，充实事业单位人才队伍，优化人才结构，根据《江苏省事业单位公开招聘人员办法》（苏办发〔2020〕9号）等规定，南京江北新区管理委员会卫生健康局所属3家事业单位面向社会公开招聘4名编制内高层次人才。现就有关事项公告如下： 一、招聘岗位 本次招聘相关信息在南京江北新区管理委员会网（http://njna.nanjing.gov.cn/）发布，具体招聘岗位、数量、资格条件等详…",
+      "url": "https://njna.nanjing.gov.cn/xwzx/tzgg/202611/t20261124_6047442.html",
+      "published": "2026-11-24",
+      "applicationStart": "2026-11-30",
+      "deadline": "2026-12-04",
+      "windowVerified": true,
+      "applicationStartTime": "08:00",
+      "deadlineTime": "12:00",
+      "applicationStatus": "open",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-jiangbei-public",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "附件：1.南京江北新区管理委员会卫生健康局所属部分事业单位2026年11月公开招聘高层次人才岗位信息表.xlsx",
+          "url": "https://njna.nanjing.gov.cn/xwzx/tzgg/202611/P020261124551295485806.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-5f56bcdad772025be2e5",
@@ -396,10 +738,10 @@ export const recruitmentFeed = {
       "conditionalVacancy": true,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "general-nanjing-palaeontology",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-6280bb62cae9b7129138",
@@ -411,15 +753,14 @@ export const recruitmentFeed = {
       "url": "https://rsc.cpu.edu.cn/c9/1e/c4821a248094/page.htm",
       "published": "2026-11-20",
       "applicationStart": "",
-      "deadline": "",
+      "deadline": "2026-12-10",
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-25af0408d90e3038b1ac",
@@ -435,11 +776,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-a909b01425073bc59d06",
@@ -450,16 +790,15 @@ export const recruitmentFeed = {
       "requirement": "因学校发展需要，现面向社会公开招聘高中政治短期代课教师1名。 应聘要求： 1. 本科及以上学历，相关专业毕业。 2. 持有高中政治教师资格证书，有高中政治教学工作经历优先。 3. 拥有教育情怀，热爱教育事业，认同学校价值理念。 4. 身体健康，师德优秀；性格阳光，仪表端庄，亲和力强。 5. 可接受已退休教师。 6. 代课时间；近期至高二学测结束 应聘方式： 请您将个人简历及相关材料发送至邮箱：nsfzzp@nsfz.cn，邮件标题为：姓名+应聘高中政治代课教师。 或直接扫码…",
       "url": "https://www.nsfz.cn/index/articlelists/details/pid/25/article_cate_id/57/article_id/10004945.html",
       "published": "2026-11-18",
-      "deadline": "",
-      "closed": false,
-      "checked": "2026-11-23",
-      "sourceId": "nj-nsfz-jiangning",
-      "recordType": "notice",
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
       "applicationStart": "",
+      "deadline": "",
       "windowVerified": false,
       "applicationStatus": "unknown",
-      "availability": "stale"
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-nsfz-jiangning",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-530be94c26118ffb0735",
@@ -476,11 +815,10 @@ export const recruitmentFeed = {
       "conditionalVacancy": true,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-nju-2027-ai",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-935689f6bc1fda3440e4",
@@ -491,12 +829,12 @@ export const recruitmentFeed = {
       "requirement": "为更好地选拔优秀人才，充实人员队伍，优化人员结构，南京邮电大学现面向社会公开招聘工作人员，有关事项公告如下： 一、应聘基本条件 1.拥护党的路线、方针、政策，热爱祖国，热爱教育事业，遵纪守法，具有良好的思想政治素质。 2.有较强的事业心和责任感，有良好的职业道德，能够吃苦耐劳，具有团队合作精神，身心健康，工作细致，注重效率。 3.应聘人员须有国家认可的学历及相应学位，且与所需专业相对应；应届毕业生应于2026年8月31日前取得相应学历学位。 4.应聘人员年龄不超过35周岁，…",
       "url": "https://rsc.njupt.edu.cn/2026/1117/c587a311819/page.htm",
       "published": "2026-11-17",
-      "applicationStart": "",
-      "deadline": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
+      "applicationStart": "2026-11-17",
+      "deadline": "2026-12-01",
+      "windowVerified": true,
+      "applicationStatus": "open",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -505,8 +843,26 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/6b/ce/88d405fc4ea49612d0c49151551c/54cb5135-2b75-4ad7-97d4-aabb77ce69f0.xlsx"
         }
       ],
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-271e7e1d17a922a52f8d",
+      "title": "六合区人民法院2026年公开招聘聘用制司法警务辅助人员公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "网站支持IPv6 欢迎访问六合区人民政府网站！ | | | 南京市六合区人民政府 www.njlh.gov.cn 检索 > 索 引 号： 742397932/2026-67401 主题分类： 综合政务 组配分类： 公示公告 体裁分类： 公告 发布机构： 六合区人民法院 生成日期： 生效日期： 废止日期： 信息名称： 文 号： 关 键 词： 招聘;聘用;六合区;人民法院 内容概览： 在线链接地址： 文件下载： 根据工作需要，南京市六合区人民法院现面向社会公开招聘聘用制司法警务…",
+      "url": "http://www.njlh.gov.cn/lhqrmzf/202611/t20261117_6041946.html",
+      "published": "2026-11-17",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-luhe-public",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-1ab800328149dd3ad292",
@@ -522,11 +878,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-njou",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-9fefbd808f3a4abf410e",
@@ -541,12 +896,12 @@ export const recruitmentFeed = {
       "deadline": "2026-11-30",
       "windowVerified": false,
       "deadlineTime": "17:00",
-      "applicationStatus": "unknown",
-      "closed": false,
-      "checked": "2026-11-30",
+      "applicationStatus": "closed",
+      "closed": true,
+      "checked": "2026-12-01",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-e468bdef73538189c55b",
@@ -557,16 +912,15 @@ export const recruitmentFeed = {
       "requirement": "为进一步推动天久乒乓球训练中心规范化运营，做好球队训练管理、赛事组织、学员服务与招生运营等工作，天久乒乓球训练中心现面向社会公开招聘工作人员1 名。 现将有关事项公告如下。 一、岗位职责概述 1.负责训练中心日常运营管理，做好学员档案维护、课时登记与家校沟通，及时处理家长咨询与诉求； 2.负责教练排班管理，协调教练上课安排，做好课前通知，规避空堂风险； 3.负责赛事、集训、考级活动的策划、报名组织与后勤协调； 4.负责招生宣传、场馆管理、物资采购与盘点，做好各类台账、报表整…",
       "url": "https://www.nsfz.cn/index/articlelists/details/pid/25/article_cate_id/57/article_id/10004851.html",
       "published": "2026-11-05",
-      "deadline": "",
-      "closed": false,
-      "checked": "2026-11-23",
-      "sourceId": "nj-nsfz-jiangning",
-      "recordType": "notice",
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
       "applicationStart": "",
+      "deadline": "",
       "windowVerified": false,
       "applicationStatus": "unknown",
-      "availability": "stale"
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-nsfz-jiangning",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-46221cf112b5d49c9929",
@@ -582,7 +936,7 @@ export const recruitmentFeed = {
       "checked": "2026-11-23",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
       "applicationStart": "",
       "windowVerified": false,
       "applicationStatus": "unknown",
@@ -602,10 +956,35 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "general-nanjing-palaeontology",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-8b32556ff1854c2f41d7",
+      "title": "南京市雨花医院2026年公开招聘高层次人才公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "为选拔充实卫健系统人员队伍、优化人员结构，根据《江苏省事业单位公开招聘人员办法》（苏办发〔2020〕9号）文件精神，南京市雨花医院面向社会公开招聘1名高层次人才（编内1名），现将有关事项公告如下： 一、招聘岗位 本次招聘相关信息在南京市雨花台区人民政府网（http://www.njyh.gov.cn/）发布。具体的招聘单位、岗位、数量、资格条件详见《南京市雨花医院2026年公开招聘高层次人才岗位信息表》（附件1，以下简称《岗位信息表》）。 二、报考条件 （一）应聘人员需具备…",
+      "url": "https://www.njyh.gov.cn/ywdt/wsgs/202610/t20261027_6026554.html",
+      "published": "2026-10-27",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-yuhuatai-public",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "★附件1：南京市雨花医院2026年公开招聘高层次人才岗位信息表.xlsx",
+          "url": "https://www.njyh.gov.cn/ywdt/wsgs/202610/P020261029395639070429.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-1c7b4e062ccd032cb8ea",
@@ -621,11 +1000,29 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-nju-cs-teaching",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-f62203aae6e54aaad6b5",
+      "title": "南京天光所公开招聘劳务派遣人员公告",
+      "employer": "中国科学院南京天文光学技术研究所",
+      "city": "",
+      "roleIds": [],
+      "requirement": "中国科学院南京天文光学技术研究所（简称：南京天光所）由原中国科学院南京天文仪器研制中心（前身为1958年成立的中国科学院南京天文仪器厂）的研究所和高技术镜面实验室于2001年4月组建而成。 南京天光所一直以突破重大天文观测仪器设备关键核心技术为目标，以承担国家重大天文观测设施研制为己任，研究和发展与现代天文学前沿密切相关的新技术和观测新方法，是天文光学技术和方法的“国家队”，获得国家、中国科学院及省部级科技成果奖励共79项。 南京天光所拥有一批具有国际水准的天文光学、天文仪…",
+      "url": "https://niaot.cas.cn/xwzx/tzgg_185187/202610/t20261026_8298690.html",
+      "published": "2026-10-26",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-employer-niaot",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-e1a6b8eaa6ed1c8bdc46",
@@ -641,11 +1038,35 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-6fb56cb38d664632176d",
+      "title": "南京市雨花台区教育局2026年公开招聘编外足球教练员公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "为进一步推动我区校园足球高质量发展，充实高水平教练队伍，南京市雨花台区教育局面向社会公开招聘编外足球教练员6名。现将具体招聘事项公告如下。 一、招聘岗位 本次招聘简章在南京市雨花台区人民政府网（http://www.njyh.gov.cn）上发布。具体的招聘岗位、数量等详见《2026年南京市雨花台区教育局公开招聘编外足球教练员岗位信息表》（附件1，以下简称《岗位信息表》）。 二、报考条件 （一）资格条件 1．具有中华人民共和国国籍，遵守中华人民共和国宪法和法律，拥护中国共产…",
+      "url": "https://www.njyh.gov.cn/ywdt/wsgs/202610/t20261019_6021149.html",
+      "published": "2026-10-19",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-yuhuatai-public",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "附件1：南京市雨花台区教育局招聘编外足球教练员岗位信息表.xlsx",
+          "url": "https://www.njyh.gov.cn/ywdt/wsgs/202610/P020261019520713405522.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-e8cf730374bcf220b6e2",
@@ -657,15 +1078,14 @@ export const recruitmentFeed = {
       "url": "https://rsc.cpu.edu.cn/bc/cd/c4821a244941/page.htm",
       "published": "2026-10-14",
       "applicationStart": "",
-      "deadline": "",
+      "deadline": "2026-11-20",
       "windowVerified": false,
-      "applicationStatus": "unknown",
-      "closed": false,
-      "checked": "2026-11-28",
+      "applicationStatus": "closed",
+      "closed": true,
+      "checked": "2026-12-01",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-11-28T16:10:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-f1fbfde2e96a9689e20e",
@@ -682,11 +1102,61 @@ export const recruitmentFeed = {
       "conditionalVacancy": true,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-28",
+      "checked": "2026-12-01",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-11-28T16:10:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-af01755ad18d18ea2d77",
+      "title": "南京市雨花医院2026年公开招聘编外人员公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "为进一步加强卫生专业技术人才队伍建设，适应发展需要，南京市雨花医院现面向社会公开招聘编外人员7名。现将有关事项公告如下： 一、招聘岗位 本次招聘相关信息在南京市雨花台区人民政府网（http://www.njyh.gov.cn）发布。具体的招聘单位、岗位、数量、资格条件详见《南京市雨花医院2026年公开招聘编外人员岗位信息表》（附件1，以下简称《岗位信息表》）。 二、招聘条件 （一）应聘人员需具备以下条件： 1、具有中华人民共和国国籍，遵守中华人民共和国宪法和法律，拥护中国共…",
+      "url": "https://www.njyh.gov.cn/ywdt/wsgs/202610/t20261010_5923492.html",
+      "published": "2026-10-10",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-yuhuatai-public",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "附件1：南京市雨花医院2026年公开招聘编外人员岗位信息表.xlsx",
+          "url": "https://www.njyh.gov.cn/ywdt/wsgs/202610/P020261010632685690886.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-ca27d18be8b19b327432",
+      "title": "南京市卫生健康委员会所属部分事业单位2026年公开招聘高层次人才公告（第二批）",
+      "employer": "南京市卫生健康委员会所属事业单位",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "> 索 引 号： 012948253/2026-59247 信息分类： 卫健、妇女儿童、体育 / 公示公告 / 公告 发布机构： 南京市卫生健康委员会 生成日期： 生效日期： 废止日期： 信息名称： 文 号： 宁事招公告（R）﹝2026﹞18号 关 键 词： 公开招聘;高层次人才 内容概览： 在线链接地址： 文件下载： 宁事招公告（R）﹝2026﹞18号 为更好地选拔优秀适岗人才，加强医疗队伍建设，优化人员结构，根据《江苏省事业单位公开招聘人员办法》（苏办发﹝2020﹞9号…",
+      "url": "https://wjw.nanjing.gov.cn/njswshjhsywyh/202610/t20261008_5921520.html",
+      "published": "2026-10-08",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "conditionalVacancy": true,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-employer-wjw",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "南京市卫生健康委员会所属部分事业单位2026年公开招聘高层次人才岗位信息表（第二批）.xlsx南京市卫生健康委员会所属部分事业单位2026年公开招聘高层次人才岗位信息表（第二批）",
+          "url": "https://wjw.nanjing.gov.cn/njswshjhsywyh/202610/P020261008563940835335.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-4661181fef558f5ebf65",
@@ -702,11 +1172,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-28",
+      "checked": "2026-12-01",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-11-28T16:10:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-2f21ca8a11ca44be611d",
@@ -722,10 +1191,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-ed657723252233a7d87c",
@@ -741,11 +1210,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-c5ded37c72660dcaf30e",
@@ -761,11 +1229,80 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-28",
+      "checked": "2026-12-01",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-11-28T16:10:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-19304571a99999807b0b",
+      "title": "南京市第二十七高级中学2026年9月公开招聘高层次教师公告",
+      "employer": "",
+      "city": "",
+      "roleIds": [],
+      "requirement": "网站支持IPv6 > 索 引 号： 012981088/2026-52288 主题分类： 科技、教育 组配分类： 公示公告 体裁分类： 公告 发布机构： 秦淮区教育局 生成日期： 生效日期： 废止日期： 信息名称： 文 号： 秦事招公告﹝2026﹞3号 关 键 词： 教师;招聘 内容概览： 在线链接地址： 文件下载： 为进一步加强骨干教师队伍建设，优化教师队伍结构，提升教育师资整体水平，根据《江苏省事业单位公开招聘人员办法》（苏办发〔2020〕9号）、《省委组织部 省人力资…",
+      "url": "http://www.njqh.gov.cn/qhqrmzf/202609/t20260901_5903077.html",
+      "published": "2026-09-01",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-qinhuai-public",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "附件1： 南京市第二十七高级中学2026年9月公开招聘高层次教师岗位信息表.xlsx",
+          "url": "http://www.njqh.gov.cn/qhqrmzf/202609/P020260901498837279209.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-86fd6bb6cd8918427335",
+      "title": "南京天光所2026年招聘公告-第2期",
+      "employer": "中国科学院南京天文光学技术研究所",
+      "city": "",
+      "roleIds": [],
+      "requirement": "中国科学院南京天文光学技术研究所（简称：南京天光所）由原中国科学院南京天文仪器研制中心（前身为1958年成立的中国科学院南京天文仪器厂）的研究所和高技术镜面实验室于2001年4月组建而成。 南京天光所一直以突破重大天文观测仪器设备关键核心技术为目标，以承担国家重大天文观测设施研制为己任，研究和发展与现代天文学前沿密切相关的新技术和观测新方法，是天文光学技术和方法的“国家队”，获得国家、中国科学院及省部级科技成果奖励共79项。 南京天光所拥有一批具有国际水准的天文光学、天文仪…",
+      "url": "https://niaot.cas.cn/xwzx/tzgg_185187/202608/t20260828_8266455.html",
+      "published": "2026-08-28",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-employer-niaot",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-20156c9670f247c6e621",
+      "title": "南京市卫生健康委员会所属部分事业单位2026年公开招聘高层次人才公告（第一批）",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "> 索 引 号： 012948253/2026-49953 信息分类： 卫健、妇女儿童、体育 / 公示公告 / 公告 发布机构： 南京市卫生健康委员会 生成日期： 生效日期： 废止日期： 信息名称： 文 号： 宁事招公告（R）﹝2026﹞16号 关 键 词： 公开招聘;高层次人才 内容概览： 在线链接地址： 文件下载： 宁事招公告（R）﹝2026﹞16号 为更好地选拔优秀适岗人才，加强医疗队伍建设，优化人员结构，根据《江苏省事业单位公开招聘人员办法》（苏办发﹝2020﹞9号…",
+      "url": "https://wjw.nanjing.gov.cn/njswshjhsywyh/202608/t20260820_5897048.html",
+      "published": "2026-08-20",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "conditionalVacancy": true,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-city-health",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "南京市卫生健康委员会所属部分事业单位2026年公开招聘高层次人才岗位信息表（第一批）.xlsx南京市卫生健康委员会所属部分事业单位2026年公开招聘高层次人才岗位信息表（第一批）",
+          "url": "https://wjw.nanjing.gov.cn/njswshjhsywyh/202608/P020260820572770963754.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-952fa360f2187b7fefc7",
@@ -781,11 +1318,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-28",
+      "checked": "2026-12-01",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-11-28T16:10:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-b6ce1a6a786454df0f58",
@@ -801,11 +1337,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-28",
+      "checked": "2026-12-01",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-11-28T16:10:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-50d274cb20111cbbda07",
@@ -821,10 +1356,37 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "general-chengdu-mountain",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-3ff9fd0489937b010183",
+      "title": "南京市卫生健康委员会所属部分事业单位2026年公开招聘卫技人员公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "> 索 引 号： 012948253/2026-48463 信息分类： 卫健、妇女儿童、体育 / 公示公告 / 公告 发布机构： 南京市卫生健康委员会 生成日期： 生效日期： 废止日期： 信息名称： 文 号： 宁事招公告（R）﹝2026﹞15号 关 键 词： 公开招聘 内容概览： 在线链接地址： 文件下载： 宁事招公告（R）﹝2026﹞15号 为更好地选拔优秀人才，优化卫技人员结构，南京市卫生健康委员会所属部分事业单位面向社会公开招聘 17名（编内1名，编外16名）卫技人员…",
+      "url": "https://wjw.nanjing.gov.cn/njswshjhsywyh/202608/t20260812_5892902.html",
+      "published": "2026-08-12",
+      "applicationStart": "2026-08-17",
+      "deadline": "2026-08-21",
+      "windowVerified": true,
+      "applicationStartTime": "09:00",
+      "deadlineTime": "16:00",
+      "applicationStatus": "closed",
+      "closed": true,
+      "checked": "2026-12-01",
+      "sourceId": "nj-city-health",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "南京市卫生健康委员会所属部分事业单位公开招聘卫技人员岗位信息表.xlsx南京市卫生健康委员会所属部分事业单位公开招聘卫技人员岗位信息表",
+          "url": "https://wjw.nanjing.gov.cn/njswshjhsywyh/202608/P020260812603104955141.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-906b4dbf0024ee293cff",
@@ -835,12 +1397,12 @@ export const recruitmentFeed = {
       "requirement": "为更好地选拔优秀人才，充实人员队伍，优化人员结构，南京邮电大学现面向社会公开招聘工作人员，有关事项公告如下： 一、应聘基本条件 1.拥护党的路线、方针、政策，热爱祖国，热爱教育事业，遵纪守法，具有良好的思想政治素质。 2.有较强的事业心和责任感，有良好的职业道德，能够吃苦耐劳，具有团队合作精神，身心健康，工作细致，注重效率。 3.应聘人员须有国家认可的学历及相应学位，且与所需专业相对应；应届毕业生应于2026年8月31日前取得相应学历学位。 4.应聘人员年龄不超过35周岁，…",
       "url": "https://rsc.njupt.edu.cn/2026/0811/c587a307025/page.htm",
       "published": "2026-08-11",
-      "applicationStart": "",
-      "deadline": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "closed": false,
-      "checked": "2026-11-29",
+      "applicationStart": "2026-08-11",
+      "deadline": "2026-08-25",
+      "windowVerified": true,
+      "applicationStatus": "closed",
+      "closed": true,
+      "checked": "2026-12-01",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -849,8 +1411,32 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/6c/4c/ad466e61405a8c7fefc37d75b847/22d85dd5-d3f1-4d89-a520-61ca8e44234e.xlsx"
         }
       ],
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-53cf888e1a9c26e06749",
+      "title": "南京市江宁区卫生健康委员会所属事业单位2026年专项招聘江宁区农村订单定向免费培养本科医学毕业生公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "网站支持IPv6 | | | | 江宁事招公告 (R) 〔2026〕4 号 为充实我区基层医疗卫生机构人员队伍，根据《关于开展农村订单定向医学生免费培养工作的通知》（苏卫科教〔2015〕21号）等相关规定，南京市江宁区卫生健康委员会（以下简称江宁区卫生健康委员会）所属16家事业单位面向江宁区农村订单定向免费培养本科医学应届毕业生专项招聘13名编内和3名编外卫技人员。现将有关事项公告如下： 一、招聘岗位 本次招聘岗位、数量、资格条件和相关信息在南京市江宁区人民政府网发布，江宁…",
+      "url": "http://www.jiangning.gov.cn/xwzx/tzgg/weijijutongzhigonggao/202607/t20260730_5886276.html",
+      "published": "2026-07-31",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-jiangning-public",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "附件1.南京市江宁区卫生健康委员会所属事业单位2026年专项招聘江宁区农村订单定向免费培养本科医学毕业生岗位信息表.xlsx",
+          "url": "http://www.jiangning.gov.cn/xwzx/tzgg/weijijutongzhigonggao/202607/P020260730618786201997.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-078d701632c6c580e2dd",
@@ -866,10 +1452,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "general-nanjing-palaeontology",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-9172f8d7531be825674d",
@@ -885,10 +1471,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "general-nanjing-palaeontology",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-95a42ddffb1263d2dd9a",
@@ -904,11 +1490,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-28",
+      "checked": "2026-12-01",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-11-28T16:10:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-f0561fb26bbb7e6eba51",
@@ -919,12 +1504,12 @@ export const recruitmentFeed = {
       "requirement": "为更好地选拔优秀人才，充实人员队伍，优化人员结构，南京邮电大学现面向社会公开招聘工作人员，有关事项公告如下： 一、应聘基本条件 1.拥护党的路线、方针、政策，热爱祖国，热爱教育事业，遵纪守法，具有良好的思想政治素质。 2.有较强的事业心和责任感，有良好的职业道德，能够吃苦耐劳，具有团队合作精神，身心健康，工作细致，注重效率。 3.应聘人员须有国家认可的学历及相应学位，且与所需专业相对应；应届毕业生应于2026年8月31日前取得相应学历学位。 4.应聘人员年龄不超过30周岁，…",
       "url": "https://rsc.njupt.edu.cn/2026/0720/c587a306665/page.htm",
       "published": "2026-07-20",
-      "applicationStart": "",
-      "deadline": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "closed": false,
-      "checked": "2026-11-29",
+      "applicationStart": "2026-07-20",
+      "deadline": "2026-08-03",
+      "windowVerified": true,
+      "applicationStatus": "closed",
+      "closed": true,
+      "checked": "2026-12-01",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -933,8 +1518,57 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/ea/92/636570434fe6b97c3a0dbc086255/52912b0f-1029-4998-983b-b9d25c133816.xlsx"
         }
       ],
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-edd0809ac4ed851202e3",
+      "title": "南京市六合区卫健委所属部分事业单位2026年定向招聘农村订单定向免费培养医学毕业生公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "网站支持IPv6 欢迎访问六合区人民政府网站！ | | | 南京市六合区人民政府 www.njlh.gov.cn 检索 > 索 引 号： 742397932/2026-43855 主题分类： 卫健、妇女儿童、体育 组配分类： 人事信息 体裁分类： 公告 发布机构： 六合区卫生健康委员会 生成日期： 生效日期： 废止日期： 信息名称： 文 号： 关 键 词： 招聘;六合区;事业单位;应聘;岗位;订单;体检;聘用;考试;医学毕业生 内容概览： 在线链接地址： 文件下载： 为充实…",
+      "url": "http://www.njlh.gov.cn/lhqrmzf/202607/t20260720_5880324.html",
+      "published": "2026-07-20",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-luhe-public",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "附件1：南京市六合区卫健委所属部分事业单位2026年定向招聘农村订单定向免费培养医学毕业生岗位信息表.xlsx",
+          "url": "http://www.njlh.gov.cn/lhqrmzf/202607/P020260720634634353064.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-8b36e4a3ef7712aca1e6",
+      "title": "南京市六合区卫健系统部分事业单位2026年公开招聘卫技人员公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "网站支持IPv6 欢迎访问六合区人民政府网站！ | | | 南京市六合区人民政府 www.njlh.gov.cn 检索 > 索 引 号： 742397932/2026-43852 主题分类： 卫健、妇女儿童、体育 组配分类： 人事信息 体裁分类： 公告 发布机构： 六合区卫生健康委员会 生成日期： 生效日期： 废止日期： 信息名称： 文 号： 关 键 词： 招聘;岗位;应聘;资格;报名;事业单位;南京市;主管部门;笔试;复审 内容概览： 在线链接地址： 文件下载： 为充实卫…",
+      "url": "http://www.njlh.gov.cn/lhqrmzf/202607/t20260720_5880322.html",
+      "published": "2026-07-20",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-luhe-public",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "附件1：南京市六合区卫健系统部分事业单位2026年公开招聘卫技人员岗位信息表.xlsx",
+          "url": "http://www.njlh.gov.cn/lhqrmzf/202607/P020260720634309427120.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-ed93370bab035662f7f7",
@@ -950,10 +1584,16 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-city-edu",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "positionTables": [
+        {
+          "title": "1.南京市教育局部分直属学校2026年7月公开招聘高层次人才、紧缺人才岗位信息表.pdf",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202607/P020260701553645097373.pdf"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-3929d20fe194848aa6d9",
@@ -964,16 +1604,80 @@ export const recruitmentFeed = {
       "requirement": "招聘岗位： 学部 岗位 岗位要求 初中部 数学、英语 硕士研究生及以上学历（第一学历须为全日制本科），相关专业毕业； 或本科及以上学历，中学一级及以上职称，至少有一轮循环教学的工作经历。 高中部 政治、生物 其他条件： 1.拥有教育情怀，专业素养深厚。身体健康，师德优秀。性格阳光，仪表端庄，亲和力强。 2.所学专业、教师资格证任教学科、应聘学科三者一致。 3.年龄要求：原则上不高于35周岁，优秀骨干教师、特级教师、正高级教师年龄可适当放宽。 4.具有相关专业博士学位、取得省…",
       "url": "https://www.nsfz.cn/index/articlelists/details/pid/25/article_cate_id/57/article_id/10004314.html",
       "published": "2026-06-22",
-      "deadline": "",
-      "closed": false,
-      "checked": "2026-11-23",
-      "sourceId": "nj-nsfz-jiangning",
-      "recordType": "notice",
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
       "applicationStart": "",
+      "deadline": "",
       "windowVerified": false,
       "applicationStatus": "unknown",
-      "availability": "stale"
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-nsfz-jiangning",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-fad16cb260b36fa34b82",
+      "title": "Digital Experience Leader",
+      "employer": "金斯瑞 GenScript",
+      "city": "南京",
+      "roleIds": [],
+      "url": "https://job-boards.greenhouse.io/genscript/jobs/5167986007",
+      "requirement": "• Define and champion the digital experience vision and roadmap for the organization. • Oversee the delivery of exceptional digital experiences across all platforms and channels. • Lead cross-functional teams (UI/UE, Frontend, Digital Prod…",
+      "published": "2026-06-18",
+      "checked": "2026-12-01",
+      "recordType": "notice",
+      "sourceId": "nj-genscript-board",
+      "activeListing": true,
+      "windowVerified": false,
+      "applicationStart": "",
+      "deadline": "",
+      "closed": false,
+      "applicationStatus": "unknown",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-11489083b1ad9379af50",
+      "title": "Marketing Campaign Manager",
+      "employer": "金斯瑞 GenScript",
+      "city": "南京",
+      "roleIds": [],
+      "url": "https://job-boards.greenhouse.io/genscript/jobs/5167928007",
+      "requirement": "• Work with cross-functional teams on marketing briefs and in-depth customer understanding to transform business needs into marketing campaigns. • Provide insight-driven and targeted creative strategy and campaign planning, including targe…",
+      "published": "2026-06-18",
+      "checked": "2026-12-01",
+      "recordType": "notice",
+      "sourceId": "nj-genscript-board",
+      "activeListing": true,
+      "windowVerified": false,
+      "applicationStart": "",
+      "deadline": "",
+      "closed": false,
+      "applicationStatus": "unknown",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-f44a7a48f6e8176d9d85",
+      "title": "2026年南京市教育系统专项招聘复硕培养试点毕业生公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "欢迎访问南京市教育局网站 | > > 责任编辑： 文章来源：南京市教育局 发布时间：2026-06-18 15:32 阅读次数：显示稿件总访问量 宁事招公告（R）〔2026〕10号 为贯彻落实我省高素质复合型硕士层次高中教师培养试点（以下简称复硕培养试点）工作部署，经研究，南京市雨花台区、栖霞区、江宁区和江北新区所属9家高中专项招聘15名复硕培养试点2026届毕业生，现就有关事项公告如下。 一、招聘岗位 本次招聘相关信息在南京市人力资源和社会保障局网（http://rsj.…",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202606/t20260616_5860306.html",
+      "published": "2026-06-18",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-city-edu",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "2026年南京市教育系统专项招聘复硕培养试点毕业生岗位信息表.xlsx",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202606/P020260616569513109574.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-2692e42689ef72ac4ff6",
@@ -989,11 +1693,35 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-28",
+      "checked": "2026-12-01",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-11-28T16:10:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-ca6f2f774f441123e6e3",
+      "title": "南京天光所2026年招聘公告",
+      "employer": "中国科学院南京天文光学技术研究所",
+      "city": "",
+      "roleIds": [],
+      "requirement": "中国科学院南京天文光学技术研究所（简称：南京天光所）由原中国科学院南京天文仪器研制中心（前身为1958年成立的中国科学院南京天文仪器厂）的研究所和高技术镜面实验室于2001年4月组建而成。 南京天光所一直以突破重大天文观测仪器设备关键核心技术为目标，以承担国家重大天文观测设施研制为己任，研究和发展与现代天文学前沿密切相关的新技术和观测新方法，是天文光学技术和方法的“国家队”，获得国家、中国科学院及省部级科技成果奖励共79项。 南京天光所拥有一批具有国际水准的天文光学、天文仪…",
+      "url": "https://niaot.cas.cn/xwzx/tzgg_185187/202606/t20260609_8226888.html",
+      "published": "2026-06-09",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-employer-niaot",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "1.招聘岗位信息表",
+          "url": "https://niaot.cas.cn/xwzx/tzgg_185187/202606/P020260609615363028997.docx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-e8dc8c04f5d9381c442d",
@@ -1009,7 +1737,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-niit",
       "recordType": "notice",
       "positionTables": [
@@ -1018,7 +1746,7 @@ export const recruitmentFeed = {
           "url": "https://www.niit.edu.cn/_upload/article/files/b7/8c/7334cfea42adb0d3a1b3181738a9/98ebf3a8-5627-4323-8088-a0c24eb6fd28.xlsx"
         }
       ],
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-4e7a75644ce9faf0133f",
@@ -1034,7 +1762,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -1043,8 +1771,7 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/8d/e5/ebf9a251402f96fed035a05c2867/ba8981d2-6cd7-422d-92ae-5216b7593ede.xlsx"
         }
       ],
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-948fad67ac8990dda20a",
@@ -1057,16 +1784,15 @@ export const recruitmentFeed = {
       "requirement": "招聘岗位：高中政治 岗位要求: 硕士研究生及以上学历（第一学历须为全日制本科），相关专业毕业； 或本科及以上学历，中学一级及以上职称，至少有一轮循环教学的工作经历。 其他条件： 1.拥有教育情怀，专业素养深厚。身体健康，师德优秀。性格阳光，仪表端庄，亲和力强。 2.所学专业、教师资格证任教学科、应聘学科三者一致。 3.年龄要求：原则上不高于35周岁，优秀骨干教师、特级教师、正高级教师年龄可适当放宽。 4.具有相关专业博士学位、取得省基本功等比赛一等奖的，或获得市级及以上学科…",
       "url": "https://www.nsfz.cn/index/articlelists/details/pid/25/article_cate_id/57/article_id/10004089.html",
       "published": "2026-05-29",
-      "deadline": "",
-      "closed": false,
-      "checked": "2026-11-23",
-      "sourceId": "nj-nsfz-jiangning",
-      "recordType": "notice",
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
       "applicationStart": "",
+      "deadline": "",
       "windowVerified": false,
       "applicationStatus": "unknown",
-      "availability": "stale"
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-nsfz-jiangning",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-378f2065d391e3585edf",
@@ -1079,16 +1805,40 @@ export const recruitmentFeed = {
       "requirement": "招聘岗位：初中语文 岗位要求: 硕士研究生及以上学历（第一学历须为全日制本科），相关专业毕业； 或本科及以上学历，中学一级及以上职称，至少有一轮循环教学的工作经历。 其他条件： 1.拥有教育情怀，专业素养深厚。身体健康，师德优秀。性格阳光，仪表端庄，亲和力强。 2.所学专业、教师资格证任教学科、应聘学科三者一致。 3.年龄要求：原则上不高于35周岁，优秀骨干教师、特级教师、正高级教师年龄可适当放宽。 4.具有相关专业博士学位、取得省基本功等比赛一等奖的，或获得市级及以上学科…",
       "url": "https://www.nsfz.cn/index/articlelists/details/pid/25/article_cate_id/57/article_id/10004070.html",
       "published": "2026-05-29",
-      "deadline": "",
-      "closed": false,
-      "checked": "2026-11-23",
-      "sourceId": "nj-nsfz-jiangning",
-      "recordType": "notice",
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
       "applicationStart": "",
+      "deadline": "",
       "windowVerified": false,
       "applicationStatus": "unknown",
-      "availability": "stale"
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-nsfz-jiangning",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-b375604c6fc65bb53488",
+      "title": "南京市溧水区医疗卫生单位2026年公开招聘编内卫技人员公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "网站支持IPv6 > 索 引 号： K13651684/2026-30995 主题分类： 卫健、妇女儿童、体育 组配分类： 招聘信息 体裁分类： 公告 发布机构： 溧水区卫健委 生成日期： 生效日期： 废止日期： 信息名称： 文 号： 溧事招公告（R）〔2026〕2号 关 键 词： 医疗卫生单位;公开招聘;编内卫技人员 内容概览： 在线链接地址： 文件下载： 溧事招公告（R）〔2026〕2号 为更好地选拔优秀人才，优化卫技人员结构，南京市溧水区医疗卫生单位面向社会公开招聘2…",
+      "url": "http://www.njls.gov.cn/lsqrmzf/202605/t20260522_5845001.html",
+      "published": "2026-05-22",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-lishui-public",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "南京市溧水区医疗卫生单位2026年公开招聘编内卫技人员岗位信息表.xls",
+          "url": "http://www.njls.gov.cn/lsqrmzf/202605/P020260525402688259118.xls"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-a2bd9b6e23645cbcd63d",
@@ -1099,12 +1849,12 @@ export const recruitmentFeed = {
       "requirement": "为更好地选拔优秀人才，充实人员队伍，优化人员结构，南京邮电大学现面向社会公开招聘工作人员，有关事项公告如下： 一、应聘基本条件 1.拥护党的路线、方针、政策，热爱祖国，热爱教育事业，遵纪守法，具有良好的思想政治素质。 2.有较强的事业心和责任感，有良好的职业道德，能够吃苦耐劳，具有团队合作精神，身心健康，工作细致，注重效率。 3.应聘人员须有国家认可的学历及相应学位，且与所需专业相对应；应届毕业生应于2026年8月31日前取得相应学历学位。 4.应聘人员年龄不超过30周岁，…",
       "url": "https://rsc.njupt.edu.cn/2026/0520/c587a302314/page.htm",
       "published": "2026-05-20",
-      "applicationStart": "",
-      "deadline": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "closed": false,
-      "checked": "2026-11-28",
+      "applicationStart": "2026-05-20",
+      "deadline": "2026-06-03",
+      "windowVerified": true,
+      "applicationStatus": "closed",
+      "closed": true,
+      "checked": "2026-12-01",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -1113,8 +1863,7 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/dc/1d/ae1ceb28460d814809a3f26cf864/729d358a-a96b-4bc4-8601-5c5eeb665585.xlsx"
         }
       ],
-      "lastAttempt": "2026-11-28T16:10:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-e8413267b03b34221ba8",
@@ -1130,11 +1879,54 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-28",
+      "checked": "2026-12-01",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-11-28T16:10:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-e29fcfe7991a96c12cdb",
+      "title": "南京天光所2026年特别研究助理招聘公告",
+      "employer": "中国科学院南京天文光学技术研究所",
+      "city": "",
+      "roleIds": [],
+      "requirement": "中国科学院南京天文光学技术研究所（简称：南京天光所）由原中国科学院南京天文仪器研制中心（前身为1958年成立的中国科学院南京天文仪器厂）的研究所和高技术镜面实验室于2001年4月组建而成。 南京天光所一直以突破重大天文观测仪器设备关键核心技术为目标，以承担国家重大天文观测设施研制为己任，研究和发展与现代天文学前沿密切相关的新技术和观测新方法，是天文光学技术和方法的“国家队”，获得国家、中国科学院及省部级科技成果奖励共79项。 南京天光所拥有一批具有国际水准的天文光学、天文仪…",
+      "url": "https://niaot.cas.cn/xwzx/tzgg_185187/202605/t20260509_8198338.html",
+      "published": "2026-05-09",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-employer-niaot",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-3264a775b0adbf15d0a2",
+      "title": "2026年5月溧水区公开招聘编外人员、 社保员公告",
+      "employer": "",
+      "city": "",
+      "roleIds": [],
+      "requirement": "网站支持IPv6 > 索 引 号： K13651684/2026-27654 主题分类： 劳动、人事 组配分类： 招聘信息 体裁分类： 公告 发布机构： 溧水区人力资源和社会保障局 生成日期： 生效日期： 废止日期： 信息名称： 文 号： 关 键 词： 公开招聘;编外人员;社保员 内容概览： 在线链接地址： 文件下载： 为更好地选拔优秀适岗人才，溧水区面向社会公开招聘4名编外人员和4名社保员，现将有关事项公告如下： 一、招聘岗位 本次招聘的单位、岗位、数量、资格条件等相关信…",
+      "url": "http://www.njls.gov.cn/lsqrmzf/202605/t20260508_5835924.html",
+      "published": "2026-05-08",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-lishui-public",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "附件1：2026年5月溧水区公开招聘编外人员、社保员岗位信息表.xls",
+          "url": "http://www.njls.gov.cn/lsqrmzf/202605/P020260508386254961904.xls"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-562eb29eecd790c879b6",
@@ -1159,7 +1951,7 @@ export const recruitmentFeed = {
           "url": "https://jshrss.jiangsu.gov.cn/module/download/downfile.jsp?classid=0&filename=807f2a5c318144f686f141d9d51dcd81.xlsx"
         }
       ],
-      "lastAttempt": "2026-11-30T16:46:04+08:00",
+      "lastAttempt": "2026-12-01T17:07:28+08:00",
       "availability": "unavailable"
     },
     {
@@ -1171,12 +1963,12 @@ export const recruitmentFeed = {
       "requirement": "为更好地选拔优秀人才，充实人员队伍，优化人员结构，南京邮电大学现面向社会公开招聘工作人员，有关事项公告如下： 一、应聘基本条件 1.拥护党的路线、方针、政策，热爱祖国，热爱教育事业，遵纪守法，具有良好的思想政治素质。 2.有较强的事业心和责任感，有良好的职业道德，能够吃苦耐劳，具有团队合作精神，身心健康，工作细致，注重效率。 3.应聘人员须有国家认可的学历及相应学位，且与所需专业相对应；应届毕业生应于2026年8月31日前取得相应学历学位。 4.应聘人员年龄不超过35周岁，…",
       "url": "https://rsc.njupt.edu.cn/2026/0414/c587a299968/page.htm",
       "published": "2026-04-14",
-      "applicationStart": "",
-      "deadline": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "closed": false,
-      "checked": "2026-11-28",
+      "applicationStart": "2026-04-14",
+      "deadline": "2026-04-28",
+      "windowVerified": true,
+      "applicationStatus": "closed",
+      "closed": true,
+      "checked": "2026-12-01",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -1185,8 +1977,7 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/e5/12/258bbf7441a88e12a0767db5b0bc/5f479fc4-3a24-4155-b8b5-e9d30957a72a.xlsx"
         }
       ],
-      "lastAttempt": "2026-11-28T16:10:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-5f467abbf5d909620e88",
@@ -1202,10 +1993,86 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "general-chengdu-mountain",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-9a580b38c70f570e9eb9",
+      "title": "2026年4月南京市溧水区产业集团下属子公司公开招聘工作人员公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "网站支持IPv6 > 索 引 号： K13651684/2026-20674 主题分类： 劳动、人事 组配分类： 招聘信息 体裁分类： 公告 发布机构： 溧水区人力资源和社会保障局 生成日期： 生效日期： 废止日期： 信息名称： 文 号： 关 键 词： 产业集团;公开招聘 内容概览： 在线链接地址： 文件下载： 为持续夯实人才根基，全方位增强溧水区产业集团的核心竞争力与创新活力，依据企业发展战略与人才需求规划，面向社会公开招聘6名工作人员，现将有关事项公告如下： 一、招聘岗…",
+      "url": "http://www.njls.gov.cn/lsqrmzf/202604/t20260401_5817040.html",
+      "published": "2026-04-01",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-lishui-public",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "附件1：2026年4月南京市溧水区产业集团下属子公司公开招聘工作人员岗位信息表.xls",
+          "url": "http://www.njls.gov.cn/lsqrmzf/202604/P020260401577926580848.xls"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-1a39b28a871e52776ee3",
+      "title": "南京市江宁区卫生健康委员会所属事业单位2026年公开招聘高层次卫技人才公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "网站支持IPv6 | | | | 江宁事招公告（R）〔2026〕2号 根据《江苏省事业单位公开招聘人员办法》（苏办发﹝2020﹞9号）精神，为更好地选拔优秀适岗人才，加强医疗队伍建设，优化人员结构，南京市江宁区卫生健康委员会所属4家事业单位面向社会公开招聘9名编制内高层次卫技人才。现将有关事项公告如下： 一、招聘岗位 本次招聘相关信息在南京市江宁区人民政府网发布，江宁健康卫士微信公众号及各招聘单位网站同步转发。本次招聘的单位、岗位、数量、资格条件和相关信息详见附件《南京市江…",
+      "url": "http://www.jiangning.gov.cn/xwzx/tzgg/weijijutongzhigonggao/202606/t20260625_5866094.html",
+      "published": "2026-03-30",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "conditionalVacancy": true,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-jiangning-public",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "附件1：南京市江宁区卫生健康委员会所属事业单位2026年公开招聘高层次卫技人才岗位信息表.xlsx",
+          "url": "http://www.jiangning.gov.cn/xwzx/tzgg/weijijutongzhigonggao/202606/P020260625593020928465.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-dfea94e20a9e1ee4d096",
+      "title": "南京市2026年事业单位统一公开招聘工作人员公告",
+      "employer": "",
+      "city": "",
+      "roleIds": [],
+      "requirement": "网站支持IPv6 > 索 引 号： K13651684/2026-17595 主题分类： 劳动、人事 组配分类： 招聘信息 体裁分类： 公告 发布机构： 溧水区人力资源和社会保障局 生成日期： 生效日期： 废止日期： 信息名称： 文 号： 宁事招公告〔2026〕1号 关 键 词： 事业单位;公开招聘 内容概览： 在线链接地址： 文件下载： 根据《江苏省事业单位公开招聘人员办法》（苏办发〔2020〕9号）精神，为更好地选拔优秀适岗人才，优化事业单位人员结构，南京市人力资源和社…",
+      "url": "http://www.njls.gov.cn/lsqrmzf/202603/t20260318_5807994.html",
+      "published": "2026-03-18",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-lishui-public",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "附件1：南京市2026年事业单位统一公开招聘工作人员岗位信息表.xls",
+          "url": "http://www.njls.gov.cn/lsqrmzf/202603/P020260319616426649904.xls"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-21a73f8d6b13342872f0",
@@ -1216,16 +2083,15 @@ export const recruitmentFeed = {
       "requirement": "招聘岗位： 学部 岗位 岗位要求 初中部 语文、数学、物理、化学、道德与法治、生物 硕士研究生及以上学历（第一学历须为全日制本科），相关专业毕业； 或本科及以上学历，中学一级及以上职称，至少有一轮循环教学的工作经历。 高中部 化学 其他条件： 1.拥有教育情怀，专业素养深厚。身体健康，师德优秀。性格阳光，仪表端庄，亲和力强。 2.所学专业、教师资格证任教学科、应聘学科三者一致。 3.年龄要求：原则上不高于35周岁，优秀骨干教师、特级教师、正高级教师年龄可适当放宽。 4.具有…",
       "url": "https://www.nsfz.cn/index/articlelists/details/pid/25/article_cate_id/57/article_id/10003159.html",
       "published": "2026-03-17",
-      "deadline": "",
-      "closed": false,
-      "checked": "2026-11-23",
-      "sourceId": "nj-nsfz-jiangning",
-      "recordType": "notice",
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
       "applicationStart": "",
+      "deadline": "",
       "windowVerified": false,
       "applicationStatus": "unknown",
-      "availability": "stale"
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-nsfz-jiangning",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-3fb6ce9753b8c7fa211d",
@@ -1236,16 +2102,15 @@ export const recruitmentFeed = {
       "requirement": "招聘岗位： 学部 岗位 岗位要求 初中部 语文、数学、物理、化学、道德与法治 硕士研究生及以上学历（第一学历须为全日制本科），相关专业毕业； 或本科及以上学历，中学一级及以上职称，至少有一轮循环教学的工作经历。 高中部 化学 其他条件： 1.拥有教育情怀，专业素养深厚。身体健康，师德优秀。性格阳光，仪表端庄，亲和力强。 2.所学专业、教师资格证任教学科、应聘学科三者一致。 3.年龄要求：原则上不高于35周岁，优秀骨干教师、特级教师、正高级教师年龄可适当放宽。 4.具有相关专…",
       "url": "https://www.nsfz.cn/index/articlelists/details/pid/25/article_cate_id/57/article_id/10003073.html",
       "published": "2026-03-17",
-      "deadline": "",
-      "closed": false,
-      "checked": "2026-11-23",
-      "sourceId": "nj-nsfz-jiangning",
-      "recordType": "notice",
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
       "applicationStart": "",
+      "deadline": "",
       "windowVerified": false,
       "applicationStatus": "unknown",
-      "availability": "stale"
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-nsfz-jiangning",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-c4ec9e5f1f6ceec2bb09",
@@ -1256,16 +2121,15 @@ export const recruitmentFeed = {
       "requirement": "方山脚下，九龙湖畔，百年附中的文脉绵延于此。南京师范大学附属中学江宁分校是一所涵盖幼儿园、小学、初中、高中、国际高中，规模大、层次高的现代化学校。学校致力于培养以天下为己任，具有健全人格和创新精神的现代公民，建构了十五年一贯制立体化与一体化有机统一的校本课程体系，以适应不同层次、不同兴趣和不同能力倾向的学生个性化成长的需要，为每一个孩子终身健康、一生幸福奠基。 多年来，学校以应有的责任担当和高品质的办学质量赢得社会广泛认可。学校获评江苏省“五一劳动奖状”“南京市先进民办学校…",
       "url": "https://www.nsfz.cn/index/articlelists/details/pid/25/article_cate_id/57/article_id/10003060.html",
       "published": "2026-03-16",
-      "deadline": "",
-      "closed": false,
-      "checked": "2026-11-23",
-      "sourceId": "nj-nsfz-jiangning",
-      "recordType": "notice",
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
       "applicationStart": "",
+      "deadline": "",
       "windowVerified": false,
       "applicationStatus": "unknown",
-      "availability": "stale"
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-nsfz-jiangning",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-06df4c29714985756586",
@@ -1281,11 +2145,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-njou",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-f91a4a962909cef6d41d",
@@ -1301,11 +2164,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-2e599617a3c9d97c1ebf",
@@ -1321,11 +2183,105 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-d02924ace81c8ffc8deb",
+      "title": "模拟电路设计工程师 优倍电气 2026-03-10 工作地点：南京-江宁区 薪资：面议",
+      "employer": "优倍电气（南京）",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "模拟电路设计工程师 面议 南京-江宁区 2年以上 大学本科 招3人 发送简历 【岗位职能】 岗位职责 1、负责或参与模拟电路的研发工作、撰写设计报告； 2、负责或参与制定系统及电路模块的架构以及设计指标； 3、负责或参与系统级别的电路设计，仿真验证，后仿真； 4、参与规划版图布局，指导并协助完成版图设计工作； 5、与测试工程师合作，参与、协助芯片的测试，调试； 任职要求 1、学历：本科及以上 2、专业：微电子， 电子科学与技术 3、研发工作年限：2年或以上 4、软件要求：熟…",
+      "url": "https://www.anpe.cn/join/detail/3.html",
+      "published": "2026-03-10",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-employer-anpe",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-57d4118bc5707d9b74e3",
+      "title": "数字电路设计工程师 优倍电气 2026-03-10 工作地点：南京江宁区 薪资：面议",
+      "employer": "优倍电气（南京）",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "数字电路设计工程师 面议 南京江宁区 3-5年 本科 招3人 发送简历 【岗位职能】 岗位职责 1、协同或参与模拟电路工程师定义接口，负责或参与数字电路的设计及其相关控制实现和验证； 2、负责或参与数字电路设计开发工作，包括RTL设计、RTL验证、形式验证、RTL综合、时序验证、DFT/ATPG等工作，实现芯片功能、性能要求； 3、熟练使用数字电路设计的EDA工具，包括仿真、综合、时序分析等； 4、配合版图工程师完成布局布线；指导版图设计并进行相关检查和后仿真； 5、负责或…",
+      "url": "https://www.anpe.cn/join/detail/28.html",
+      "published": "2026-03-10",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-employer-anpe",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-a6217e692cf3778c98da",
+      "title": "模拟版图设计工程师 优倍电气 2026-03-10 工作地点：南京-江宁区 薪资：面议",
+      "employer": "优倍电气（南京）",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "模拟版图设计工程师 面议 南京-江宁区 2年以上 大学本科 招3人 发送简历 【岗位职能】 岗位职责 1、根据产品特点或文档要求，进行芯片顶层FloorPlan的规划； 2、按照foundry厂提供的Design rule要求，完成模拟电路的版图布局和绘制； 3、对产品版图进行规则检查，完成版图DRC，ERC，LVS及PEX等验证工作； 4、与电路工程师合作完成schematic, netlist , layout 检查，确保TO的数据准确无误； 5、有一定的失效分析能力，…",
+      "url": "https://www.anpe.cn/join/detail/2.html",
+      "published": "2026-03-10",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-employer-anpe",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-d4eb991ef14f4bd64956",
+      "title": "采购经理（电子行业） 2026-03-03 工作地点：南京江宁区 薪资：1.2万-1.5万",
+      "employer": "优倍电气（南京）",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "采购经理（电子行业） 1.2万-1.5万 南京江宁区 3-5年 本科 招若干 发送简历 【岗位职能】 1. 根据公司业务，对电子物料进行供应商寻源，完成供应商资质调查、商务条款沟通等开发及评估工作。 2. 采购策略/计划制定及实施，推进2nd source导入及国产化推进； 3. 采购合同处理、交货跟进、付款处理，协助解决售后服问题，保证售后服务质量满足生产需求。 4、成本控制：了解技术发展趋势，掌握市场价格变动情况，经过综合谈判，为公司争取有竞争力的采购价格，达成新品成本…",
+      "url": "https://www.anpe.cn/join/detail/30.html",
+      "published": "2026-03-03",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-employer-anpe",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-2afb108b91f3bd188f9b",
+      "title": "销售经理 营销中心 2026-03-03 工作地点：南京-江宁区 薪资：面议",
+      "employer": "优倍电气（南京）",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "销售经理 面议 南京-江宁区 3年 大专或以上 招5人 发送简历 【岗位职能】 1、根据公司整体销售目标，完成市场开拓及产品销售； 2、投标、竞标管理； 3、大客户关系维护及管理； 【任职资格】 1、专科及以上学历； 2、二年以上销售行业工作经验，有电气、自动化等行业销售经验优先考虑； 3、为人谦逊，豁达，具有丰富的客户资源和客户关系，业绩优秀； 4、具备较强的市场分析、营销、推广能力和优秀的人际沟通、协调能力，分析和解决问题的能力； 工作地点：南京。 欢迎有志贤士加入！…",
+      "url": "https://www.anpe.cn/join/detail/17.html",
+      "published": "2026-03-03",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-employer-anpe",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-b62c2f0c44fd97938b57",
@@ -1341,10 +2297,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "general-chengdu-mountain",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-63ab5a21c0d8e4393d0e",
@@ -1360,10 +2316,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "general-chengdu-mountain",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-36904719b62f709283a3",
@@ -1379,10 +2335,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-bb9794b252649cbd7213",
@@ -1393,12 +2349,12 @@ export const recruitmentFeed = {
       "requirement": "为更好地选拔优秀人才，充实人员队伍，优化人员结构，南京邮电大学现面向社会公开招聘工作人员，有关事项公告如下： 一、应聘基本条件 1.拥护党的路线、方针、政策，热爱祖国，热爱教育事业，遵纪守法，具有良好的思想政治素质。 2.有较强的事业心和责任感，有良好的职业道德，能够吃苦耐劳，具有团队合作精神，身心健康，工作细致，注重效率。 3.应聘人员须有国家认可的学历及相应学位，且与所需专业相对应；应届毕业生应于2025年12月31日前取得相应学历学位。 4.应聘人员年龄不超过35周岁…",
       "url": "https://rsc.njupt.edu.cn/2026/0123/c587a296751/page.htm",
       "published": "2026-01-23",
-      "applicationStart": "",
-      "deadline": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "closed": false,
-      "checked": "2026-11-28",
+      "applicationStart": "2026-01-23",
+      "deadline": "2026-02-28",
+      "windowVerified": true,
+      "applicationStatus": "closed",
+      "closed": true,
+      "checked": "2026-12-01",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -1407,8 +2363,32 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/81/e0/c107257b44df845ede3bc8be504b/41a21108-97a4-4e32-9abd-e707b1ebee49.xlsx"
         }
       ],
-      "lastAttempt": "2026-11-28T16:10:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-40ed3ab10b431c8727dc",
+      "title": "2026年1月南京市溧水区经开集团下属子公司公开招聘工作人员公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "网站支持IPv6 > 索 引 号： K13651684/2026-07002 主题分类： 劳动、人事 组配分类： 招聘信息 体裁分类： 公告 发布机构： 溧水区人力资源和社会保障局 生成日期： 生效日期： 废止日期： 信息名称： 文 号： 关 键 词： 公开招聘;经开集团子公司;溧水区 内容概览： 在线链接地址： 文件下载： 为持续夯实人才根基，全方位增强溧水区经开集团的核心竞争力与创新活力，依据企业发展战略与人才需求规划，面向社会公开招聘4名工作人员，现将有关事项公告如下…",
+      "url": "http://www.njls.gov.cn/lsqrmzf/202601/t20260123_5777805.html",
+      "published": "2026-01-23",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-lishui-public",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "附件1：2026年1月南京市溧水区经开集团下属子公司公开招聘工作人员岗位信息表.xls",
+          "url": "http://www.njls.gov.cn/lsqrmzf/202601/P020260123600035917703.xls"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-405e24bfd12770c3f4fd",
@@ -1419,12 +2399,12 @@ export const recruitmentFeed = {
       "requirement": "为更好地选拔优秀人才，充实人员队伍，优化人员结构，南京邮电大学现面向社会公开招聘工作人员，有关事项公告如下： 一、应聘基本条件 1.拥护党的路线、方针、政策，热爱祖国，热爱教育事业，遵纪守法，具有良好的思想政治素质。 2.有较强的事业心和责任感，有良好的职业道德，能够吃苦耐劳，具有团队合作精神，身心健康，工作细致，注重效率。 3.应聘人员须有国家认可的学历及相应学位，且与所需专业相对应；应届毕业生应于2025年8月31日前取得相应学历学位。 4.应聘人员年龄不超过35周岁，…",
       "url": "https://rsc.njupt.edu.cn/2026/0109/c587a296177/page.htm",
       "published": "2026-01-09",
-      "applicationStart": "",
-      "deadline": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "closed": false,
-      "checked": "2026-11-28",
+      "applicationStart": "2026-01-09",
+      "deadline": "2026-01-18",
+      "windowVerified": true,
+      "applicationStatus": "closed",
+      "closed": true,
+      "checked": "2026-12-01",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -1433,8 +2413,310 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/26/cd/2e15455d4f0291e625a17fb03cf8/85cdea26-4d91-47aa-82bb-63045b8b2f63.xlsx"
         }
       ],
-      "lastAttempt": "2026-11-28T16:10:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-bb7713c77d607bf60ef4",
+      "title": "南京江北新区2026年1月公开招聘教师公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "欢迎访问南京市教育局网站 | > > 责任编辑： 文章来源：南京江北新区管理委员会教育局 发布时间：2026-01-09 17:55 阅读次数：显示稿件总访问量 宁新区事招公告（R）﹝2026﹞1号 南京江北新区是第十三个国家级新区、中国（江苏）自由贸易试验区南京片区。根据教育事业发展和教师队伍建设需要，按照国家和省有关公开招聘事业单位工作人员规定，南京江北新区教育局所属事业单位面向社会公开招聘157名编制内教师。现就有关事项公告如下： 一、招聘岗位 本次招聘相关信息在南京…",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/t20260109_5762078.html",
+      "published": "2026-01-09",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-city-edu",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "1. 南京江北新区教育局所属事业单位2026年1月公开招聘教师岗位信息表1.xlsx",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109644041190232.xlsx"
+        },
+        {
+          "title": "2.南京江北新区教育局所属事业单位2026年1月公开招聘教师岗位信息表2.xlsx",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109644041960868.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-83c72cc7f6217cefb00b",
+      "title": "南京市溧水区教育局所属事业单位2026年1月公开招聘教师公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "欢迎访问南京市教育局网站 | > > 责任编辑： 文章来源：南京市溧水区教育局 发布时间：2026-01-09 17:41 阅读次数：显示稿件总访问量 溧事招公告（R）〔2026〕1号 为加强溧水区教师队伍建设，优化教师队伍结构，根据《江苏省事业单位公开招聘人员办法》（苏办发〔2020〕9号）规定，溧水区教育局所属事业单位面向社会公开招聘71名编制内教师，现就有关事项公告如下： 一、招聘岗位 本次招聘相关信息在南京市教育局网（http://edu.nanjing.gov.c…",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/t20260109_5762008.html",
+      "published": "2026-01-09",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-city-edu",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "1.南京市溧水区教育局所属事业单位2026年1月公开招聘教师岗位信息表1.xlsx",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109644714318374.xlsx"
+        },
+        {
+          "title": "2.南京市溧水区教育局所属事业单位2026年1月公开招聘教师岗位信息表2.xlsx",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109644715435483.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-159ee56670c16533b88b",
+      "title": "南京市雨花台区教育局所属学校2026年公开招聘教师公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "欢迎访问南京市教育局网站 | > > 责任编辑： 文章来源：南京市教育局 发布时间：2026-01-09 16:18 阅读次数：显示稿件总访问量 雨事招公告〔2026〕1号 根据教育事业发展和教师队伍建设需要，按照国家和省有关公开招聘事业单位工作人员规定，南京市雨花台区教育局所属学校面向社会公开招聘68名编制内教师。现将有关事项公告如下。 一、招聘岗位 本次招聘相关信息在南京市雨花台区人民政府网（http://www.njyh.gov.cn）、南京市教育局网（http://…",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/t20260109_5761809.html",
+      "published": "2026-01-09",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-city-edu",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "1.南京市雨花台区教育局所属学校2026年公开招聘教师岗位信息表1.xls",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109588490717671.xls"
+        },
+        {
+          "title": "2.南京市雨花台区教育局所属学校2026年公开招聘教师岗位信息表2.xlsx",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109588491378417.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-16b7e74e13dc03620ec8",
+      "title": "南京市玄武区教育局所属学校2026年公开招聘教师公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "欢迎访问南京市教育局网站 | > > 责任编辑： 文章来源：南京市教育局 发布时间：2026-01-09 15:29 阅读次数：显示稿件总访问量 玄事招公告（R）〔2026〕1号 根据教育事业发展和教师队伍建设需要，按照国家和省有关公开招聘事业单位工作人员规定，南京市玄武区教育局所属学校面向社会公开招聘52名编制内教师。现就有关事项公告如下： 一、招聘岗位 本次招聘相关信息在南京市玄武区人民政府网（http://www.xwzf.gov.cn）、南京市教育局网（http:/…",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/t20260109_5761685.html",
+      "published": "2026-01-09",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-city-edu",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "1.南京市玄武区教育局所属学校2026年公开招聘教师岗位信息表1.pdf",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109557636600491.pdf"
+        },
+        {
+          "title": "2.南京市玄武区教育局所属学校2026年公开招聘教师岗位信息表2.pdf",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109557637646875.pdf"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-b99d36a45e8c3516229f",
+      "title": "南京市建邺区教育局所属学校2026年公开招聘教师公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "欢迎访问南京市教育局网站 | > > 责任编辑： 文章来源：南京市教育局 发布时间：2026-01-09 14:41 阅读次数：显示稿件总访问量 宁建事招公告（R）〔2026〕1号 根据南京市建邺区教育事业发展和教师队伍建设的需要，按照国家和省有关公开招聘事业单位工作人员规定，建邺区教育局所属学校面向社会公开招聘27名编制内教师，现就有关事项公告如下： 一、招聘岗位 本次招聘相关信息在南京市建邺区人民政府网(www.njjy.gov.cn)和南京市教育局网（http://e…",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/t20260109_5761561.html",
+      "published": "2026-01-09",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-city-edu",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "1.南京市建邺区教育局所属学校2026年公开招聘教师岗位信息表1.xls",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109535440629169.xls"
+        },
+        {
+          "title": "2.南京市建邺区教育局所属学校2026年公开招聘教师岗位信息表2.xls",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109535441297760.xls"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-788b26cd97dec79c612a",
+      "title": "南京市鼓楼区教育局所属学校2026年1月公开招聘新教师公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "欢迎访问南京市教育局网站 | > > 责任编辑： 文章来源：南京市教育局 发布时间：2026-01-09 13:55 阅读次数：显示稿件总访问量 根据南京市鼓楼区教育事业发展和教师队伍建设的需要，按照国家和省有关公开招聘事业单位工作人员规定，南京市鼓楼区教育局所属中学（含南京商业学校）、小学（含特教学校）面向社会公开招聘38名编制内新教师。现就有关事项公告如下： 一、招聘岗位 本次招聘相关信息在南京市鼓楼区人民政府网（http://www.njgl.gov.cn）、南京市教…",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/t20260109_5761506.html",
+      "published": "2026-01-09",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-city-edu",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "1.南京市鼓楼区教育局所属学校2026年1月公开招聘新教师岗位信息表.xlsx",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109503640076274.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-cb6f5b54a09056815ed5",
+      "title": "南京市秦淮区教育局所属学校2026年1月公开招聘教师公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "欢迎访问南京市教育局网站 | > > 责任编辑： 文章来源：南京市教育局 发布时间：2026-01-09 13:41 阅读次数：显示稿件总访问量 秦事招公告〔2026〕1号 为更好地选拔优秀适岗人才，充实师资队伍，满足南京市秦淮区教育事业发展和教师队伍建设需要，按照国家和省有关公开招聘事业单位工作人员规定，南京市秦淮区教育局所属中学、中等职业学校、小学面向社会公开招聘60名编制内教师，现将有关事项公告如下： 一、招聘岗位 本次招聘相关信息在秦淮区人民政府网（http://w…",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/t20260109_5761503.html",
+      "published": "2026-01-09",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-city-edu",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "1.南京市秦淮区教育局所属学校2026年1月公开招聘教师岗位信息表.xlsx",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109491729165572.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-3372ac933dcc75285608",
+      "title": "南京市栖霞区2026年公开招聘教师公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "欢迎访问南京市教育局网站 | > > 责任编辑： 文章来源：南京市教育局 发布时间：2026-01-09 10:58 阅读次数：显示稿件总访问量 宁栖事招公告〔2026〕1号 为加强我区教师队伍建设，根据《江苏省事业单位公开招聘人员办法》（苏办发〔2020〕9号）精神，2026年栖霞区教育系统13所学校面向社会公开招聘32名编制内教师。现将有关事项公告如下： 一、招聘岗位 本次招聘相关信息在南京市栖霞区人民政府网（http://www.njqxq.gov.cn）、南京市教育…",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/t20260109_5761403.html",
+      "published": "2026-01-09",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-city-edu",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "1.南京市栖霞区2026年中小学公开招聘教师岗位信息表.xls",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109397263929481.xls"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-167647c8592bbccbfa38",
+      "title": "2026年南京市六合区教育局所属事业单位公开招聘教师公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "欢迎访问南京市教育局网站 | > > 责任编辑： 文章来源：南京市六合区教育局 发布时间：2026-01-09 14:47 阅读次数：显示稿件总访问量 宁六事招公告〔2026〕1号 根据教育事业发展和教师队伍建设需要，按照国家和省市有关公开招聘事业单位工作人员规定，六合区教育局所属事业单位面向社会公开招聘46名编制内教师。现将有关事项公告如下。 一、招聘岗位 本次招聘相关信息在南京市教育局网（http://edu.nanjing.gov.cn）、六合区人民政府网（http:…",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/t20260108_5759945.html",
+      "published": "2026-01-09",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-city-edu",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "1.2026年南京市六合区教育局所属事业单位公开招聘教师岗位需求信息表.xlsx",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260108561341527768.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-09b698b36169701305f5",
+      "title": "南京市江宁区2026年1月公开招聘教师公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "欢迎访问南京市教育局网站 | > > 责任编辑： 文章来源：南京市江宁区教育局 发布时间：2026-01-08 17:23 阅读次数：显示稿件总访问量 江宁事招公告（R）〔2026〕1号 为加强南京市江宁区教育局所属学校教师队伍建设，按照国家和省有关公开招聘事业单位工作人员规定，2026年南京市江宁区教育局所属公办中学、职业学校和特殊教育学校面向社会公开招聘455名编制内教师。现就有关事项公告如下： 一、招聘岗位 本次招聘的相关信息在南京市江宁区人民政府网（www.jian…",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/t20260108_5760923.html",
+      "published": "2026-01-08",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-city-edu",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "1.南京市江宁区教育局所属学校2026年1月公开招聘教师岗位信息表（一）.xlsx",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260108624578273160.xlsx"
+        },
+        {
+          "title": "2.南京市江宁区教育局所属学校2026年1月公开招聘教师岗位信息表（二）.xlsx",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260108624579190924.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-3169f6eaf20e54abab1f",
+      "title": "南京市教育局直属学校2026年1月公开招聘教师公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "欢迎访问南京市教育局网站 | > > 责任编辑： 文章来源：南京市教育局 发布时间：2026-01-08 10:09 阅读次数：显示稿件总访问量 宁事招公告（R）〔2026〕1号 根据教育事业发展和教师队伍建设需要，按照国家和省有关公开招聘事业单位工作人员规定，南京市教育局直属12所学校面向社会公开招聘103名编制内教师。现就有关事项公告如下。 一、招聘岗位 本次招聘相关信息在南京市人力资源和社会保障局网（http://rsj.nanjing.gov.cn）、南京市教育局网…",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/t20260108_5759566.html",
+      "published": "2026-01-08",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-city-edu",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "1.南京市教育局直属学校2026年1月公开招聘教师岗位信息表1.xlsx",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260108363987453758.xlsx"
+        },
+        {
+          "title": "2.南京市教育局直属学校2026年1月公开招聘教师岗位信息表2.xlsx",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260108363988168520.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-bfe9bdffe8ab311e4f54",
@@ -1450,11 +2732,35 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-81c0e3263889ed88e947",
+      "title": "南京公共交通（集团）有限公司公开招聘简章",
+      "employer": "南京公共交通（集团）有限公司",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "欢迎光临南京公共交通（集团）有限公司官网 服务热线：96155 > 通知公告 > 招聘启事 >正文 南京公共交通（集团）有限公司为南京市城市建设投资控股（集团）有限责任公司全资子公司，始创于1931年5月，至今已有90余年历史。2012年7月按照市委、市政府要求，整合成立公交集团。多年来，公交集团秉承服务为民的宗旨，深化主业经营、强化辅业发展，已形成以城市公交、场站建管为主业，兼有教培、物业、广告等产业的格局，是江苏省地面城市公共交通行业中规模最大的企业。 为适应企业发展需…",
+      "url": "https://www.njgongjiao.com/zpqs/8717",
+      "published": "2025-12-10",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-employer-bus",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "附件1 岗位需求表.docx附件1 岗位需求表.docx",
+          "url": "https://www.njgongjiao.com/uploads/file/20251210/6390099936167405966644875.docx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-70610291c34fbc0156c0",
@@ -1470,11 +2776,35 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-njou",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-e4e8e0f13f86db6be7f8",
+      "title": "南京市教育系统部分事业单位2025年11月公开招聘教师公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "欢迎访问南京市教育局网站 | > > 责任编辑： 文章来源：南京市教育局 发布时间：2025-11-21 10:56 阅读次数：显示稿件总访问量 宁事招公告（R）〔2025〕22号 根据教育事业发展和教师队伍建设需要，按照国家和省有关公开招聘事业单位工作人员规定，南京市教育系统38家事业单位面向社会公开招聘415名编制内教师。现将有关事项公告如下。 一、招聘岗位 本次招聘相关信息在南京市人力资源和社会保障局网（http://rsj.nanjing.gov.cn）、南京市教育…",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202511/t20251121_5695239.html",
+      "published": "2025-11-21",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-city-edu",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "1.南京市教育系统部分事业单位2025年11月公开招聘教师岗位需求表.pdf1.南京市教育系统部分事业单位2025年11月公开招聘教师岗位需求表.pdf",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202511/P020251121400266365039.pdf"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-db33e920798c036610c0",
@@ -1485,16 +2815,15 @@ export const recruitmentFeed = {
       "requirement": "招聘岗位： 学部 岗位 岗位要求 小学 英语 硕士研究生及以上学历（第一学历须为全日制本科），英语相关专业，本科或研究生阶段须为师范教育专业。 初、高中 语文、数学、英语 物理、化学、政治、历史、地理、生物 硕士研究生及以上学历（第一学历须为全日制本科），相关专业毕业； 或本科及以上学历，中学一级及以上职称，至少有一轮循环教学的工作经历。 其他条件： 1.拥有教育情怀，专业素养深厚。身体健康，师德优秀。性格阳光，仪表端庄，亲和力强。 2.所学专业、教师资格证任教学科、应聘学…",
       "url": "https://www.nsfz.cn/index/articlelists/details/pid/25/article_cate_id/57/article_id/10002046.html",
       "published": "2025-09-24",
-      "deadline": "",
-      "closed": false,
-      "checked": "2026-11-23",
-      "sourceId": "nj-nsfz-jiangning",
-      "recordType": "notice",
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
       "applicationStart": "",
+      "deadline": "",
       "windowVerified": false,
       "applicationStatus": "unknown",
-      "availability": "stale"
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-nsfz-jiangning",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-cdb0544081465b413713",
@@ -1510,11 +2839,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-ae4b66c954577bd55f95",
@@ -1525,16 +2853,35 @@ export const recruitmentFeed = {
       "requirement": "根据学校工作需要，现面向校内、校外公开招聘中学部宿舍午休管理员（兼职）6名，具体要求如下: 一．岗位职责与要求 1．按规定的时间准时打卡上、下班，上班时间：工作日11：30-14：00。 2．负责午休生生活指导、卫生安全检查、宿舍文化布置、学生自管会指导、各类工作台帐等工作；负责学生学期生活成绩评定工作；负责开学前及学期结束后学生宿舍卫生打扫、物资收发工作。 3．每周一上午10:00-10:40参加生活区例会及其他临时会议。 4．学生满意度调查满意率不得低于70%。 二、报…",
       "url": "https://www.nsfz.cn/index/articlelists/details/pid/25/article_cate_id/57/article_id/10001884.html",
       "published": "2025-08-18",
-      "deadline": "",
-      "closed": false,
-      "checked": "2026-11-23",
-      "sourceId": "nj-nsfz-jiangning",
-      "recordType": "notice",
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
       "applicationStart": "",
+      "deadline": "",
       "windowVerified": false,
       "applicationStatus": "unknown",
-      "availability": "stale"
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-nsfz-jiangning",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-5473198948d68f33a237",
+      "title": "南京公共交通（集团）有限公司招聘公告",
+      "employer": "南京公共交通（集团）有限公司",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "欢迎光临南京公共交通（集团）有限公司官网 服务热线：96155 > 通知公告 > 招聘启事 >正文 南京公交始创于1931年，2012年按照现代企业制度，资源整合为南京公共交通(集团)有限公司，形成以城市公交、场站建管为主业，兼有广告传媒、投资、物业、教育培训等产业格局，是省内城市公共交通行业中规模最大的企业。集团所属的南京市公用事业技工学校是江苏省高技能人才培养示范基地、南京市高技能人才培训基地和南京大型客车维修公共实训基地。建校以来，坚持“立足企业，服务社会”的办学宗旨…",
+      "url": "https://www.njgongjiao.com/zpqs/7897",
+      "published": "2025-08-18",
+      "applicationStart": "2025-05-21",
+      "deadline": "2025-09-30",
+      "windowVerified": true,
+      "deadlineTime": "17:00",
+      "applicationStatus": "closed",
+      "closed": true,
+      "checked": "2026-12-01",
+      "sourceId": "nj-employer-bus",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-23a855527a494b092669",
@@ -1550,10 +2897,30 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-nfls",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-764121832909a11ab394",
+      "title": "Gen-X Future Leader Program",
+      "employer": "金斯瑞 GenScript",
+      "city": "南京",
+      "roleIds": [],
+      "url": "https://job-boards.greenhouse.io/genscript/jobs/4800713007",
+      "requirement": "Unleash Your Potential with Gen-X at GenScript! GenScript Biotech, a global leader in life sciences services and products, is proud to present the Gen-X Program. We are on the lookout for brilliant minds in life sciences to join our dynami…",
+      "published": "2025-07-27",
+      "checked": "2026-12-01",
+      "recordType": "notice",
+      "sourceId": "nj-genscript-board",
+      "activeListing": true,
+      "windowVerified": false,
+      "applicationStart": "",
+      "deadline": "",
+      "closed": false,
+      "applicationStatus": "unknown",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-2e456d4f9e9f23205b56",
@@ -1569,11 +2936,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-08247808844fba5914b2",
@@ -1589,11 +2955,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-7cde5c7b415d6f6c736d",
@@ -1604,16 +2969,15 @@ export const recruitmentFeed = {
       "requirement": "方山脚下，九龙湖畔，百年附中的文脉绵延于此。南京东南实验学校（原南京师范大学附属中学江宁分校）是一所涵盖幼儿园、小学、初中、高中、国际高中，规模大、层次高的现代化学校。学校致力于培养以天下为己任，具有健全人格和创新精神的现代公民，建构了十五年一贯制立体化与一体化有机统一的校本课程体系，以适应不同层次、不同兴趣和不同能力倾向的学生个性化成长的需要，为每一个孩子终身健康、一生幸福奠基。 多年来，学校以应有的责任担当和高品质的办学质量赢得社会广泛认可。学校获评江苏省“五一劳动奖状…",
       "url": "https://www.nsfz.cn/index/articlelists/details/pid/25/article_cate_id/57/article_id/10001708.html",
       "published": "2025-06-18",
-      "deadline": "",
-      "closed": false,
-      "checked": "2026-11-23",
-      "sourceId": "nj-nsfz-jiangning",
-      "recordType": "notice",
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
       "applicationStart": "",
+      "deadline": "",
       "windowVerified": false,
       "applicationStatus": "unknown",
-      "availability": "stale"
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-nsfz-jiangning",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-6b13de5d6ac16d3d2faf",
@@ -1624,16 +2988,15 @@ export const recruitmentFeed = {
       "requirement": "方山脚下，九龙湖畔，百年附中的文脉绵延于此。南京东南实验学校（原南京师范大学附属中学江宁分校）是一所涵盖幼儿园、小学、初中、高中、国际高中，规模大、层次高的现代化学校。学校致力于培养以天下为己任，具有健全人格和创新精神的现代公民，建构了十五年一贯制立体化与一体化有机统一的校本课程体系，以适应不同层次、不同兴趣和不同能力倾向的学生个性化成长的需要，为每一个孩子终身健康、一生幸福奠基。 多年来，学校以应有的责任担当和高品质的办学质量赢得社会广泛认可。学校获评江苏省“五一劳动奖状…",
       "url": "https://www.nsfz.cn/index/articlelists/details/pid/25/article_cate_id/57/article_id/10001622.html",
       "published": "2025-06-13",
-      "deadline": "",
-      "closed": false,
-      "checked": "2026-11-23",
-      "sourceId": "nj-nsfz-jiangning",
-      "recordType": "notice",
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
       "applicationStart": "",
+      "deadline": "",
       "windowVerified": false,
       "applicationStatus": "unknown",
-      "availability": "stale"
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-nsfz-jiangning",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-22c4d1553b83af059f87",
@@ -1649,11 +3012,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-dced1402d78998f83cf9",
@@ -1669,11 +3031,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-df008325923057fcd368",
@@ -1689,7 +3050,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -1698,8 +3059,32 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/e0/85/9c5da35244c082d4b17bf9c84a74/af750642-5c16-4703-9b82-33819c4c8cfd.xlsx"
         }
       ],
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-76a91de99b244257ae05",
+      "title": "南京市教育局部分直属学校2025年5月公开招聘高层次人才、紧缺人才公告",
+      "employer": "",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "欢迎访问南京市教育局网站 | > > 责任编辑： 文章来源：南京市教育局 发布时间：2025-05-26 16:07 阅读次数：显示稿件总访问量 宁事招公告（R）〔2025〕11号 为更好地选拔优秀人才，优化人员结构，促进事业发展，根据《江苏省事业单位公开招聘人员办法》（苏办发〔2020〕9号）、《市委组织部 市人力资源和社会保障局关于做好〈江苏省事业单位公开招聘人员办法〉贯彻落实工作有关事项的通知》（宁人社〔2020〕84号）和《市委组织部 市人力资源和社会保障局转发〈省…",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202505/t20250526_5570344.html",
+      "published": "2025-05-26",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-city-edu",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "1.南京市教育局部分直属学校2025年5月公开招聘高层次人才、紧缺人才岗位信息表.xlsx",
+          "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202505/P020250526584349420543.xlsx"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-34b0f8a10357a94720aa",
@@ -1715,10 +3100,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-niit",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-e7e0dad8a1fa56612b72",
@@ -1734,11 +3119,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-njou",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-7bfbc0b467b35ceb0185",
@@ -1754,11 +3138,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-61f41f4fc1a1e1d2be75",
@@ -1769,16 +3152,15 @@ export const recruitmentFeed = {
       "requirement": "方山脚下，九龙湖畔，百年附中的文脉绵延于此。南京东南实验学校（原南京师范大学附属中学江宁分校）是一所涵盖幼儿园、小学、初中、高中、国际高中，规模大、层次高的现代化学校。学校致力于培养以天下为己任，具有健全人格和创新精神的现代公民，建构了十五年一贯制立体化与一体化有机统一的校本课程体系，以适应不同层次、不同兴趣和不同能力倾向的学生个性化成长的需要，为每一个孩子终身健康、一生幸福奠基。 多年来，学校以应有的责任担当和高品质的办学质量赢得社会广泛认可。学校获评江苏省“五一劳动奖状…",
       "url": "https://www.nsfz.cn/index/articlelists/details/pid/25/article_cate_id/57/article_id/10001203.html",
       "published": "2025-05-08",
-      "deadline": "",
-      "closed": false,
-      "checked": "2026-11-23",
-      "sourceId": "nj-nsfz-jiangning",
-      "recordType": "notice",
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
       "applicationStart": "",
+      "deadline": "",
       "windowVerified": false,
       "applicationStatus": "unknown",
-      "availability": "stale"
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-nsfz-jiangning",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-d5dfd0b4387caf841deb",
@@ -1789,16 +3171,15 @@ export const recruitmentFeed = {
       "requirement": "方山脚下，九龙湖畔，百年附中的文脉绵延于此。南京师范大学附属中学江宁分校是一所涵盖幼儿园、小学、初中、高中、国际高中，规模大、层次高的现代化学校。学校致力于培养以天下为己任，具有健全人格和创新精神的现代公民，建构了十五年一贯制立体化与一体化有机统一的校本课程体系，以适应不同层次、不同兴趣和不同能力倾向的学生个性化成长的需要，为每一个孩子终身健康、一生幸福奠基。 多年来，学校以应有的责任担当和高品质的办学质量赢得社会广泛认可。学校获评江苏省“五一劳动奖状”“南京市先进民办学校…",
       "url": "https://www.nsfz.cn/index/articlelists/details/pid/25/article_cate_id/57/article_id/10002065.html",
       "published": "2025-05-01",
-      "deadline": "",
-      "closed": false,
-      "checked": "2026-11-23",
-      "sourceId": "nj-nsfz-jiangning",
-      "recordType": "notice",
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
       "applicationStart": "",
+      "deadline": "",
       "windowVerified": false,
       "applicationStatus": "unknown",
-      "availability": "stale"
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-nsfz-jiangning",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-40b3d77dc8cb12bb282e",
@@ -1809,16 +3190,15 @@ export const recruitmentFeed = {
       "requirement": "方山脚下，九龙湖畔，百年附中的文脉绵延于此。南京师范大学附属中学江宁分校是一所涵盖幼儿园、小学、初中、高中、国际高中，规模大、层次高的现代化学校。学校致力于培养以天下为己任，具有健全人格和创新精神的现代公民，建构了十五年一贯制立体化与一体化有机统一的校本课程体系，以适应不同层次、不同兴趣和不同能力倾向的学生个性化成长的需要，为每一个孩子终身健康、一生幸福奠基。 多年来，学校以应有的责任担当和高品质的办学质量赢得社会广泛认可。学校获评江苏省“五一劳动奖状”“南京市先进民办学校…",
       "url": "https://www.nsfz.cn/index/articlelists/details/pid/25/article_cate_id/57/article_id/10001164.html",
       "published": "2025-05-01",
-      "deadline": "",
-      "closed": false,
-      "checked": "2026-11-23",
-      "sourceId": "nj-nsfz-jiangning",
-      "recordType": "notice",
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
       "applicationStart": "",
+      "deadline": "",
       "windowVerified": false,
       "applicationStatus": "unknown",
-      "availability": "stale"
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-nsfz-jiangning",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-4c37e936f1a35c0afecd",
@@ -1834,10 +3214,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-jmi",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-a85b6bc62f02888f4b77",
@@ -1848,12 +3228,12 @@ export const recruitmentFeed = {
       "requirement": "为更好地选拔优秀人才，充实人员队伍，优化人员结构，南京邮电大学现面向社会公开招聘工作人员，有关事项公告如下： 一、应聘基本条件 1.拥护党的路线、方针、政策，热爱祖国，热爱教育事业，遵纪守法，具有良好的思想政治素质。 2.有较强的事业心和责任感，有良好的职业道德，能够吃苦耐劳，具有团队合作精神，身心健康，工作细致，注重效率。 3.应聘人员须有国家认可的学历及相应学位，且与所需专业相对应；应届毕业生应于2025年8月31日前取得相应学历学位。 4.应聘人员年龄不超过30周岁，…",
       "url": "https://rsc.njupt.edu.cn/2025/0428/c587a282758/page.htm",
       "published": "2025-04-28",
-      "applicationStart": "",
-      "deadline": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "closed": false,
-      "checked": "2026-11-29",
+      "applicationStart": "2025-04-28",
+      "deadline": "2025-05-11",
+      "windowVerified": true,
+      "applicationStatus": "closed",
+      "closed": true,
+      "checked": "2026-12-01",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -1862,8 +3242,7 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/43/1b/ac68f9fc4009927e2eb392d94920/812f9129-f89b-42fc-b16c-dc64d7ff0b83.xlsx"
         }
       ],
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-0227c845e85147121031",
@@ -1879,10 +3258,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-nfls",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-251c5e6d0c10008a9d39",
@@ -1898,10 +3277,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "general-chengdu-mountain",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-5a0fc31f9bd26d017c7a",
@@ -1917,10 +3296,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-nfls",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-ae83367d4f7b80d5e4dd",
@@ -1936,11 +3315,29 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-bcfc23bc85f7297e70d0",
+      "title": "中国科学院南京天光所高层次人才招聘启事",
+      "employer": "中国科学院南京天文光学技术研究所",
+      "city": "",
+      "roleIds": [],
+      "requirement": "中国科学院南京天文光学技术研究所（简称：南京天光所）成立于1958年，首批进入中国科学院知识创新工程，是我国天文技术研究与发展的重要基地、国家大中型天文望远镜及仪器设备的研制基地，以及天文技术与方法高级人才的培养基地。 南京天光所一直致力于研究和发展与现代天文学密切相关的高新技术，同时注重将天文技术服务于国家战略需求。成功研制了Ⅱ型光电等高仪、太阳磁场望远镜、1.26米红外望远镜、2.16米天文望远镜、13.7米毫米波射电望远镜、太阳精细结构望远镜、多通道太阳望远镜、折轴阶…",
+      "url": "https://niaot.cas.cn/xwzx/tzgg_185187/202503/t20250313_7553220.html",
+      "published": "2025-03-13",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-employer-niaot",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-a16d247f363cc66de71f",
@@ -1956,11 +3353,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-4d0ffa62bcefa0bf1cc7",
@@ -1976,11 +3372,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-46a11768090a3c12cbf8",
@@ -1991,12 +3386,12 @@ export const recruitmentFeed = {
       "requirement": "为更好地选拔优秀人才，充实人员队伍，优化人员结构，南京邮电大学现面向社会公开招聘工作人员，有关事项公告如下： 一、应聘基本条件 1.拥护党的路线、方针、政策，热爱祖国，热爱教育事业，遵纪守法，具有良好的思想政治素质。 2.有较强的事业心和责任感，有良好的职业道德，能够吃苦耐劳，具有团队合作精神，身心健康，工作细致，注重效率。 3.应聘人员须有国家认可的学历及相应学位，且与所需专业相对应；应届毕业生应于2025年8月31日前取得相应学历学位。 4.应聘人员年龄不超过30周岁，…",
       "url": "https://rsc.njupt.edu.cn/2025/0213/c587a278342/page.htm",
       "published": "2025-02-13",
-      "applicationStart": "",
-      "deadline": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "closed": false,
-      "checked": "2026-11-29",
+      "applicationStart": "2025-02-13",
+      "deadline": "2025-02-26",
+      "windowVerified": true,
+      "applicationStatus": "closed",
+      "closed": true,
+      "checked": "2026-12-01",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -2005,8 +3400,7 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/99/70/a6c4b3994013ba09c401c4e8ccbf/82d92b04-efca-4717-8cc5-815c963bbd3c.xlsx"
         }
       ],
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-fbfe296a6cd6a32d4ade",
@@ -2022,10 +3416,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-nfls",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-37bfef973b327673b397",
@@ -2041,10 +3435,10 @@ export const recruitmentFeed = {
       "windowVerified": true,
       "applicationStatus": "closed",
       "closed": true,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-no1-middle",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-a798edcdb7823c2867d9",
@@ -2055,12 +3449,12 @@ export const recruitmentFeed = {
       "requirement": "为更好地选拔优秀人才，充实人员队伍，优化人员结构，南京邮电大学现面向社会公开招聘工作人员，有关事项公告如下： 一、应聘基本条件 1.拥护党的路线、方针、政策，热爱祖国，热爱教育事业，遵纪守法，具有良好的思想政治素质。 2.有较强的事业心和责任感，有良好的职业道德，能够吃苦耐劳，具有团队合作精神，身心健康，工作细致，注重效率。 3.应聘人员须有国家认可的学历及相应学位，且与所需专业相对应；应届毕业生应于2024年8月31日前取得相应学历学位。 4.应聘人员年龄不超过30周岁，…",
       "url": "https://rsc.njupt.edu.cn/2024/1009/c587a270929/page.htm",
       "published": "2024-10-09",
-      "applicationStart": "",
-      "deadline": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "closed": false,
-      "checked": "2026-11-29",
+      "applicationStart": "2024-10-09",
+      "deadline": "2024-10-22",
+      "windowVerified": true,
+      "applicationStatus": "closed",
+      "closed": true,
+      "checked": "2026-12-01",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -2069,8 +3463,7 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/64/22/7c6dabd54834b79dc774e48cca7d/603186a7-af73-4e01-affa-1901a472ea98.xlsx"
         }
       ],
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-ce63a2095ab64fd15001",
@@ -2086,10 +3479,10 @@ export const recruitmentFeed = {
       "windowVerified": true,
       "applicationStatus": "closed",
       "closed": true,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-no1-middle",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-a4d86797f7e95a3eda0a",
@@ -2105,10 +3498,10 @@ export const recruitmentFeed = {
       "windowVerified": true,
       "applicationStatus": "closed",
       "closed": true,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-no1-middle",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-813b0f62a66728047863",
@@ -2124,11 +3517,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-5be2b19a670ff10a48b3",
@@ -2144,10 +3536,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-nfls",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-f20ea9e92e49ff01917f",
@@ -2163,11 +3555,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-51f69b502274cd53227f",
@@ -2183,11 +3574,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-559fd768320dcba09b0e",
@@ -2198,12 +3588,12 @@ export const recruitmentFeed = {
       "requirement": "为更好地选拔优秀人才，充实人员队伍，优化人员结构，南京邮电大学现面向社会公开招聘工作人员，有关事项公告如下： 一、应聘基本条件 1.拥护党的路线、方针、政策，热爱祖国，热爱教育事业，遵纪守法，具有良好的思想政治素质。 2.有较强的事业心和责任感，有良好的职业道德，能够吃苦耐劳，具有团队合作精神，身心健康，工作细致，注重效率。 3.应聘人员须有国家认可的学历及相应学位，且与所需专业相对应；应届毕业生应于2024年8月31日前取得相应学历学位。 4.应聘人员年龄不超过30周岁，…",
       "url": "https://rsc.njupt.edu.cn/2024/0705/c587a267504/page.htm",
       "published": "2024-07-05",
-      "applicationStart": "",
-      "deadline": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "closed": false,
-      "checked": "2026-11-29",
+      "applicationStart": "2024-07-05",
+      "deadline": "2024-07-19",
+      "windowVerified": true,
+      "applicationStatus": "closed",
+      "closed": true,
+      "checked": "2026-12-01",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -2212,8 +3602,7 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/d6/68/f9be46c749cd9abe1cd5cdcdac81/38e6e847-5a7e-4b0a-9a87-b7c220bf6dc5.xlsx"
         }
       ],
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-5e5435c5dd0d3e831925",
@@ -2229,7 +3618,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -2238,8 +3627,7 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/e7/38/23cad9d84f208674a35ab04a7fca/04c8dc52-0925-4650-ada3-9fe2a3597463.xlsx"
         }
       ],
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-4774b47b4a71be0f4086",
@@ -2255,10 +3643,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-niit",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-67321fc20a1c619f2e7c",
@@ -2274,11 +3662,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-bdc5de6dfd030cd32851",
@@ -2295,7 +3682,7 @@ export const recruitmentFeed = {
       "conditionalVacancy": true,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-jmi",
       "recordType": "notice",
       "positionTables": [
@@ -2304,7 +3691,7 @@ export const recruitmentFeed = {
           "url": "https://www.jmi.edu.cn/_upload/article/files/33/30/c5b073c545f4a844724eebd36af7/9e68a1d0-32d7-4c68-b6cf-5d77131ca23f.xlsx"
         }
       ],
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-46b6fe7435d68ed0d60e",
@@ -2320,10 +3707,10 @@ export const recruitmentFeed = {
       "windowVerified": true,
       "applicationStatus": "closed",
       "closed": true,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-no1-middle",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-29b804fd040c72637782",
@@ -2339,10 +3726,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "general-nanjing-palaeontology",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-62d2aba2f4dec3d6e408",
@@ -2358,10 +3745,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-niit",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-688a5020e895e349658e",
@@ -2377,11 +3764,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-7b463927b2a5eb9ebd3c",
@@ -2397,7 +3783,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-jmi",
       "recordType": "notice",
       "positionTables": [
@@ -2406,7 +3792,7 @@ export const recruitmentFeed = {
           "url": "https://www.jmi.edu.cn/_upload/article/files/3f/97/ca71683d4be9a3fdb7f01d924d2c/5a2bacba-e8de-4914-8a37-a5a38c2f1c63.xlsx"
         }
       ],
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-1deaa37979410cd1491c",
@@ -2422,11 +3808,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-47b7795e45fbb074a4fc",
@@ -2442,10 +3827,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-7eb620f542101c8d35ea",
@@ -2461,10 +3846,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-0fd65162452d3428a1db",
@@ -2480,10 +3865,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-niit",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-258e56bf0766c07307d4",
@@ -2499,10 +3884,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-7ae2a7b981c54bf16c3e",
@@ -2518,10 +3903,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-e480e64ed5d0109adc0b",
@@ -2537,10 +3922,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "general-nanjing-palaeontology",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-50425689dd04abef4fc1",
@@ -2556,10 +3941,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-niit",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-0dc293aef75c92a9e728",
@@ -2575,10 +3960,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-b48a4d3aecf467102b9b",
@@ -2594,10 +3979,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-niit",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-1c7cda3b781436e524de",
@@ -2613,10 +3998,111 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-73eaa843e0683a34cbdc",
+      "title": "南京新城现代有轨电车有限公司招聘启事",
+      "employer": "南京公共交通（集团）有限公司",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "欢迎光临南京公共交通（集团）有限公司官网 服务热线：96155 > 通知公告 > 招聘启事 >正文 根据公司发展需要，面向社会公开招聘有轨电车司机，具体要求如下： 1、岗位： 有轨电车司机 2、招聘要求：南京本地户籍、身体健康、年龄20周岁以上30周岁以下、全日制大专及以上学历，身高男172CM、女160CM以上，双目裸视均在0.8以上。有道路客车、轨道客车从业经验和机电及相关专业者优先；A/B/C照1年驾龄以上者优先；中共党员、退伍军人优先。报名时间：2018年3 月 9…",
+      "url": "https://www.njgongjiao.com/zpqs/58",
+      "published": "2018-03-09",
+      "applicationStart": "2018-03-09",
+      "deadline": "2018-03-10",
+      "windowVerified": true,
+      "applicationStatus": "closed",
+      "closed": true,
+      "checked": "2026-12-01",
+      "sourceId": "nj-employer-bus",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-786d62c80ccecc9e2eba",
+      "title": "2026-12-01 种业公司组团招聘",
+      "employer": "",
+      "city": "",
+      "roleIds": [],
+      "requirement": ">> >> >>",
+      "url": "https://yan.sicau.edu.cn/info/1038/20849.htm",
+      "published": "",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "general-sicau-employment",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-4a2235561f4f8d28ec9b",
+      "title": "2026-12-01 伊利集团液态奶事业部西南营销总部招聘",
+      "employer": "",
+      "city": "",
+      "roleIds": [],
+      "requirement": ">> >> >>",
+      "url": "https://yan.sicau.edu.cn/info/1038/20839.htm",
+      "published": "",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "general-sicau-employment",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-3c83a3f953c078c414a1",
+      "title": "2026-11-30 电子科技大学2026年其他专业技术岗位招聘公告",
+      "employer": "",
+      "city": "",
+      "roleIds": [],
+      "requirement": ">> >> >>",
+      "url": "https://yan.sicau.edu.cn/info/1038/20819.htm",
+      "published": "",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "general-sicau-employment",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "《电子科技大学2026年其他专业技术岗位公开招聘计划表》.pdf",
+          "url": "https://yan.sicau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1553038503&wbfileid=5DE3BAB039651C2F65E253842E312B8C"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-9fb82c823d3681b08108",
+      "title": "2026-11-30 国企公开招聘",
+      "employer": "",
+      "city": "",
+      "roleIds": [],
+      "requirement": ">> >> >>",
+      "url": "https://yan.sicau.edu.cn/info/1038/20809.htm",
+      "published": "",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "general-sicau-employment",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-3dad6277036440188251",
@@ -2632,11 +4118,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-84a9f8f79420a8e4e99e",
@@ -2652,11 +4137,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-ac209b5706f86d9f7d77",
@@ -2672,11 +4156,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-f5ef9412819687cdb20f",
@@ -2692,11 +4175,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-66ec9cf67b5fbb86c000",
@@ -2712,7 +4194,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
       "positionTables": [
@@ -2721,8 +4203,7 @@ export const recruitmentFeed = {
           "url": "https://yan.sicau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1553038503&wbfileid=01E64E4C66987D1531B71C247B71B122"
         }
       ],
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-241c995b3b5cadd48338",
@@ -2738,11 +4219,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-965027fc510596fa125f",
@@ -2758,7 +4238,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
       "positionTables": [
@@ -2767,8 +4247,7 @@ export const recruitmentFeed = {
           "url": "https://yan.sicau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1553038503&wbfileid=88A55BB80AC8B02EA3CC10D669738A7E"
         }
       ],
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-631fc941c323486e70b3",
@@ -2784,11 +4263,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-8d42351ac74384d23a10",
@@ -2804,11 +4282,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-29",
+      "checked": "2026-12-01",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-11-29T15:45:34+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-9543f6695e5d3c2c2409",
@@ -2824,10 +4301,168 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-nis-2027-design",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-d3273b9f2f59e7c6afc6",
+      "title": "产品经理",
+      "employer": "南京合信自动化有限公司",
+      "city": "南京",
+      "roleIds": [
+        "product-manager"
+      ],
+      "requirement": "工作地点：南京 学历要求：本科 薪资范围：面议 岗位职责： 1. 负责公司工业软件产品项目的实施交付，项目管理等工作。 2. 负责编写相关方案，包含但不限于项目建设方案，实施方案，项目计划，验收文档等。 3、负责项目相关方之间的的沟通和协调，定时向项目内外部主管领导进行汇报项目实施进展情况，以及实施过程中的相关问题和建议方案。 4. 负责组织产品总体设计。 5. 根据需求进行上位机软件框架搭建; 6. 发起产品研发任务，并全程督导产品研发进度与质量，负责产品相关部门间的业务…",
+      "url": "https://www.hecingp.com/job_details_1/9.html",
+      "published": "",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-market-hecingp-social",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-03f0d31c612df39b1d5f",
+      "title": "后端开发工程师",
+      "employer": "南京合信自动化有限公司",
+      "city": "南京",
+      "roleIds": [
+        "backend-engineer"
+      ],
+      "requirement": "工作地点：南京 学历要求：本科 薪资范围：面议 岗位职责： 1. 深入理解分析业务需求，了解行业先进的数字化产品，能够进行同行产品功能对比，为软件开发和运行提供模型设计，对模块业务合理性、可扩展性和快速迭代负责。 2. 根据业务需求，开展工业企业数字化管理软件开发、测试和部署。 3. 设计含GUI的工业级应用软件， 实现信号采集;实现设备与软件之间的通信和数据传递。 4. 进行日常的数据统计工作，为业务团队提供技术支持。 任职资格： 1. 理工科专业背景;有工业自动化、工业…",
+      "url": "https://www.hecingp.com/job_details_1/8.html",
+      "published": "",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-market-hecingp-social",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-ab718c960fed4a03959e",
+      "title": "焊接工艺工程师",
+      "employer": "南京合信自动化有限公司",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "工作地点：南京 学历要求：本科 薪资范围：面议 岗位职责： 1. 负责焊接工艺评审，协助项目完成产品有关要求，以及制造可行性评估。 2. 负责焊接工艺布局可行性分析，工装设计评审，进度跟踪。 3. 负责制定焊接工艺流程和设计平面布局，审核新项目焊接工艺的可行性，对产品设计的提出改进意见;同时对新焊接设备与工装提出要求，并参与供应商的定点工作。 4. 组织生产工艺优化、改进(质量、效率、成本);实施工艺符合性及有效性检查。 5. 负责设计或选择焊接设备、工装及其他与焊接工艺相…",
+      "url": "https://www.hecingp.com/job_details_1/7.html",
+      "published": "",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-market-hecingp-social",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-2009dcc0649b596980ed",
+      "title": "机器视觉工程师",
+      "employer": "南京合信自动化有限公司",
+      "city": "南京",
+      "roleIds": [],
+      "requirement": "工作地点：南京 学历要求：本科 薪资范围：面议 岗位职责： 1. 作为技术窗口，与客户确认技术需求，并整理为规范性技术文档 。 2. 根据既定的视觉项目需求，完成视觉方案并验证可行性，提供最终技术方案 。 3. 基于VisionPro或者Halcon视觉算法工具，完成视觉项目的开发、编写、调试 。 4. 向其他工程师提供视觉技术支持和必要的内部技术培训。 5. 保证自身负责项目的所有资料完整性和服务器的同步更新(图纸、程序、照片等所有服务器目录下的资料)。 6. 配合部门内…",
+      "url": "https://www.hecingp.com/job_details_1/6.html",
+      "published": "",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-market-hecingp-social",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-9c3efcef7c411f980271",
+      "title": "中级电气工程师",
+      "employer": "南京合信自动化有限公司",
+      "city": "",
+      "roleIds": [],
+      "requirement": "工作地点：南京、长沙、徐州 学历要求：本科 薪资范围：面议 岗位职责： 1、电气部分设计，包括：方案设计、电气原理设计、PLC控制程序设计、元器件选型。 2、电气设备生产过程的协调，解决生产过程中的电气、自动化技术问题。 3、电气设备的现场安装调试，现场分析诊断。 4、熟悉西门子S7-SMART系列或S7-1200，S7-1500系列编程。 任职资格： 1、本科及以上学历，电气相关专业;3~5年工作经验。 2. 负责设备控制部分PLC和HMI程序编写，及调试。 3. 非标设…",
+      "url": "https://www.hecingp.com/job_details_1/5.html",
+      "published": "",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-market-hecingp-social",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-5d53303a6c3db5c65697",
+      "title": "售前机械设计工程师",
+      "employer": "南京合信自动化有限公司",
+      "city": "",
+      "roleIds": [
+        "mechanical-design-engineer"
+      ],
+      "requirement": "工作地点：南京、长沙、徐州 学历要求：本科 薪资范围：面议 职责描述： 1. 负责和客户进行前期交流，了解客户的需求，包括技术要求和供货范围。 2. 和销售部门配合，引导客户、建议优化方案;和销售工程师配合，设计完整的技术方案并且提交给客户。 3. 与客户交流后续的方案细节、澄清和优化;项目成本分析，正式报价;与客户签订技术协议。 4. 组织与客户的对接，包括图纸会签和预验收。 任职资格： 1. 本科及以上学历，机械制造及其自动化、车辆工程、材料成型及控制工程等相关专业，特…",
+      "url": "https://www.hecingp.com/job_details_1/4.html",
+      "published": "",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-market-hecingp-social",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-858b42f346174b618e6c",
+      "title": "项目经理",
+      "employer": "南京合信自动化有限公司",
+      "city": "",
+      "roleIds": [],
+      "requirement": "工作地点：南京、长沙、徐州 学历要求：本科 薪资范围：面议 岗位职责： 1、根据项目交付的要求，制定项目管理计划; 2、通过对工程交付环节优化，保证工程质量，加快进度，按计划节点完成项目预验收; 3、采取多种措施对施工过程在质量、成本、进度、安全等方面实行全面控制，按计划节点完成项目终验收; 4、负责项目现场安全管理、安全培训，做好安全日常检查工作，从而避免发生安全事故发生。 5、按照项目管理流程要求，每日填写报表并且及时反馈，对报表反馈问题及时评审和关闭; 6、负责收集、…",
+      "url": "https://www.hecingp.com/job_details_1/11.html",
+      "published": "",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-market-hecingp-social",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-a2eca5d3d40ffce26608",
+      "title": "销售工程师",
+      "employer": "南京合信自动化有限公司",
+      "city": "",
+      "roleIds": [],
+      "requirement": "工作地点：南京、长沙、徐州 学历要求：大专 薪资范围：面议 岗位职责： 1.根据公司产品、市场战略,收集、筛选客户及项目信息,制定客户的销售计划,进行客户接治,并与客户保持友好关系。 2.负责产品推广、 方案制作,销售合同签订,项目进度跟进，后期回款督促。 3.维护和开拓新的销售渠道和新客户,收集和分析所在行业发展、生产销售、设备管理等信息。 4.行业信息收集分析,包括市场动态和竞争对手动态等。 任职资格: 1.大专以上学历;熟悉行业市场,三年以上机械销售工作经验,具有智能…",
+      "url": "https://www.hecingp.com/job_details_1/10.html",
+      "published": "",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "nj-market-hecingp-social",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-46f17f204c158d6c43fc",
@@ -2843,10 +4478,156 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-30",
+      "checked": "2026-12-01",
       "sourceId": "nj-hankai-page",
       "recordType": "notice",
-      "lastAttempt": "2026-11-30T16:46:04+08:00"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-6ed5216710fb607213c9",
+      "title": "成都兴城投资集团有限公司成都蓉城酒店管理有限公司关于2026年招聘下属酒店人力资源部负责人等岗位的公告 2026-11-26",
+      "employer": "成都兴城投资集团及所属企业招聘公告",
+      "city": "",
+      "roleIds": [],
+      "requirement": "备注: 绿色代表已完成的环节， 红色代表进行中的环节， 灰色代表未进行的环节。 成都兴城投资集团有限公司成都蓉城酒店管理有限公司关于2026年招聘下属酒店人力资源部负责人等岗位的公告 公司简介 成都蓉城酒店管理有限公司是成都兴城集团二级全资子公司，成立于2024年12月，是在成都兴城集团专业化整合发展背景下，由成都兴城文化产业发展投资有限公司更名而来。蓉城酒管公司以专业化酒店运营管理公司为定位，投资或运营天府国际大酒店、成都盛美利亚酒店、青城（豪生）国际酒店、青源国际大酒店…",
+      "url": "https://www.cdxctz.com/giftedinfo.aspx?t=52&ContentId=519",
+      "published": "",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "general-chengdu-xingcheng",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "1.岗位信息",
+          "url": "https://www.cdxctz.com/Uploadfiles/Files/2026-11-26/202611261644478407.pdf"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-56f71f94a4d39e9156be",
+      "title": "成都兴城投资集团有限公司成都蓉城城市管理服务有限公司下属公司2026年11月校园招聘公告 2026-11-26",
+      "employer": "成都兴城投资集团及所属企业招聘公告",
+      "city": "",
+      "roleIds": [],
+      "requirement": "备注: 绿色代表已完成的环节， 红色代表进行中的环节， 灰色代表未进行的环节。 成都兴城投资集团有限公司成都蓉城城市管理服务有限公司下属公司2026年11月校园招聘公告 公司简介 （一）成都润锦城物业服务有限公司由成都蓉城城市管理服务有限公司和成都兴城人居地产投资集团股份有限公司共同注资组建。公司业态涵盖办公楼、住宅、商业、公园等，服务区域遍布成都市主城区、双流、新都、青白江、都江堰、郫都、雅安等。公司现为成都市物业管理协会理事单位，并先后获得“蓉城先锋·暖心物管示范企业”…",
+      "url": "https://www.cdxctz.com/giftedinfo.aspx?t=52&ContentId=518",
+      "published": "",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "general-chengdu-xingcheng",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-b6edc7be05ab8c1ce9b9",
+      "title": "成都兴城投资集团有限公司成都蓉城康养集团有限公司关于2026年招聘养老院储备院长岗等岗位的公告 2026-11-26",
+      "employer": "成都兴城投资集团及所属企业招聘公告",
+      "city": "",
+      "roleIds": [],
+      "requirement": "备注: 绿色代表已完成的环节， 红色代表进行中的环节， 灰色代表未进行的环节。 成都兴城投资集团有限公司成都蓉城康养集团有限公司关于2026年招聘养老院储备院长岗等岗位的公告 公司简介 成都蓉城康养集团有限公司，是成都市属国企成都兴城投资集团有限公司新设成立的专业化公司，致力于补齐成都市康养领域资源要素短板，打造国内知名康养品牌。公司重点以机构养老、社区嵌入式养老为主要业务方向，力争到2030年基本建立覆盖全市的机构养老服务网络，全面铺开社区居家养老服务等增值业务，建立健全…",
+      "url": "https://www.cdxctz.com/giftedinfo.aspx?t=52&ContentId=517",
+      "published": "",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "general-chengdu-xingcheng",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "1. 岗位信息",
+          "url": "https://www.cdxctz.com/Uploadfiles/Files/2026-11-26/202611261644472477.pdf"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-b618120e29874bcbd6a8",
+      "title": "成都兴城投资集团有限公司成都天府绿道建设投资集团有限公司关于2026年招聘财务部会计岗的公告 2026-11-26",
+      "employer": "成都兴城投资集团及所属企业招聘公告",
+      "city": "",
+      "roleIds": [
+        "accountant"
+      ],
+      "requirement": "备注: 绿色代表已完成的环节， 红色代表进行中的环节， 灰色代表未进行的环节。 成都兴城投资集团有限公司成都天府绿道建设投资集团有限公司关于2026年招聘财务部会计岗的公告 公司简介 成都天府绿道建设投资集团有限公司作为成都兴城集团全资二级子公司，是按照成都市委市政府提出的建设美丽宜居公园城市，高标准打造天府绿道体系重大要求组建的市属国有全资企业。公司于2017年6月26日完成工商注册，注册资本金50亿元。主营业务范围包括市政基础设施及其他建设项目投资、建设、运营和维护，建…",
+      "url": "https://www.cdxctz.com/giftedinfo.aspx?t=52&ContentId=516",
+      "published": "",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "general-chengdu-xingcheng",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "1.岗位信息",
+          "url": "https://www.cdxctz.com/Uploadfiles/Files/2026-11-26/202611261636325033.pdf"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-77c39f2e223ce911532c",
+      "title": "成都兴城投资集团有限公司成都天府乡村发展集团有限公司关于2026年招聘财务金融部财务管理岗等岗位的公告 2026-11-26",
+      "employer": "成都兴城投资集团及所属企业招聘公告",
+      "city": "",
+      "roleIds": [],
+      "requirement": "备注: 绿色代表已完成的环节， 红色代表进行中的环节， 灰色代表未进行的环节。 成都兴城投资集团有限公司成都天府乡村发展集团有限公司关于2026年招聘财务金融部财务管理岗等岗位的公告 公司简介 （一）成都天府乡村发展集团有限公司（简称天府乡村公司）是成都兴城投资集团有限公司全资二级子公司，公司成立于2007年6月，前身为始创于2007年的成都市小城镇投资有限公司，2009年并入兴城集团，2021年7月完成改组重塑。目前公司下属全资、控股、参股子公司共12家，资产规模达65亿…",
+      "url": "https://www.cdxctz.com/giftedinfo.aspx?t=52&ContentId=515",
+      "published": "",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "general-chengdu-xingcheng",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "1.岗位信息",
+          "url": "https://www.cdxctz.com/Uploadfiles/Files/2026-11-26/202611261636316390.pdf"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-dc5d509fb46ffad995a0",
+      "title": "成都兴城投资集团有限公司转载天津红日药业股份有限公司关于2026年招聘研发中心药品注册岗等岗位的公告 2026-11-26",
+      "employer": "成都兴城投资集团及所属企业招聘公告",
+      "city": "",
+      "roleIds": [],
+      "requirement": "备注: 绿色代表已完成的环节， 红色代表进行中的环节， 灰色代表未进行的环节。 成都兴城投资集团有限公司转载天津红日药业股份有限公司关于2026年招聘研发中心药品注册岗等岗位的公告 一、公司简介 （一）湖北亿诺瑞生物制药有限公司成立2010年，注册资本13663万元，由上市公司天津红日药业控股98%，位于湖北省黄冈市黄梅县小池镇滨江新区，是一家专注于肝素、分级低分子肝素原料药及新型抗血栓类药物研发、生产、销售一体的高新技术生物制药企业，是湖北唯一、国内领先的肝素多糖类药物产…",
+      "url": "https://www.cdxctz.com/giftedinfo.aspx?t=52&ContentId=514",
+      "published": "",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "general-chengdu-xingcheng",
+      "recordType": "notice",
+      "positionTables": [
+        {
+          "title": "1.《天津红日药业股份有限公司关于2026年招聘研发中心药品注册岗等岗位信息》",
+          "url": "https://www.cdxctz.com/Uploadfiles/Files/2026-11-26/202611261636314102.pdf"
+        }
+      ],
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-62f657793d6c8a3c2a79",
@@ -2857,9 +4638,12 @@ export const recruitmentFeed = {
       "requirement": "备注: 绿色代表已完成的环节， 红色代表进行中的环节， 灰色代表未进行的环节。 成都兴城投资集团有限公司成都蓉城数字科技有限公司关于市场化选聘技术研发部副部长岗位的公告 公司简介 成都蓉城数字科技有限公司前身为成立于2021年2月的成都兴城融晟科技有限公司，注册资本2亿元。 2026年5月，为贯彻落实市委、市政府全面深化国资国企改革要求，推进集团公司专业化公司建设工作，提高企业核心竞争力、增强主业功能，蓉城数科公司作为成都兴城集团旗下专业从事数字科技业务的二级子公司，实施集…",
       "url": "https://www.cdxctz.com/giftedinfo.aspx?t=52&ContentId=478",
       "published": "",
+      "applicationStart": "",
       "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-23",
+      "checked": "2026-12-01",
       "sourceId": "general-chengdu-xingcheng",
       "recordType": "notice",
       "positionTables": [
@@ -2868,11 +4652,7 @@ export const recruitmentFeed = {
           "url": "https://www.cdxctz.com/Uploadfiles/Files/2026-10-28/202610281244556571.pdf"
         }
       ],
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
-      "applicationStart": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-63f72179816e9a63dac0",
@@ -2883,9 +4663,12 @@ export const recruitmentFeed = {
       "requirement": "备注: 绿色代表已完成的环节， 红色代表进行中的环节， 灰色代表未进行的环节。 成都兴城投资集团有限公司成都蓉城城市管理服务有限公司2026年10月校园招聘公告 公司简介 （一）成都蓉城城市管理服务有限公司成立于2004年5月，注册资本9.27亿元，主营业务为物业管理，涵盖物业服务、公园服务、住房租赁、资产经营等。公司是成都市物业管理协会常务理事单位，先后荣获市物业管理协会“2023年度优秀会员”“四川省AA级诚信物业服务企业”“中国服务示范企业”等荣誉，位列成都市物业服务…",
       "url": "https://www.cdxctz.com/giftedinfo.aspx?t=52&ContentId=477",
       "published": "",
+      "applicationStart": "",
       "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-23",
+      "checked": "2026-12-01",
       "sourceId": "general-chengdu-xingcheng",
       "recordType": "notice",
       "positionTables": [
@@ -2894,11 +4677,7 @@ export const recruitmentFeed = {
           "url": "https://www.cdxctz.com/Uploadfiles/Files/2026-10-28/202610281138322201.pdf"
         }
       ],
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
-      "applicationStart": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-522ad393b0187861f756",
@@ -2909,9 +4688,12 @@ export const recruitmentFeed = {
       "requirement": "备注: 绿色代表已完成的环节， 红色代表进行中的环节， 灰色代表未进行的环节。 成都兴城投资集团有限公司成都蓉城康养集团有限公司关于2026年招聘养老院储备院长岗等岗位的公告 公司简介 成都蓉城康养集团有限公司，是成都市属国企成都兴城投资集团有限公司新设成立的专业化公司，致力于补齐成都市康养领域资源要素短板，打造国内知名康养品牌。公司重点以机构养老、社区嵌入式养老为主要业务方向，力争到2030年基本建立覆盖全市的机构养老服务网络，全面铺开社区居家养老服务等增值业务，建立健全…",
       "url": "https://www.cdxctz.com/giftedinfo.aspx?t=52&ContentId=476",
       "published": "",
+      "applicationStart": "",
       "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-23",
+      "checked": "2026-12-01",
       "sourceId": "general-chengdu-xingcheng",
       "recordType": "notice",
       "positionTables": [
@@ -2920,11 +4702,7 @@ export const recruitmentFeed = {
           "url": "https://www.cdxctz.com/Uploadfiles/Files/2026-10-28/202610281138328005.xlsx"
         }
       ],
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
-      "applicationStart": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-c6775297ca8dbe2c9775",
@@ -2935,16 +4713,15 @@ export const recruitmentFeed = {
       "requirement": "备注: 绿色代表已完成的环节， 红色代表进行中的环节， 灰色代表未进行的环节。 成都兴城投资集团有限公司成都蓉城数字科技有限公司关于2026年招聘网络运维工程师岗位的公告 公司简介 成都蓉城数字科技有限公司前身为成立于2021年2月的成都兴城融晟科技有限公司，注册资本2亿元。 2026年5月，为贯彻落实市委市政府全面深化国资国企改革要求，推进集团公司专业化公司建设工作，提高企业核心竞争力、增强主业功能，蓉城数科公司作为成都兴城集团旗下专业从事数字科技业务的二级子公司，实施集…",
       "url": "https://www.cdxctz.com/giftedinfo.aspx?t=52&ContentId=475",
       "published": "",
-      "deadline": "",
-      "closed": false,
-      "checked": "2026-11-23",
-      "sourceId": "general-chengdu-xingcheng",
-      "recordType": "notice",
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
       "applicationStart": "",
+      "deadline": "",
       "windowVerified": false,
       "applicationStatus": "unknown",
-      "availability": "stale"
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "general-chengdu-xingcheng",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-1c06758548d3d5a1443b",
@@ -2955,9 +4732,12 @@ export const recruitmentFeed = {
       "requirement": "备注: 绿色代表已完成的环节， 红色代表进行中的环节， 灰色代表未进行的环节。 成都兴城投资集团有限公司转载天津红日药业股份有限公司关于2026年招聘内审监察部（纪检工作部、违规经营投资责任追究办公室）审计管理岗等岗位的公告 一、公司简介 （一）天津红日药业股份有限公司（简称“红日药业”）成立于1996年，于2009年全国首批创业板上市（股票代码：300026），是国资委下属国有控股企业，控股股东成都兴城投资集团有限公司。红日药业全面贯彻落实新时代党的建设总要求，在成都兴城…",
       "url": "https://www.cdxctz.com/giftedinfo.aspx?t=52&ContentId=474",
       "published": "",
+      "applicationStart": "",
       "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-23",
+      "checked": "2026-12-01",
       "sourceId": "general-chengdu-xingcheng",
       "recordType": "notice",
       "positionTables": [
@@ -2966,11 +4746,7 @@ export const recruitmentFeed = {
           "url": "https://www.cdxctz.com/Uploadfiles/Files/2026-10-28/202610281138323282.pdf"
         }
       ],
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
-      "applicationStart": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-6b936ba19e219e3a9cd6",
@@ -2981,9 +4757,12 @@ export const recruitmentFeed = {
       "requirement": "备注: 绿色代表已完成的环节， 红色代表进行中的环节， 灰色代表未进行的环节。 成都兴城投资集团有限公司转载天津红日药业股份有限公司2026年10月校园招聘公告 一、公司简介 （一）天津红日药业股份有限公司（简称“红日药业”）成立于1996年，于2009年全国首批创业板上市（股票代码：300026），是国资委下属国有控股企业，控股股东成都兴城投资集团有限公司。红日药业全面贯彻落实新时代党的建设总要求，在成都兴城集团的战略指引下，以营销引领促进企业高质量发展，现有业务涵盖中药…",
       "url": "https://www.cdxctz.com/giftedinfo.aspx?t=52&ContentId=473",
       "published": "",
+      "applicationStart": "",
       "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-23",
+      "checked": "2026-12-01",
       "sourceId": "general-chengdu-xingcheng",
       "recordType": "notice",
       "positionTables": [
@@ -2992,11 +4771,7 @@ export const recruitmentFeed = {
           "url": "https://www.cdxctz.com/Uploadfiles/Files/2026-10-28/202610281128343870.pdf"
         }
       ],
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
-      "applicationStart": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-9d0bc400a6bde12bbe4a",
@@ -3007,9 +4782,12 @@ export const recruitmentFeed = {
       "requirement": "备注: 绿色代表已完成的环节， 红色代表进行中的环节， 灰色代表未进行的环节。 成都兴城投资集团有限公司成都青龙湖未来社区建设发展有限公司2026年招聘会计管理岗的公告 公司简介 成都青龙湖未来社区建设发展有限公司成立于2023年4月19日，由成都兴城人居地产投资集团股份有限公司100%控股，是兴城人居公司下属香城区域公司管理范围内的公司之一。公司专项负责青龙湖项目24亩、34亩规划、建设、营销工作。 香城区域公司作为兴城人居旗下重要区域开发团队，累计开发建设项目50余个，…",
       "url": "https://www.cdxctz.com/giftedinfo.aspx?t=52&ContentId=472",
       "published": "",
+      "applicationStart": "",
       "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-23",
+      "checked": "2026-12-01",
       "sourceId": "general-chengdu-xingcheng",
       "recordType": "notice",
       "positionTables": [
@@ -3018,11 +4796,7 @@ export const recruitmentFeed = {
           "url": "https://www.cdxctz.com/Uploadfiles/Files/2026-10-28/202610281128343068.xls"
         }
       ],
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
-      "applicationStart": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-950535a77fd06130aaf0",
@@ -3033,9 +4807,12 @@ export const recruitmentFeed = {
       "requirement": "备注: 绿色代表已完成的环节， 红色代表进行中的环节， 灰色代表未进行的环节。 成都兴城投资集团有限公司成都建工集团有限公司2026年10月校园招聘公告 一、公司简介 （一）成都建工集团有限公司始建于1950年，是伴随共和国成长的中西部地区国有特大型综合性建筑企业集团，获授新中国成立70周年“功勋企业”称号，连续19年入围“中国承包商80强”，是四川省首家产值突破千亿元的建筑企业，也是全国首家进军雄安新区的地方国有建筑企业。公司自有职工1.2万余人，从业人员12万余人；拥有…",
       "url": "https://www.cdxctz.com/giftedinfo.aspx?t=52&ContentId=471",
       "published": "",
+      "applicationStart": "",
       "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-23",
+      "checked": "2026-12-01",
       "sourceId": "general-chengdu-xingcheng",
       "recordType": "notice",
       "positionTables": [
@@ -3044,11 +4821,7 @@ export const recruitmentFeed = {
           "url": "https://www.cdxctz.com/Uploadfiles/Files/2026-10-28/202610281128341082.pdf"
         }
       ],
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
-      "applicationStart": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-bda071047f63d53265be",
@@ -3059,9 +4832,12 @@ export const recruitmentFeed = {
       "requirement": "备注: 绿色代表已完成的环节， 红色代表进行中的环节， 灰色代表未进行的环节。 成都兴城投资集团有限公司关于市场化选聘的公告 一、公司简介 成都兴城投资集团有限公司成立于2003年，逐步形成了以城市建设、城市开发、城市运营、金融投资为4个核心主业，以医药健康为培育主业的“4+1”主业发展方向。截至2025年12月底，集团资产总额14309亿元，常年保持国内AAA、国际BBB+高信用评级。集团各级次全资、控股公司合计262家，现有干部员工约2.1万人。 近年来，集团积极投身城…",
       "url": "https://www.cdxctz.com/giftedinfo.aspx?t=52&ContentId=470",
       "published": "",
+      "applicationStart": "",
       "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-11-23",
+      "checked": "2026-12-01",
       "sourceId": "general-chengdu-xingcheng",
       "recordType": "notice",
       "positionTables": [
@@ -3070,11 +4846,7 @@ export const recruitmentFeed = {
           "url": "https://www.cdxctz.com/Uploadfiles/Files/2026-10-28/202610281128333019.pdf"
         }
       ],
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
-      "applicationStart": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "availability": "stale"
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     },
     {
       "id": "notice-4df9978dc6bc5b02cca6",
@@ -3085,16 +4857,35 @@ export const recruitmentFeed = {
       "requirement": "备注: 绿色代表已完成的环节， 红色代表进行中的环节， 灰色代表未进行的环节。 成都兴城投资集团有限公司成都蓉城酒店管理有限公司下属酒店关于延长校园招聘报名时间的公告 根据实际工作需要，现将2026年9月17日发布的《成都兴城投资集团有限公司成都蓉城酒店管理有限公司下属酒店2026年9月校园招聘公告》（以下简称《招聘公告》）相关校园招聘岗位报名截止时间从2026年10月25日延长至2026年10月30日。岗位任职资格要求、招聘程序等内容按原《招聘公告》执行。 特此公告。 成…",
       "url": "https://www.cdxctz.com/giftedinfo.aspx?t=52&ContentId=456",
       "published": "",
-      "deadline": "",
-      "closed": false,
-      "checked": "2026-11-23",
-      "sourceId": "general-chengdu-xingcheng",
-      "recordType": "notice",
-      "lastAttempt": "2026-11-23T13:04:44+08:00",
       "applicationStart": "",
+      "deadline": "",
       "windowVerified": false,
       "applicationStatus": "unknown",
-      "availability": "stale"
+      "closed": false,
+      "checked": "2026-12-01",
+      "sourceId": "general-chengdu-xingcheng",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
+    },
+    {
+      "id": "notice-e499838a730632fcf518",
+      "title": "Business Development Manager",
+      "employer": "cargo-partner",
+      "city": "南京",
+      "roleIds": [],
+      "url": "https://jobs.lever.co/cargo-partner/7f1dd88d-f699-4486-aa9b-ecf7072917ef",
+      "requirement": "1.To achieve sales target and independently deal with task in Food and Beverage vertical 2.To develop new customers 3.To maintain existing customers, establish and improve customer information 4.To be responsible for account receivable of …",
+      "published": "",
+      "checked": "2026-12-01",
+      "recordType": "notice",
+      "sourceId": "nj-cargo-partner-board",
+      "activeListing": true,
+      "windowVerified": false,
+      "applicationStart": "",
+      "deadline": "",
+      "closed": false,
+      "applicationStatus": "unknown",
+      "lastAttempt": "2026-12-01T17:07:28+08:00"
     }
   ]
 };

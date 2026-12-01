@@ -1,0 +1,11 @@
+[
+  {
+    "id": "nj-market-hecingp-social",
+    "name": "南京合信自动化有限公司 · 社会招聘",
+    "city": "",
+    "kind": "企业官网",
+    "url": "https://www.hecingp.com/job_1/2.html",
+    "include": ["工程师", "经理", "设计师", "技术员", "专员", "助理", "主管"],
+    "detailPattern": "^https://www\\.hecingp\\.com/job_details_1/[0-9]+\\.html$"
+  }
+]

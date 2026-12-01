@@ -8,6 +8,7 @@ const minute = /^(?:[01]\d|2[0-3]):[0-5]\d$/;
 export const statusOptions = [
   { id: 'open', label: '报名中' }, { id: 'upcoming', label: '即将报名' },
   { id: 'pending', label: '待核实' }, { id: 'closed', label: '已截止' },
+  { id: 'all', label: '全部状态（含往期）' },
 ];
 const pending = label => ({ id: 'pending', label });
 
@@ -23,6 +24,7 @@ export function applicationStatus(item, watched, now = new Date()) {
       (end === today && minute.test(item.deadlineTime) && stamp >= end + ' ' + item.deadlineTime)))) {
     return { id: 'closed', label: '已截止' };
   }
+  if (item.delisted) return { id: 'closed', label: '已从雇主岗位表下架' };
   const availability = watched?.availability || item.availability;
   if (availability === 'unavailable') return pending('原文已失效');
   if (availability === 'changed') return pending('原文已变更');
@@ -35,6 +37,7 @@ export function applicationStatus(item, watched, now = new Date()) {
   // A successful HTTP read alone cannot renew an old manual verification.
   const checked = watched?.windowVerified && watched.checked > item.checked ? watched.checked : item.checked;
   const ageDays = (Date.parse(today) - Date.parse(checked)) / 86400000;
+  if (item.activeListing && ageDays >= 0 && ageDays <= 1) return { id: 'open', label: '雇主在列 · 以投递页为准' };
   if (!(ageDays >= 0 && ageDays <= 7)) return pending('报名信息待复核');
   if (boundKnown && start && (start > today || (start === today && minute.test(item.applicationStartTime) && stamp < start + ' ' + item.applicationStartTime))) {
     return { id: 'upcoming', label: '即将报名' };

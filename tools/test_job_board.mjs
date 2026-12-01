@@ -38,3 +38,11 @@ test('the January Jiangning post is accessible as junior-school history and stay
   assert.match(page('open','junior','2027'), /往年岗位参考[\s\S]*南京市东山初级中学/);
   assert.doesNotMatch(page('open','primary','2027'), /南京市东山初级中学/);
 });
+
+test('employer list evidence expires and a delisted vacancy goes to the archive', () => {
+  const post = {recordType:'notice', activeListing:true, checked:'2026-11-23'};
+  assert.equal(applicationStatus(post, null, before).id, 'open');
+  assert.equal(applicationStatus(post, null, new Date('2026-11-26T00:00:00Z')).id, 'pending');
+  assert.equal(applicationStatus({...post, availability:'stale'}, null, before).id, 'pending');
+  assert.equal(applicationStatus({...post, delisted:true}, null, before).id, 'closed');
+});

@@ -1,5 +1,6 @@
 import { careers, cities, cityKeys } from '../../data/catalog.mjs';
 import { matchCareer } from '../../profile.mjs';
+import { nanjingMarketEntrances } from '../../data/nanjing-market-entrances.mjs';
 import { recruitmentFeed } from '../../data/recruitment-feed.mjs';
 import { jobPostings } from '../../data/job-board.mjs';
 import { stageOptions, stageLabel, stagesFor } from '../../data/teaching-stages.mjs';
@@ -13,13 +14,14 @@ const tracks = [
   { key: 'style', name: '穿搭与美妆', icon: 'user', question: '你享受给人提供建议，还是更喜欢自己琢磨搭配和摆放？', task: '用已有衣物为三个不同场合做搭配。请朋友任选一套，再问她为什么选，看看你更享受搭配还是沟通。', picks: [['visual-merchandiser', '按主题、动线与库存搭配商品，在线下反复调整陈列。'], ['beauty-advisor', '倾听顾客需求、演示产品，同时适应门店排班和销售目标。']] },
   { key: 'food', name: '做饭与美食', icon: 'leaf', question: '你最享受做好一顿饭，还是让别人也能跟着做成功？', task: '把家常菜写成一份标明用量的食谱，让朋友只看食谱试做。比较你对备菜、拍摄、写作和答疑的感受。', picks: [['food-content', '试做食谱、拍步骤、检查用量，把做法编辑成可复现的内容。'], ['chinese-cook', '在有限时间里备料、出菜和清洁，体验后厨协作与体力要求。'], ['short-video-editor', '把烹饪过程拍成短片，平衡步骤准确性与画面节奏。']] },
 ];
-export function jobsUrl(roleIds = [], city = '', status = 'open', stage = '', season = '') {
+export function jobsUrl(roleIds = [], city = '', status = 'open', stage = '', season = '', query = '') {
   const params = new URLSearchParams();
   const cityId = Object.keys(cityKeys).find(key => cityKeys[key] === city);
   if (cityId) params.set('city', cityId);
   if (roleIds.length) params.set('roles', roleIds.join(','));
   if (stage) params.set('stage', stage);
   if (season) params.set('season', season);
+  if (query) params.set('q', query.slice(0, 80));
   if (status !== 'open') params.set('status', status);
   return '#jobs' + (params.size ? '/' + params.toString() : '');
 }
@@ -46,7 +48,7 @@ function selectedJobs() {
   const status = statusOptions.find(s => s.id === params.get('status'))?.id || 'open';
   const stage = canFilterStage(roleIds) && stageOptions.some(s => s.id === params.get('stage')) ? params.get('stage') : '';
   const season = params.get('city') === 'nanjing' && canFilterStage(roleIds) && /^20\d{2}$/.test(params.get('season')) ? params.get('season') : '';
-  return { roleIds, season, city: Object.hasOwn(cityKeys, params.get('city')) ? cityKeys[params.get('city')] : '', status, stage };
+  return { roleIds, season, query: (params.get('q') || '').trim().slice(0, 80), city: Object.hasOwn(cityKeys, params.get('city')) ? cityKeys[params.get('city')] : '', status, stage };
 }
 
 const watchedByUrl = new Map(recruitmentFeed.notices.map(item => [item.url, item]));
@@ -68,7 +70,9 @@ function matchingRecords(selection, now = new Date()) {
     }
     records.push({ item, kind, status: applicationStatus(item, null, now) });
   }
-  return records;
+  if (!selection.query) return records;
+  const needle = selection.query.toLocaleLowerCase();
+  return records.filter(({item}) => [item.title, item.employer, item.requirement, sourceById.get(item.sourceId)?.name].some(value => value?.toLocaleLowerCase().includes(needle)));
 }
 
 function periodText(item, status) {
@@ -103,12 +107,26 @@ function noticeRow({ item, status }) {
 }
 
 const sourceStates = { ok: '已检查', empty: '栏目未匹配到招聘标题', partial: '部分详情读取失败', failed: '检查失败' };
+function failureReason(message) {
+  if (/timed out|timeout|超时/i.test(message)) return '连接超时';
+  if (/network is unreachable|unreachable|name resolution/i.test(message)) return '网络无法到达';
+  if (/404|410/.test(message)) return '页面失效';
+  if (/robots|限流|403|429/.test(message)) return '来源限制访问';
+  return '读取异常';
+}
+function nanjingPortals() {
+  const links = nanjingMarketEntrances.filter(item => item.access === 'manual');
+  return `<details class="nj-portals"><summary>去南京招聘平台和招聘会找岗位（${links.length} 个入口）</summary>
+    <p>这些渠道支持在原站查询。招聘会安排和平台职位请打开对应入口查看。</p>
+    <ul>${links.map(item => `<li><a class="text-link" href="${e(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer">${e(item.name)} ${i('diagonal', 13)}</a><span>${e(item.description)}</span></li>`).join('')}</ul></details>`;
+}
 function feedSummary() {
   const stamp = recruitmentFeed.updatedAt;
   const time = stamp ? stamp.slice(0, 16).replace('T', ' ') : '等待首次检查';
   const sources = recruitmentFeed.sources;
   const problemCount = sources.filter(s => ['failed','partial'].includes(s.status)).length;
-  return `<details class="feed-sources"><summary>采集来源与状态（${sources.length} 个栏目）<span>最近检查　${e(time)}${stamp ? '（北京时间）' : ''}${problemCount ? ' · ' + problemCount + ' 个栏目需复查' : ''}</span></summary><ul>${sources.map(s => `<li><a href="${e(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${e(s.name)} ${i('diagonal', 12)}</a><small>${e(s.kind)} · ${e(sourceStates[s.status] || '待核实')}${s.lastSuccess ? ' · 上次读到栏目 ' + e(s.lastSuccess.slice(0, 10)) : ''}</small></li>`).join('')}</ul></details>`;
+  const verified = sources.filter(s => s.status === 'ok').length;
+  return `<details class="feed-sources"><summary>采集来源与状态（${sources.length} 个栏目 · ${verified} 个正常）<span>最近检查　${e(time)}${stamp ? '（北京时间）' : ''}${problemCount ? ' · ' + problemCount + ' 个栏目需复查' : ''}</span></summary><ul>${sources.map(s => `<li><a href="${e(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${e(s.name)} ${i('diagonal', 12)}</a><small>${e(s.kind)} · ${e(sourceStates[s.status] || '待核实')}${s.lastSuccess ? ' · 上次读到栏目 ' + e(s.lastSuccess.slice(0, 10)) : ''} · 本次核实 ${Number(s.verified) || 0} 条${s.errors?.length ? ' · ' + e(failureReason(s.errors[0])) : ''}</small></li>`).join('')}</ul></details>`;
 }
 
 function noticeList(records) {
@@ -153,17 +171,21 @@ function teacherSeason(selection) {
 function results(selection) {
   if (selection.season) return teacherSeason(selection);
   const all = matchingRecords(selection);
-  const visible = all.filter(r => r.status.id === selection.status);
+  const visible = selection.status === 'all' ? all : all.filter(r => r.status.id === selection.status);
   const jobs = visible.filter(r => r.kind === 'job').sort((a, b) => (a.item.deadline || '9999').localeCompare(b.item.deadline || '9999') * (selection.status === 'closed' ? -1 : 1));
   const notices = visible.filter(r => r.kind === 'notice');
+  if (selection.status === 'all') {
+    const rank = { open: 0, upcoming: 1, pending: 2, closed: 3 };
+    notices.sort((a, b) => rank[a.status.id] - rank[b.status.id] || (b.item.published || '').localeCompare(a.item.published || ''));
+  }
   const tentative = visible.filter(r => r.kind === 'check-subject');
   const status = statusOptions.find(s => s.id === selection.status).label;
-  const scope = [selection.city, stageOptions.find(s => s.id === selection.stage)?.label].filter(Boolean).map(e).join(' · ');
+  const scope = [selection.city, ...selection.roleIds.map(id => roles.get(id).name), selection.query, stageOptions.find(s => s.id === selection.stage)?.label].filter(Boolean).map(e).join(' · ');
   const summary = `<p class="result-tally" role="status">${scope ? scope + ' · ' : ''}${e(status)} · ${jobs.length} 个已核对岗位，${notices.length} 条自动公告</p>`;
   let empty = '';
   if (!jobs.length && !notices.length) {
     const alternatives = statusOptions.filter(s => s.id !== selection.status && all.some(r => r.kind !== 'check-subject' && r.status.id === s.id));
-    const links = alternatives.map(s => `<a class="text-link" href="${jobsUrl(selection.roleIds, selection.city, s.id, selection.stage)}">查看${s.id === 'closed' ? '已截止样本' : s.label + '信息'} ${i('arrow', 13)}</a>`).join('');
+    const links = alternatives.map(s => `<a class="text-link" href="${jobsUrl(selection.roleIds, selection.city, s.id, selection.stage, '', selection.query)}">查看${s.id === 'closed' ? '已截止样本' : s.label + '信息'} ${i('arrow', 13)}</a>`).join('');
     empty = `<div class="job-empty"><h3>${selection.status === 'open' ? '这个筛选下，暂未找到可确认正在报名的岗位' : '这个筛选下暂无' + e(status) + '的记录'}</h3><p>${selection.status === 'open' ? '可以换个学段或城市，或等下一次来源更新。' : '可以调整职业、城市或学段后再查看。'}</p>${links ? `<div class="job-empty-links">${links}</div>` : ''}</div>`;
   }
   return summary + empty + (jobs.length ? `<div class="posting-list">${jobs.map(jobRow).join('')}</div>` : '') +
@@ -190,8 +212,9 @@ export function jobsPage() {
   const watchHref = jobsUrl(watchRoles.length ? watchRoles : ['computing-teacher'], '南京', 'open', selection.stage, season);
   lastResultsHtml = results(selection);
   return `<div class="page-heading"><div><h1>真实招聘</h1><p>查看官方公告的报名期限、用人单位和岗位要求。</p></div></div>
-  <div class="teacher-shortcut"><a class="text-link" href="${jobsUrl(['computing-teacher'], '南京')}">${i('book', 16)} 南京计算机教师 ${i('arrow', 14)}</a><a class="text-link season-shortcut" href="${watchHref}">${i('bookmark', 15)} 关注 ${e(season)} 年南京教师招聘 ${i('arrow', 14)}</a>${feedSummary()}</div>
-  <form class="job-filters" id="job-filters"><fieldset><legend>职业方向 <small>可多选，留空查看全部</small></legend><div class="job-checks">${[...featured].map(id => checkbox(id, selection)).join('')}</div>
+  <div class="teacher-shortcut"><a class="text-link" href="${jobsUrl([], '南京', 'all')}">${i('pin', 16)} 看南京全部招聘 ${i('arrow', 14)}</a> <a class="text-link" href="${jobsUrl(['computing-teacher'], '南京')}">${i('book', 16)} 南京计算机教师 ${i('arrow', 14)}</a><a class="text-link season-shortcut" href="${watchHref}">${i('bookmark', 15)} 关注 ${e(season)} 年南京教师招聘 ${i('arrow', 14)}</a>${feedSummary()}</div>
+  ${nanjingPortals()}
+  <form class="job-filters" id="job-filters">${selection.season ? '' : `<label class="job-keyword">搜索公告<input type="search" name="job-query" maxlength="80" value="${e(selection.query)}" placeholder="输入单位、岗位或关键词，如 江宁、运营"></label>`}<fieldset><legend>职业方向 <small>可多选，留空查看全部</small></legend><div class="job-checks">${[...featured].map(id => checkbox(id, selection)).join('')}</div>
   <details class="other-roles"><summary>更多职业方向</summary><div class="job-checks">${remaining.map(c => checkbox(c.id, selection)).join('')}</div></details></fieldset>
   <div class="job-filter-foot"><label class="compact-select">工作城市<select name="job-city">${options([{ id: '', label: '全部城市' }, ...cities.map(city => ({ id: city, label: city }))], selection.city)}</select></label>
   <label class="compact-select" id="job-stage-field"${canFilterStage(selection.roleIds) ? '' : ' hidden'}>任教学段<select name="job-stage">${options([{ id: '', label: '全部学段' }, ...stageOptions], selection.stage)}</select></label>
@@ -209,7 +232,7 @@ export function updateJobs(form) {
   const city = values.get('job-city') || '', stage = stageField.value, status = values.get('job-status');
   const season = stageVisible && city === '南京' ? selectedJobs().season : '';
   form.querySelector('#job-status-field').hidden = Boolean(season);
-  history.replaceState(null, '', jobsUrl(roleIds, city, status, stage, season));
+  history.replaceState(null, '', jobsUrl(roleIds, city, status, stage, season, String(values.get('job-query') || '').trim()));
   refreshJobResults();
 }
 

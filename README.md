@@ -51,7 +51,7 @@ npm run dev
 在装有 Python 3.10 或更高版本的机器上运行 `npm run jobs:update`。日常更新使用 Python 标准库，可独立于浏览器和 AI 服务运行。
 
 - 在 Windows PowerShell 中执行 `.\tools\install-recruitment-task.ps1` 可注册当前用户的每日任务，时间为本机 08:30。任务在用户已登录时运行，启用错过时补跑。加 `-Remove` 可取消该工作区的任务。
-- 南京学校和教育部门的栏目在 `data/nanjing-recruit-sources.json`，其它公开渠道在 `data/general-recruit-sources.json`，直接复查的教师招聘原文在 `data/teacher-recruit-pages.json`。新增来源时需核对栏目、详情链接、所属机构和工作地点。
+- 采集器读取 `data/*-sources.json` 中配置的公开栏目与企业岗位接口，以及 `data/teacher-recruit-pages.json` 中的教师招聘原文。市教育局的 `listingPages` 可加入已核实的栏目分页。南京招聘会和需要原站查询的渠道列在 `data/nanjing-market-entrances.mjs`。新增来源时需核对栏目、详情链接、所属机构和工作地点。
 - 更新器检查 robots.txt、按域名限速、缓存网页并按原文链接去重。默认每次每源读取最多 10 条详情，已收录公告会轮流复查。可用 `python -X utf8 tools/update_recruitment.py --limit 5` 调整每源上限。
 - 来源失败时保留该来源之前的公告和读取日期。`data/recruitment-feed.mjs` 是网站读取的快照，已有本地构建时也会同步到 dist。部署在其它主机上的静态网站需同步该文件。Windows 计划运行的日志写在 `.cache/recruitment/last-run.log`。
 
@@ -59,6 +59,6 @@ npm run dev
 
 在仓库的 Settings → Pages → Build and deployment 中选择 GitHub Actions。向 `main` 推送后，Publish Career Atlas 工作流会检查数据、构建 `dist` 并发布。成功运行的 `github-pages` 环境会显示网站地址，项目站点使用 `https://<GitHub用户名>.github.io/<仓库名>/`。
 
-每天北京时间 08:30，GitHub Actions 会运行招聘采集脚本，将更新后的快照提交到 `main` 并重新发布。也可以在 Actions 中手动运行，勾选 “Check recruitment sources before publishing” 即可立即检查来源。开展本地改动前先运行 `git pull --ff-only` 获取已发布的快照。
+GitHub Actions 的每日计划时间是北京时间 08:30，实际启动时间以运行记录为准。工作流运行招聘采集脚本，将更新后的快照提交到 `main` 并重新发布。也可以在 Actions 中手动运行，勾选 “Check recruitment sources before publishing” 即可立即检查来源。开展本地改动前先运行 `git pull --ff-only` 获取已发布的快照。
 
 Pages 版支持职业图鉴、画像、招聘筛选、来源原文和手动手记。按需读取网页正文的 `/api/collect` 接口由本地 Node 服务提供。

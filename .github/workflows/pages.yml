@@ -36,6 +36,11 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
+      - uses: actions/cache@v6
+        with:
+          path: .cache/recruitment/queue
+          key: recruitment-queue-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: recruitment-queue-${{ runner.os }}-
       - run: python -X utf8 -m unittest discover -s tools -p test_recruit_extract.py
       - run: python -X utf8 tools/update_recruitment.py
       - id: snapshot

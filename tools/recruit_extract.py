@@ -524,6 +524,17 @@ _ROLE_PATTERNS = {key: re.compile(pattern) for key, pattern in (
     ('embedded-software-engineer', r'嵌入式软件(?:开发)?工程师'),
     ('data-analyst', r'数据分析师'),
     ('product-manager', r'产品经理'),
+    ('backend-engineer', r'后端(?:研发|开发)工程师'),
+    ('accountant', r'(?:财务|成本|总账|税务)会计(?:师)?|会计(?:岗|岗位)'),
+    ('nurse', r'临床护士|护理岗位|护士岗'),
+    ('pharmacist', r'调剂药师'),
+    ('medical-laboratory-technologist', r'医学检验(?:技师|技术岗)'),
+    ('mechanical-design-engineer', r'机械设计工程师'),
+    ('electrical-engineer', r'电气(?:设计|自动化)工程师'),
+    ('quality-engineer', r'(?:制造|工艺|供应商)质量工程师'),
+    ('logistics-dispatcher', r'物流调度(?:员|岗)'),
+    ('hotel-receptionist', r'酒店前台(?:接待|岗)'),
+    ('equipment-maintenance-technician', r'设备维修(?:技术员|技师)'),
 )}
 _QUALIFICATION = re.compile(r'资格证|教师资格|教师证|工作经验|任教经验|工作经历|专业要求|所学专业|任职资格|'
                             r'持有|须持|曾任|优先考虑|协助|配合|服务于|教师培训|信息中心.{0,8}技术岗|不招聘|不设|不含|不招|无需|不涉及')
@@ -606,6 +617,17 @@ def _location(title, lines, source):
     jurisdictions = {c for c in cities if re.search(re.escape(c) + r'市(?:教育局|所属|直属|属学校|各区|[\u4e00-\u9fff]{2,5}区(?:教育局|所属|直属))', title)}
     if len(jurisdictions) == 1 and sum(c in title for c in cities) == 1:
         return jurisdictions.pop()
+    # Local agencies also publish notices on behalf of other cities. Only a
+    # named Nanjing public employer/jurisdiction in the notice establishes locality.
+    if (configured == '南京' and source['kind'] in {'公共招聘', '教育部门'}
+            and not any(c in title for c in cities - {'南京'})
+            and not re.search(r'全国|全省|异地|驻外', title)
+            and re.search(r'南京(?:市(?:事业单位|卫生健康委员会|人力资源和社会保障局|教育系统|机关|公安局|属)|江北新区)|'
+                          r'南京市(?:玄武|秦淮|建邺|鼓楼|栖霞|雨花台|江宁|浦口|六合|溧水|高淳)区', title)):
+        return '南京'
+    if source.get('localEmployerPrefixes') and configured and not re.search(r'全国|全省|异地|驻外|多地', title):
+        if any(title.startswith(prefix) for prefix in source['localEmployerPrefixes']):
+            return configured
     if batch or platform or any(c != configured and c in title for c in cities):
         return ''
     return configured if configured in cities else ''

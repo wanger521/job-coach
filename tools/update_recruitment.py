@@ -20,8 +20,10 @@ import time
 from urllib import error, parse, request, robotparser
 
 if __package__:
+    from .employer_boards import check_board
     from .recruit_extract import application_status, parse_listing, parse_notice
 else:
+    from employer_boards import check_board
     from recruit_extract import application_status, parse_listing, parse_notice
 
 EXTRACTOR_VERSION = hashlib.sha256(Path(__file__).with_name('recruit_extract.py').read_bytes()).hexdigest()[:12]
@@ -209,6 +211,15 @@ class PositionTables(HTMLParser):
     def handle_data(self, data):
         if self.active:
             self.label.append(data)
+        # Municipal pages render attachment links from literal HTML strings. Read
+        # only the markup of the literal, without evaluating any JavaScript.
+        elif self.lasttag == 'script' and 'document.write' in data:
+            for match in re.finditer(r"""document\.write\(\s*(['"])(<a\s[^\r\n]*?)\1\s*\)""", data, re.I):
+                fragment = PositionTables(self.base, self.allowed)
+                fragment.feed(match[2])
+                for table in fragment.tables:
+                    if table not in self.tables and len(self.tables) < 4:
+                        self.tables.append(table)
 
     def handle_endtag(self, tag):
         if tag != 'a' or not self.active:
@@ -220,7 +231,9 @@ class PositionTables(HTMLParser):
             return
         label = ' '.join(''.join(self.label).split())
         if re.search(r'岗位(?:信息|计划|需求|情况|简介|一览|汇总|目录|表)|招聘(?:计划|职位|岗位)表', label) and len(self.tables) < 4:
-            self.tables.append({'title': label[:100], 'url': link})
+            table = {'title': label[:100], 'url': link}
+            if table not in self.tables:
+                self.tables.append(table)
 
 
 def error_text(exc):
@@ -247,6 +260,8 @@ def mark_stale(record):
 
 def check_site(source, existing, last, limit, stamp):
     client = SiteClient(source)
+    if source.get('adapter') in ('greenhouse', 'lever'):
+        return check_board(client, source, existing, last, limit, stamp)
     # Revisit false positives and temporary detail failures after a short cooldown.
     # This lets the next daily batch reach older links on a busy listing.
     queue_path = CACHE / 'queue' / (hashlib.sha256(source['id'].encode()).hexdigest() + '.json')
@@ -272,6 +287,14 @@ def check_site(source, existing, last, limit, stamp):
         text, url = client.html(source['url'])
         listing = ([{'url': url, 'title': source['watchTitle']}] if source.get('watchTitle')
                    else parse_listing(text, url, source))
+        for page_url in source.get('listingPages', []):
+            try:
+                page_text, final_url = client.html(page_url)
+                listing.extend(parse_listing(page_text, final_url, source))
+            except (OSError, ValueError, HTTPException) as exc:
+                status['errors'].append(error_text(exc) + ' · ' + page_url)
+                if client.paused:
+                    break
         # New links on the current list first. Reserve capacity to revisit previously seen notices.
         links = {item['url']: item for item in listing}
         status['discovered'] = len(links)
@@ -337,8 +360,8 @@ def run(limit):
     stamp = datetime.now(LOCAL).isoformat(timespec='seconds')
     previous = previous_feed()
     sources = []
-    for filename in ('nanjing-recruit-sources.json','general-recruit-sources.json','teacher-recruit-pages.json'):
-        sources.extend(json.loads((DATA / filename).read_text(encoding='utf-8-sig')))
+    for source_file in [*sorted(DATA.glob('*-sources.json')), DATA / 'teacher-recruit-pages.json']:
+        sources.extend(json.loads(source_file.read_text(encoding='utf-8-sig')))
     ids = [source['id'] for source in sources]
     if not ids or len(ids) != len(set(ids)):
         raise ValueError('采集源为空或 ID 重复')
