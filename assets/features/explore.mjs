@@ -14,7 +14,7 @@ const tracks = [
   { key: 'style', name: '穿搭与美妆', icon: 'user', question: '你享受给人提供建议，还是更喜欢自己琢磨搭配和摆放？', task: '用已有衣物为三个不同场合做搭配。请朋友任选一套，再问她为什么选，看看你更享受搭配还是沟通。', picks: [['visual-merchandiser', '按主题、动线与库存搭配商品，在线下反复调整陈列。'], ['beauty-advisor', '倾听顾客需求、演示产品，同时适应门店排班和销售目标。']] },
   { key: 'food', name: '做饭与美食', icon: 'leaf', question: '你最享受做好一顿饭，还是让别人也能跟着做成功？', task: '把家常菜写成一份标明用量的食谱，让朋友只看食谱试做。比较你对备菜、拍摄、写作和答疑的感受。', picks: [['food-content', '试做食谱、拍步骤、检查用量，把做法编辑成可复现的内容。'], ['chinese-cook', '在有限时间里备料、出菜和清洁，体验后厨协作与体力要求。'], ['short-video-editor', '把烹饪过程拍成短片，平衡步骤准确性与画面节奏。']] },
 ];
-export function jobsUrl(roleIds = [], city = '', status = 'open', stage = '', season = '', query = '') {
+export function jobsUrl(roleIds = [], city = '', status = 'all', stage = '', season = '', query = '') {
   const params = new URLSearchParams();
   const cityId = Object.keys(cityKeys).find(key => cityKeys[key] === city);
   if (cityId) params.set('city', cityId);
@@ -22,7 +22,7 @@ export function jobsUrl(roleIds = [], city = '', status = 'open', stage = '', se
   if (stage) params.set('stage', stage);
   if (season) params.set('season', season);
   if (query) params.set('q', query.slice(0, 80));
-  if (status !== 'open') params.set('status', status);
+  if (status !== 'all') params.set('status', status);
   return '#jobs' + (params.size ? '/' + params.toString() : '');
 }
 export function pathsPage(key, profile = null) {
@@ -45,7 +45,7 @@ function canFilterStage(roleIds) {
 function selectedJobs() {
   const params = new URLSearchParams(location.hash.split('/')[1] || '');
   const roleIds = [...new Set((params.get('roles') || '').split(','))].filter(id => roles.has(id));
-  const status = statusOptions.find(s => s.id === params.get('status'))?.id || 'open';
+  const status = statusOptions.find(s => s.id === params.get('status'))?.id || 'all';
   const stage = canFilterStage(roleIds) && stageOptions.some(s => s.id === params.get('stage')) ? params.get('stage') : '';
   const season = params.get('city') === 'nanjing' && canFilterStage(roleIds) && /^20\d{2}$/.test(params.get('season')) ? params.get('season') : '';
   return { roleIds, season, query: (params.get('q') || '').trim().slice(0, 80), city: Object.hasOwn(cityKeys, params.get('city')) ? cityKeys[params.get('city')] : '', status, stage };
@@ -159,8 +159,8 @@ function teacherSeason(selection) {
   const reviewedUrls = new Set([...jobs, ...notices].map(r => r.item.url));
   const departments = recruitmentFeed.notices.filter(item => !reviewedUrls.has(item.url) && item.city === '南京' && belongsToSeason(item, season) && /教师|师资|直属学校/.test(item.title) && item.roleIds.length === 0 && ['教育部门', '学校官网'].includes(sourceById.get(item.sourceId)?.kind) && (!stage || stagesFor(item).includes('unknown') || !stagesFor(item).length || stagesFor(item).includes(stage)));
   const columns = recruitmentFeed.sources.filter(s => s.city === '南京' && ['教育部门', '学校官网'].includes(s.kind));
-  const currentHref = jobsUrl(roleIds, '南京', 'open', stage);
-  return `<section class="teacher-season"><header><div><h2>${e(season)} 年南京教师招聘</h2><p>每日采集官网更新，按公告写明的招聘年度归集。</p></div><a class="text-link" href="${currentHref}">查看当前报名 ${i('arrow', 13)}</a></header>
+  const currentHref = jobsUrl(roleIds, '南京', 'all', stage);
+  return `<section class="teacher-season"><header><div><h2>${e(season)} 年南京教师招聘</h2><p>每日采集官网更新，按公告写明的招聘年度归集。</p></div><a class="text-link" href="${currentHref}">查看全部状态的招聘 ${i('arrow', 13)}</a></header>
     <h3>${e(season)} 招聘公告</h3>${jobs.length ? `<div class="posting-list">${jobs.map(jobRow).join('')}</div>` : ''}${notices.length ? noticeList(notices) : ''}${!jobs.length && !notices.length ? '<p class="season-empty" role="status">当前筛选下，暂未收录这一年度明确列出相关岗位的公告。</p>' : ''}
     ${departments.length ? `<details class="more-notices"><summary>${departments.length} 条统招公告待查岗位表</summary>${noticeList(departments.map(item => ({ item, status: applicationStatus(item) })))}</details>` : ''}
     <details class="more-notices"><summary>查看关注的教育局和学校来源</summary><ul class="season-sources">${columns.map(s => `<li><a class="text-link" href="${e(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${e(s.name)} ${i('diagonal', 12)}</a></li>`).join('')}</ul></details>
@@ -214,11 +214,13 @@ export function jobsPage() {
   return `<div class="page-heading"><div><h1>真实招聘</h1><p>查看官方公告的报名期限、用人单位和岗位要求。</p></div></div>
   <div class="teacher-shortcut"><a class="text-link" href="${jobsUrl([], '南京', 'all')}">${i('pin', 16)} 看南京全部招聘 ${i('arrow', 14)}</a> <a class="text-link" href="${jobsUrl(['computing-teacher'], '南京')}">${i('book', 16)} 南京计算机教师 ${i('arrow', 14)}</a><a class="text-link season-shortcut" href="${watchHref}">${i('bookmark', 15)} 关注 ${e(season)} 年南京教师招聘 ${i('arrow', 14)}</a>${feedSummary()}</div>
   ${nanjingPortals()}
-  <form class="job-filters" id="job-filters">${selection.season ? '' : `<label class="job-keyword">搜索公告<input type="search" name="job-query" maxlength="80" value="${e(selection.query)}" placeholder="输入单位、岗位或关键词，如 江宁、运营"></label>`}<fieldset><legend>职业方向 <small>可多选，留空查看全部</small></legend><div class="job-checks">${[...featured].map(id => checkbox(id, selection)).join('')}</div>
+  <form class="job-filters" id="job-filters"><fieldset class="job-status-filter" id="job-status-field"${selection.season ? ' hidden' : ''}>
+    <legend>报名状态</legend><div class="job-status-options">${statusOptions.map(({id, label}) => `<label><input type="radio" name="job-status" value="${id}"${selection.status === id ? ' checked' : ''}><span>${e(label)}</span></label>`).join('')}</div>
+  </fieldset>${selection.season ? '' : `<label class="job-keyword">搜索公告<input type="search" name="job-query" maxlength="80" value="${e(selection.query)}" placeholder="输入单位、岗位或关键词，如 江宁、运营"></label>`}<fieldset><legend>职业方向 <small>可多选，留空查看全部</small></legend><div class="job-checks">${[...featured].map(id => checkbox(id, selection)).join('')}</div>
   <details class="other-roles"><summary>更多职业方向</summary><div class="job-checks">${remaining.map(c => checkbox(c.id, selection)).join('')}</div></details></fieldset>
   <div class="job-filter-foot"><label class="compact-select">工作城市<select name="job-city">${options([{ id: '', label: '全部城市' }, ...cities.map(city => ({ id: city, label: city }))], selection.city)}</select></label>
   <label class="compact-select" id="job-stage-field"${canFilterStage(selection.roleIds) ? '' : ' hidden'}>任教学段<select name="job-stage">${options([{ id: '', label: '全部学段' }, ...stageOptions], selection.stage)}</select></label>
-  <label class="compact-select" id="job-status-field"${selection.season ? ' hidden' : ''}>报名状态<select name="job-status">${options(statusOptions, selection.status)}</select></label><a class="text-link" href="#jobs">重置筛选</a></div></form>
+  <a class="text-link" href="#jobs">重置筛选</a></div></form>
   <section id="job-results" aria-label="匹配的招聘记录">${lastResultsHtml}</section>`;
 }
 

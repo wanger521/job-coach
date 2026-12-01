@@ -6,9 +6,9 @@ const beijingClock = new Intl.DateTimeFormat('sv-SE', {
 const day = /^\d{4}-\d{2}-\d{2}$/;
 const minute = /^(?:[01]\d|2[0-3]):[0-5]\d$/;
 export const statusOptions = [
+  { id: 'all', label: '全部状态' },
   { id: 'open', label: '报名中' }, { id: 'upcoming', label: '即将报名' },
   { id: 'pending', label: '待核实' }, { id: 'closed', label: '已截止' },
-  { id: 'all', label: '全部状态（含往期）' },
 ];
 const pending = label => ({ id: 'pending', label });
 

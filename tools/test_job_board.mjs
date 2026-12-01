@@ -46,3 +46,19 @@ test('employer list evidence expires and a delisted vacancy goes to the archive'
   assert.equal(applicationStatus({...post, availability:'stale'}, null, before).id, 'pending');
   assert.equal(applicationStatus({...post, delisted:true}, null, before).id, 'closed');
 });
+
+test('the jobs entry shows all statuses by default and honors explicit filters in shared links', () => {
+  const render = hash => {
+    globalThis.location = { hash };
+    return jobsPage();
+  };
+  assert.match(render('#jobs'), /name="job-status" value="all" checked/);
+  const scope = '#jobs/city=nanjing&roles=computing-teacher&stage=junior';
+  const full = render(scope).split('id="job-results"')[1];
+  assert.equal(render(scope + '&status=all').split('id="job-results"')[1], full);
+  assert.match(full, /南京市东山初级中学/);
+  const pending = render(scope + '&status=pending');
+  assert.match(pending, /name="job-status" value="pending" checked/);
+  assert.doesNotMatch(pending.split('id="job-results"')[1], /南京市东山初级中学/);
+  assert.match(jobsUrl(['computing-teacher'], '南京', 'open', 'junior'), /status=open/);
+});

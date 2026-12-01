@@ -106,3 +106,11 @@
 .nj-portals p, .nj-portals li span {font-size:14px; color:#506153; line-height:1.6;}
 .nj-portals ul {list-style:none; padding:0; display:grid; gap:12px 22px; grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));}
 .nj-portals li {display:grid; gap:3px; align-content:start; border-top:1px solid var(--line); padding-top:8px;}
+
+.job-filters .job-status-filter { margin-bottom: 16px; }
+.job-status-options { display: flex; flex-wrap: wrap; gap: 6px; }
+.job-status-options label { position: relative; cursor: pointer; }
+.job-status-options input { position: absolute; opacity: 0; }
+.job-status-options span { display: grid; place-items: center; min-height: 44px; padding: 4px 14px; border: 1px solid #b9c8b8; border-radius: 999px; background: white; color: var(--forest); font-size: 14px; }
+.job-status-options input:checked + span { background: var(--forest); color: white; border-color: var(--forest); font-weight: 650; }
+.job-status-options input:focus-visible + span { outline: 2px solid var(--forest); outline-offset: 2px; }
