@@ -1,5 +1,5 @@
 export const recruitmentFeed = {
-  "updatedAt": "2026-12-06T15:53:26+08:00",
+  "updatedAt": "2026-12-07T16:40:43+08:00",
   "sources": [
     {
       "id": "general-sicau-employment",
@@ -8,11 +8,11 @@ export const recruitmentFeed = {
       "kind": "高校就业信息",
       "url": "https://yan.sicau.edu.cn/jygz/jyxx.htm",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 8,
       "verified": 10,
-      "added": 0,
+      "added": 1,
       "errors": []
     },
     {
@@ -22,7 +22,7 @@ export const recruitmentFeed = {
       "kind": "国企集团招聘",
       "url": "https://www.cdxctz.com/rczphome.aspx?t=69&commpany=%E5%85%A8%E9%83%A8&type=%E6%8B%9B%E8%81%98%E5%85%AC%E5%91%8A",
       "status": "failed",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
       "lastSuccess": "2026-12-01T17:07:28+08:00",
       "discovered": 0,
       "verified": 0,
@@ -38,8 +38,8 @@ export const recruitmentFeed = {
       "kind": "科研院所官网",
       "url": "https://nigpas.cas.cn/yjdw/cyyc/zpgg/",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 6,
       "verified": 6,
       "added": 0,
@@ -52,13 +52,13 @@ export const recruitmentFeed = {
       "kind": "科研院所官网",
       "url": "https://niglas.cas.cn/yjdw_164152/rczp/",
       "status": "partial",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 13,
       "verified": 9,
       "added": 0,
       "errors": [
-        "HTTP 404 · https://niglas.cas.cn/yjdw_164152/rczp/202610/t20261030_8300597.html"
+        "Remote end closed connection without response · https://niglas.cas.cn/yjdw_164152/rczp/202206/t20220623_6465258.html"
       ]
     },
     {
@@ -68,8 +68,8 @@ export const recruitmentFeed = {
       "kind": "银行官网",
       "url": "https://www.boc.cn/aboutboc/bi4/index.html",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 13,
       "verified": 10,
       "added": 0,
@@ -82,8 +82,8 @@ export const recruitmentFeed = {
       "kind": "科研院所官网",
       "url": "https://imde.cas.cn/rczp/",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 6,
       "verified": 5,
       "added": 0,
@@ -96,8 +96,8 @@ export const recruitmentFeed = {
       "kind": "企业直招",
       "url": "https://job-boards.greenhouse.io/genscript",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 3,
       "verified": 3,
       "added": 0,
@@ -110,8 +110,8 @@ export const recruitmentFeed = {
       "kind": "企业直招",
       "url": "https://jobs.lever.co/cargo-partner?location=Nanjing%2C%20Jiangsu",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 1,
       "verified": 1,
       "added": 0,
@@ -124,8 +124,8 @@ export const recruitmentFeed = {
       "kind": "企业直招",
       "url": "https://www.anpe.cn/join/join.html",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 5,
       "verified": 5,
       "added": 0,
@@ -138,8 +138,8 @@ export const recruitmentFeed = {
       "kind": "国企集团招聘",
       "url": "https://www.njgongjiao.com/zpqs",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 3,
       "verified": 3,
       "added": 0,
@@ -152,8 +152,8 @@ export const recruitmentFeed = {
       "kind": "卫健部门招聘",
       "url": "https://wjw.nanjing.gov.cn/",
       "status": "empty",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 0,
       "verified": 1,
       "added": 0,
@@ -166,8 +166,8 @@ export const recruitmentFeed = {
       "kind": "科研院所官网",
       "url": "https://niaot.cas.cn/xwzx/tzgg_185187/",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 5,
       "verified": 5,
       "added": 0,
@@ -179,13 +179,15 @@ export const recruitmentFeed = {
       "city": "南京",
       "kind": "政府招聘公告",
       "url": "https://rsj.nanjing.gov.cn/",
-      "status": "empty",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "status": "partial",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 0,
-      "verified": 2,
+      "verified": 1,
       "added": 0,
-      "errors": []
+      "errors": [
+        "HTTP 404 · https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/t20261201_6052766.html"
+      ]
     },
     {
       "id": "nj-market-hecingp-social",
@@ -194,8 +196,8 @@ export const recruitmentFeed = {
       "kind": "企业官网",
       "url": "https://www.hecingp.com/job_1/2.html",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 8,
       "verified": 8,
       "added": 0,
@@ -208,8 +210,8 @@ export const recruitmentFeed = {
       "kind": "教育部门",
       "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 16,
       "verified": 10,
       "added": 0,
@@ -222,11 +224,11 @@ export const recruitmentFeed = {
       "kind": "公共招聘",
       "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/214/228/index_17435.html",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
-      "discovered": 4,
-      "verified": 4,
-      "added": 2,
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
+      "discovered": 3,
+      "verified": 3,
+      "added": 1,
       "errors": []
     },
     {
@@ -236,8 +238,8 @@ export const recruitmentFeed = {
       "kind": "公共招聘",
       "url": "https://wjw.nanjing.gov.cn/njswshjhsywyh/214/228/index_17489.html",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 3,
       "verified": 3,
       "added": 1,
@@ -250,8 +252,8 @@ export const recruitmentFeed = {
       "kind": "公共招聘",
       "url": "https://njna.nanjing.gov.cn/xwzx/tzgg/",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 2,
       "verified": 2,
       "added": 0,
@@ -264,8 +266,8 @@ export const recruitmentFeed = {
       "kind": "公共招聘",
       "url": "http://www.xwzf.gov.cn/xwqrmzf/214/228/index_17974.html",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 1,
       "verified": 1,
       "added": 0,
@@ -278,8 +280,8 @@ export const recruitmentFeed = {
       "kind": "公共招聘",
       "url": "http://www.njqh.gov.cn/qhqrmzf/214/228/index_17662.html",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 1,
       "verified": 1,
       "added": 0,
@@ -292,8 +294,8 @@ export const recruitmentFeed = {
       "kind": "公共招聘",
       "url": "http://www.njlh.gov.cn/lhqrmzf/214/228/index_17537.html",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 3,
       "verified": 3,
       "added": 0,
@@ -306,8 +308,8 @@ export const recruitmentFeed = {
       "kind": "公共招聘",
       "url": "http://www.njls.gov.cn/lsqrmzf/214/252/259/index_17658.html?tp=GROUPCAT",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 5,
       "verified": 5,
       "added": 0,
@@ -320,8 +322,8 @@ export const recruitmentFeed = {
       "kind": "公共招聘",
       "url": "https://www.njyh.gov.cn/ywdt/wsgs/",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 6,
       "verified": 3,
       "added": 0,
@@ -334,8 +336,8 @@ export const recruitmentFeed = {
       "kind": "公共招聘",
       "url": "http://www.jiangning.gov.cn/xwzx/tzgg/",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 2,
       "verified": 2,
       "added": 0,
@@ -348,7 +350,7 @@ export const recruitmentFeed = {
       "kind": "学校官网",
       "url": "https://www.nsfz.cn/index/articlelists/lists/pid/25/article_cate_id/57.html",
       "status": "failed",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
       "lastSuccess": "2026-12-01T17:07:28+08:00",
       "discovered": 0,
       "verified": 0,
@@ -364,8 +366,8 @@ export const recruitmentFeed = {
       "kind": "学校官网",
       "url": "https://www.nfls.com.cn/164/list.htm",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 5,
       "verified": 5,
       "added": 0,
@@ -378,8 +380,8 @@ export const recruitmentFeed = {
       "kind": "学校官网",
       "url": "https://www.njyz.net/zszp/jzgzp",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 4,
       "verified": 5,
       "added": 0,
@@ -392,8 +394,8 @@ export const recruitmentFeed = {
       "kind": "学校官网",
       "url": "https://rsc.njupt.edu.cn/587/list.htm",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 14,
       "verified": 10,
       "added": 0,
@@ -406,8 +408,8 @@ export const recruitmentFeed = {
       "kind": "学校官网",
       "url": "https://www.njou.edu.cn/5809/list.htm",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 4,
       "verified": 4,
       "added": 0,
@@ -420,8 +422,8 @@ export const recruitmentFeed = {
       "kind": "学校官网",
       "url": "https://www.niit.edu.cn/11/list.htm",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 7,
       "verified": 7,
       "added": 0,
@@ -434,8 +436,8 @@ export const recruitmentFeed = {
       "kind": "学校官网",
       "url": "https://rsc.cpu.edu.cn/4821/list.htm",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 14,
       "verified": 10,
       "added": 0,
@@ -448,8 +450,8 @@ export const recruitmentFeed = {
       "kind": "学校官网",
       "url": "https://www.jmi.edu.cn/zqzp/list.htm",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 3,
       "verified": 3,
       "added": 0,
@@ -462,8 +464,8 @@ export const recruitmentFeed = {
       "kind": "学校官网",
       "url": "https://rczp.nju.edu.cn/zrjs/zrjsgwlb/index.html",
       "status": "empty",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 0,
       "verified": 0,
       "added": 0,
@@ -476,8 +478,8 @@ export const recruitmentFeed = {
       "kind": "学校官网",
       "url": "https://www.hankaiedu.com/%E6%95%99%E5%B8%88%E6%8B%9B%E8%81%98/",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 1,
       "verified": 1,
       "added": 0,
@@ -490,8 +492,8 @@ export const recruitmentFeed = {
       "kind": "学校官网",
       "url": "https://rczp.nju.edu.cn/zrjs/zrjsgwlb/20261027/i427499.html",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 1,
       "verified": 1,
       "added": 0,
@@ -504,7 +506,7 @@ export const recruitmentFeed = {
       "kind": "学校官网",
       "url": "https://www.nischina.org/join-our-school/careers/vacancies",
       "status": "failed",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
       "lastSuccess": "2026-12-01T17:10:54+08:00",
       "discovered": 0,
       "verified": 0,
@@ -520,8 +522,8 @@ export const recruitmentFeed = {
       "kind": "学校官网",
       "url": "https://rczp.nju.edu.cn/zrjs/zrjsgwlb/20261118/i432483.html",
       "status": "ok",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
-      "lastSuccess": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "lastSuccess": "2026-12-07T16:40:43+08:00",
       "discovered": 1,
       "verified": 1,
       "added": 0,
@@ -534,7 +536,7 @@ export const recruitmentFeed = {
       "kind": "主管部门",
       "url": "https://jshrss.jiangsu.gov.cn/art/2026/4/20/art_57210_11759874.html",
       "status": "failed",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
       "lastSuccess": "2026-11-24T08:30:02+08:00",
       "discovered": 0,
       "verified": 0,
@@ -559,10 +561,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-no1-middle",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-a89aa30ba190ae44d911",
@@ -578,7 +580,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-city-rsj",
       "recordType": "notice",
       "positionTables": [
@@ -587,7 +589,7 @@ export const recruitmentFeed = {
           "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/P020261203376920984093.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-96edd9a397436478cdc6",
@@ -612,7 +614,8 @@ export const recruitmentFeed = {
           "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202612/P020261203339144850425.pdf"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-77bc81067354905f4b18",
@@ -628,7 +631,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-city-rsj",
       "recordType": "notice",
       "positionTables": [
@@ -637,7 +640,7 @@ export const recruitmentFeed = {
           "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/P020261202531143603019.xls"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-2d5d0e05ffa7418d100d",
@@ -653,7 +656,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-employer-market",
       "recordType": "notice",
       "positionTables": [
@@ -662,7 +665,7 @@ export const recruitmentFeed = {
           "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/P020261201422978337251.xls"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-ea3002517bfd4c852255",
@@ -687,7 +690,8 @@ export const recruitmentFeed = {
           "url": "https://rsj.nanjing.gov.cn/njsrlzyhshbzj/202612/P020261201421382209621.xls"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "availability": "unavailable"
     },
     {
       "id": "notice-9f1db6a12ab4bedcf3f9",
@@ -703,11 +707,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-5fd4b81375ad4d365a66",
@@ -723,7 +726,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-xuanwu-public",
       "recordType": "notice",
       "positionTables": [
@@ -732,7 +735,7 @@ export const recruitmentFeed = {
           "url": "http://www.xwzf.gov.cn/xwqrmzf/202611/P020261126603817854970.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-fb109de6a5f1caad9f36",
@@ -748,7 +751,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-jiangbei-public",
       "recordType": "notice",
       "positionTables": [
@@ -757,7 +760,7 @@ export const recruitmentFeed = {
           "url": "https://njna.nanjing.gov.cn/xwzx/tzgg/202611/P020261125526939859893.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-c2a6be1f56196abe0bea",
@@ -776,7 +779,8 @@ export const recruitmentFeed = {
       "checked": "2026-12-06",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-74b723f7cd01b8676536",
@@ -788,14 +792,15 @@ export const recruitmentFeed = {
       "url": "https://rsc.cpu.edu.cn/c9/8a/c4821a248202/page.htm",
       "published": "2026-11-24",
       "applicationStart": "",
-      "deadline": "2026-12-02",
+      "deadline": "",
       "windowVerified": false,
-      "applicationStatus": "closed",
-      "closed": true,
+      "applicationStatus": "unknown",
+      "closed": false,
       "checked": "2026-12-06",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-fbaa2832938ced948a13",
@@ -813,7 +818,7 @@ export const recruitmentFeed = {
       "deadlineTime": "12:00",
       "applicationStatus": "closed",
       "closed": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-jiangbei-public",
       "recordType": "notice",
       "positionTables": [
@@ -822,7 +827,7 @@ export const recruitmentFeed = {
           "url": "https://njna.nanjing.gov.cn/xwzx/tzgg/202611/P020261124551295485806.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-5f56bcdad772025be2e5",
@@ -839,10 +844,10 @@ export const recruitmentFeed = {
       "conditionalVacancy": true,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-nanjing-palaeontology",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-6280bb62cae9b7129138",
@@ -854,14 +859,15 @@ export const recruitmentFeed = {
       "url": "https://rsc.cpu.edu.cn/c9/1e/c4821a248094/page.htm",
       "published": "2026-11-20",
       "applicationStart": "",
-      "deadline": "2026-12-10",
+      "deadline": "",
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
       "checked": "2026-12-06",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-25af0408d90e3038b1ac",
@@ -880,7 +886,8 @@ export const recruitmentFeed = {
       "checked": "2026-12-06",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-a909b01425073bc59d06",
@@ -917,10 +924,10 @@ export const recruitmentFeed = {
       "conditionalVacancy": true,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-nju-2027-ai",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-935689f6bc1fda3440e4",
@@ -931,11 +938,11 @@ export const recruitmentFeed = {
       "requirement": "为更好地选拔优秀人才，充实人员队伍，优化人员结构，南京邮电大学现面向社会公开招聘工作人员，有关事项公告如下： 一、应聘基本条件 1.拥护党的路线、方针、政策，热爱祖国，热爱教育事业，遵纪守法，具有良好的思想政治素质。 2.有较强的事业心和责任感，有良好的职业道德，能够吃苦耐劳，具有团队合作精神，身心健康，工作细致，注重效率。 3.应聘人员须有国家认可的学历及相应学位，且与所需专业相对应；应届毕业生应于2026年8月31日前取得相应学历学位。 4.应聘人员年龄不超过35周岁，…",
       "url": "https://rsc.njupt.edu.cn/2026/1117/c587a311819/page.htm",
       "published": "2026-11-17",
-      "applicationStart": "2026-11-17",
-      "deadline": "2026-12-01",
-      "windowVerified": true,
-      "applicationStatus": "closed",
-      "closed": true,
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
       "checked": "2026-12-06",
       "sourceId": "nj-njupt",
       "recordType": "notice",
@@ -945,7 +952,8 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/6b/ce/88d405fc4ea49612d0c49151551c/54cb5135-2b75-4ad7-97d4-aabb77ce69f0.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-271e7e1d17a922a52f8d",
@@ -961,10 +969,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-luhe-public",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-1ab800328149dd3ad292",
@@ -980,10 +988,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-njou",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-9fefbd808f3a4abf410e",
@@ -995,15 +1003,15 @@ export const recruitmentFeed = {
       "url": "https://niglas.cas.cn/yjdw_164152/rczp/202611/t20261110_8307661.html",
       "published": "2026-11-10",
       "applicationStart": "",
-      "deadline": "2026-11-30",
+      "deadline": "",
       "windowVerified": false,
-      "deadlineTime": "17:00",
-      "applicationStatus": "closed",
-      "closed": true,
+      "applicationStatus": "unknown",
+      "closed": false,
       "checked": "2026-12-06",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-e468bdef73538189c55b",
@@ -1059,10 +1067,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-nanjing-palaeontology",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-8b32556ff1854c2f41d7",
@@ -1078,7 +1086,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-yuhuatai-public",
       "recordType": "notice",
       "positionTables": [
@@ -1087,7 +1095,7 @@ export const recruitmentFeed = {
           "url": "https://www.njyh.gov.cn/ywdt/wsgs/202610/P020261029395639070429.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-1c7b4e062ccd032cb8ea",
@@ -1103,10 +1111,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-nju-cs-teaching",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-f62203aae6e54aaad6b5",
@@ -1122,10 +1130,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-employer-niaot",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-e1a6b8eaa6ed1c8bdc46",
@@ -1144,7 +1152,8 @@ export const recruitmentFeed = {
       "checked": "2026-12-06",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-6fb56cb38d664632176d",
@@ -1160,7 +1169,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-yuhuatai-public",
       "recordType": "notice",
       "positionTables": [
@@ -1169,7 +1178,7 @@ export const recruitmentFeed = {
           "url": "https://www.njyh.gov.cn/ywdt/wsgs/202610/P020261019520713405522.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-e8cf730374bcf220b6e2",
@@ -1181,14 +1190,15 @@ export const recruitmentFeed = {
       "url": "https://rsc.cpu.edu.cn/bc/cd/c4821a244941/page.htm",
       "published": "2026-10-14",
       "applicationStart": "",
-      "deadline": "2026-11-20",
+      "deadline": "",
       "windowVerified": false,
-      "applicationStatus": "closed",
-      "closed": true,
+      "applicationStatus": "unknown",
+      "closed": false,
       "checked": "2026-12-06",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-f1fbfde2e96a9689e20e",
@@ -1205,11 +1215,10 @@ export const recruitmentFeed = {
       "conditionalVacancy": true,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-af01755ad18d18ea2d77",
@@ -1225,7 +1234,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-yuhuatai-public",
       "recordType": "notice",
       "positionTables": [
@@ -1234,7 +1243,7 @@ export const recruitmentFeed = {
           "url": "https://www.njyh.gov.cn/ywdt/wsgs/202610/P020261010632685690886.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-ca27d18be8b19b327432",
@@ -1251,7 +1260,7 @@ export const recruitmentFeed = {
       "conditionalVacancy": true,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-employer-wjw",
       "recordType": "notice",
       "positionTables": [
@@ -1260,7 +1269,7 @@ export const recruitmentFeed = {
           "url": "https://wjw.nanjing.gov.cn/njswshjhsywyh/202610/P020261008563940835335.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-4661181fef558f5ebf65",
@@ -1276,11 +1285,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-2f21ca8a11ca44be611d",
@@ -1299,7 +1307,8 @@ export const recruitmentFeed = {
       "checked": "2026-12-06",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-ed657723252233a7d87c",
@@ -1318,7 +1327,8 @@ export const recruitmentFeed = {
       "checked": "2026-12-06",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-c5ded37c72660dcaf30e",
@@ -1337,7 +1347,8 @@ export const recruitmentFeed = {
       "checked": "2026-12-06",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-19304571a99999807b0b",
@@ -1353,7 +1364,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-qinhuai-public",
       "recordType": "notice",
       "positionTables": [
@@ -1362,7 +1373,7 @@ export const recruitmentFeed = {
           "url": "http://www.njqh.gov.cn/qhqrmzf/202609/P020260901498837279209.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-86fd6bb6cd8918427335",
@@ -1378,10 +1389,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-employer-niaot",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-20156c9670f247c6e621",
@@ -1398,7 +1409,7 @@ export const recruitmentFeed = {
       "conditionalVacancy": true,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-city-health",
       "recordType": "notice",
       "positionTables": [
@@ -1407,7 +1418,7 @@ export const recruitmentFeed = {
           "url": "https://wjw.nanjing.gov.cn/njswshjhsywyh/202608/P020260820572770963754.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-952fa360f2187b7fefc7",
@@ -1423,11 +1434,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-b6ce1a6a786454df0f58",
@@ -1443,11 +1453,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-50d274cb20111cbbda07",
@@ -1463,10 +1472,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-chengdu-mountain",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-3ff9fd0489937b010183",
@@ -1484,7 +1493,7 @@ export const recruitmentFeed = {
       "deadlineTime": "16:00",
       "applicationStatus": "closed",
       "closed": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-city-health",
       "recordType": "notice",
       "positionTables": [
@@ -1493,7 +1502,7 @@ export const recruitmentFeed = {
           "url": "https://wjw.nanjing.gov.cn/njswshjhsywyh/202608/P020260812603104955141.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-906b4dbf0024ee293cff",
@@ -1504,11 +1513,11 @@ export const recruitmentFeed = {
       "requirement": "为更好地选拔优秀人才，充实人员队伍，优化人员结构，南京邮电大学现面向社会公开招聘工作人员，有关事项公告如下： 一、应聘基本条件 1.拥护党的路线、方针、政策，热爱祖国，热爱教育事业，遵纪守法，具有良好的思想政治素质。 2.有较强的事业心和责任感，有良好的职业道德，能够吃苦耐劳，具有团队合作精神，身心健康，工作细致，注重效率。 3.应聘人员须有国家认可的学历及相应学位，且与所需专业相对应；应届毕业生应于2026年8月31日前取得相应学历学位。 4.应聘人员年龄不超过35周岁，…",
       "url": "https://rsc.njupt.edu.cn/2026/0811/c587a307025/page.htm",
       "published": "2026-08-11",
-      "applicationStart": "2026-08-11",
-      "deadline": "2026-08-25",
-      "windowVerified": true,
-      "applicationStatus": "closed",
-      "closed": true,
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
       "checked": "2026-12-06",
       "sourceId": "nj-njupt",
       "recordType": "notice",
@@ -1518,7 +1527,8 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/6c/4c/ad466e61405a8c7fefc37d75b847/22d85dd5-d3f1-4d89-a520-61ca8e44234e.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-53cf888e1a9c26e06749",
@@ -1534,7 +1544,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-jiangning-public",
       "recordType": "notice",
       "positionTables": [
@@ -1543,7 +1553,7 @@ export const recruitmentFeed = {
           "url": "http://www.jiangning.gov.cn/xwzx/tzgg/weijijutongzhigonggao/202607/P020260730618786201997.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-078d701632c6c580e2dd",
@@ -1559,10 +1569,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-nanjing-palaeontology",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-9172f8d7531be825674d",
@@ -1578,10 +1588,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-nanjing-palaeontology",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-95a42ddffb1263d2dd9a",
@@ -1600,7 +1610,8 @@ export const recruitmentFeed = {
       "checked": "2026-12-06",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-f0561fb26bbb7e6eba51",
@@ -1611,11 +1622,11 @@ export const recruitmentFeed = {
       "requirement": "为更好地选拔优秀人才，充实人员队伍，优化人员结构，南京邮电大学现面向社会公开招聘工作人员，有关事项公告如下： 一、应聘基本条件 1.拥护党的路线、方针、政策，热爱祖国，热爱教育事业，遵纪守法，具有良好的思想政治素质。 2.有较强的事业心和责任感，有良好的职业道德，能够吃苦耐劳，具有团队合作精神，身心健康，工作细致，注重效率。 3.应聘人员须有国家认可的学历及相应学位，且与所需专业相对应；应届毕业生应于2026年8月31日前取得相应学历学位。 4.应聘人员年龄不超过30周岁，…",
       "url": "https://rsc.njupt.edu.cn/2026/0720/c587a306665/page.htm",
       "published": "2026-07-20",
-      "applicationStart": "2026-07-20",
-      "deadline": "2026-08-03",
-      "windowVerified": true,
-      "applicationStatus": "closed",
-      "closed": true,
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
       "checked": "2026-12-06",
       "sourceId": "nj-njupt",
       "recordType": "notice",
@@ -1625,7 +1636,8 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/ea/92/636570434fe6b97c3a0dbc086255/52912b0f-1029-4998-983b-b9d25c133816.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-edd0809ac4ed851202e3",
@@ -1641,7 +1653,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-luhe-public",
       "recordType": "notice",
       "positionTables": [
@@ -1650,7 +1662,7 @@ export const recruitmentFeed = {
           "url": "http://www.njlh.gov.cn/lhqrmzf/202607/P020260720634634353064.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-8b36e4a3ef7712aca1e6",
@@ -1666,7 +1678,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-luhe-public",
       "recordType": "notice",
       "positionTables": [
@@ -1675,7 +1687,7 @@ export const recruitmentFeed = {
           "url": "http://www.njlh.gov.cn/lhqrmzf/202607/P020260720634309427120.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-ed93370bab035662f7f7",
@@ -1700,7 +1712,8 @@ export const recruitmentFeed = {
           "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202607/P020260701553645097373.pdf"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-3929d20fe194848aa6d9",
@@ -1731,7 +1744,7 @@ export const recruitmentFeed = {
       "url": "https://job-boards.greenhouse.io/genscript/jobs/5167986007",
       "requirement": "• Define and champion the digital experience vision and roadmap for the organization. • Oversee the delivery of exceptional digital experiences across all platforms and channels. • Lead cross-functional teams (UI/UE, Frontend, Digital Prod…",
       "published": "2026-06-18",
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "recordType": "notice",
       "sourceId": "nj-genscript-board",
       "activeListing": true,
@@ -1740,7 +1753,7 @@ export const recruitmentFeed = {
       "deadline": "",
       "closed": false,
       "applicationStatus": "unknown",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-11489083b1ad9379af50",
@@ -1751,7 +1764,7 @@ export const recruitmentFeed = {
       "url": "https://job-boards.greenhouse.io/genscript/jobs/5167928007",
       "requirement": "• Work with cross-functional teams on marketing briefs and in-depth customer understanding to transform business needs into marketing campaigns. • Provide insight-driven and targeted creative strategy and campaign planning, including targe…",
       "published": "2026-06-18",
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "recordType": "notice",
       "sourceId": "nj-genscript-board",
       "activeListing": true,
@@ -1760,7 +1773,7 @@ export const recruitmentFeed = {
       "deadline": "",
       "closed": false,
       "applicationStatus": "unknown",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-f44a7a48f6e8176d9d85",
@@ -1785,7 +1798,8 @@ export const recruitmentFeed = {
           "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202606/P020260616569513109574.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-2692e42689ef72ac4ff6",
@@ -1801,11 +1815,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-ca6f2f774f441123e6e3",
@@ -1821,7 +1834,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-employer-niaot",
       "recordType": "notice",
       "positionTables": [
@@ -1830,7 +1843,7 @@ export const recruitmentFeed = {
           "url": "https://niaot.cas.cn/xwzx/tzgg_185187/202606/P020260609615363028997.docx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-e8dc8c04f5d9381c442d",
@@ -1846,7 +1859,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-niit",
       "recordType": "notice",
       "positionTables": [
@@ -1855,7 +1868,7 @@ export const recruitmentFeed = {
           "url": "https://www.niit.edu.cn/_upload/article/files/b7/8c/7334cfea42adb0d3a1b3181738a9/98ebf3a8-5627-4323-8088-a0c24eb6fd28.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-4e7a75644ce9faf0133f",
@@ -1880,7 +1893,8 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/8d/e5/ebf9a251402f96fed035a05c2867/ba8981d2-6cd7-422d-92ae-5216b7593ede.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-948fad67ac8990dda20a",
@@ -1940,7 +1954,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-lishui-public",
       "recordType": "notice",
       "positionTables": [
@@ -1949,7 +1963,7 @@ export const recruitmentFeed = {
           "url": "http://www.njls.gov.cn/lsqrmzf/202605/P020260525402688259118.xls"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-a2bd9b6e23645cbcd63d",
@@ -1960,12 +1974,12 @@ export const recruitmentFeed = {
       "requirement": "为更好地选拔优秀人才，充实人员队伍，优化人员结构，南京邮电大学现面向社会公开招聘工作人员，有关事项公告如下： 一、应聘基本条件 1.拥护党的路线、方针、政策，热爱祖国，热爱教育事业，遵纪守法，具有良好的思想政治素质。 2.有较强的事业心和责任感，有良好的职业道德，能够吃苦耐劳，具有团队合作精神，身心健康，工作细致，注重效率。 3.应聘人员须有国家认可的学历及相应学位，且与所需专业相对应；应届毕业生应于2026年8月31日前取得相应学历学位。 4.应聘人员年龄不超过30周岁，…",
       "url": "https://rsc.njupt.edu.cn/2026/0520/c587a302314/page.htm",
       "published": "2026-05-20",
-      "applicationStart": "",
-      "deadline": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "closed": false,
-      "checked": "2026-12-05",
+      "applicationStart": "2026-05-20",
+      "deadline": "2026-06-03",
+      "windowVerified": true,
+      "applicationStatus": "closed",
+      "closed": true,
+      "checked": "2026-12-07",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -1974,8 +1988,7 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/dc/1d/ae1ceb28460d814809a3f26cf864/729d358a-a96b-4bc4-8601-5c5eeb665585.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-e8413267b03b34221ba8",
@@ -1994,7 +2007,8 @@ export const recruitmentFeed = {
       "checked": "2026-12-06",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-e29fcfe7991a96c12cdb",
@@ -2010,10 +2024,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-employer-niaot",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-3264a775b0adbf15d0a2",
@@ -2029,7 +2043,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-lishui-public",
       "recordType": "notice",
       "positionTables": [
@@ -2038,7 +2052,7 @@ export const recruitmentFeed = {
           "url": "http://www.njls.gov.cn/lsqrmzf/202605/P020260508386254961904.xls"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-562eb29eecd790c879b6",
@@ -2063,7 +2077,7 @@ export const recruitmentFeed = {
           "url": "https://jshrss.jiangsu.gov.cn/module/download/downfile.jsp?classid=0&filename=807f2a5c318144f686f141d9d51dcd81.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
       "availability": "unavailable"
     },
     {
@@ -2075,12 +2089,12 @@ export const recruitmentFeed = {
       "requirement": "为更好地选拔优秀人才，充实人员队伍，优化人员结构，南京邮电大学现面向社会公开招聘工作人员，有关事项公告如下： 一、应聘基本条件 1.拥护党的路线、方针、政策，热爱祖国，热爱教育事业，遵纪守法，具有良好的思想政治素质。 2.有较强的事业心和责任感，有良好的职业道德，能够吃苦耐劳，具有团队合作精神，身心健康，工作细致，注重效率。 3.应聘人员须有国家认可的学历及相应学位，且与所需专业相对应；应届毕业生应于2026年8月31日前取得相应学历学位。 4.应聘人员年龄不超过35周岁，…",
       "url": "https://rsc.njupt.edu.cn/2026/0414/c587a299968/page.htm",
       "published": "2026-04-14",
-      "applicationStart": "",
-      "deadline": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "closed": false,
-      "checked": "2026-12-05",
+      "applicationStart": "2026-04-14",
+      "deadline": "2026-04-28",
+      "windowVerified": true,
+      "applicationStatus": "closed",
+      "closed": true,
+      "checked": "2026-12-07",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -2089,8 +2103,7 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/e5/12/258bbf7441a88e12a0767db5b0bc/5f479fc4-3a24-4155-b8b5-e9d30957a72a.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-5f467abbf5d909620e88",
@@ -2106,10 +2119,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-chengdu-mountain",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-9a580b38c70f570e9eb9",
@@ -2125,7 +2138,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-lishui-public",
       "recordType": "notice",
       "positionTables": [
@@ -2134,7 +2147,7 @@ export const recruitmentFeed = {
           "url": "http://www.njls.gov.cn/lsqrmzf/202604/P020260401577926580848.xls"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-1a39b28a871e52776ee3",
@@ -2151,7 +2164,7 @@ export const recruitmentFeed = {
       "conditionalVacancy": true,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-jiangning-public",
       "recordType": "notice",
       "positionTables": [
@@ -2160,7 +2173,7 @@ export const recruitmentFeed = {
           "url": "http://www.jiangning.gov.cn/xwzx/tzgg/weijijutongzhigonggao/202606/P020260625593020928465.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-dfea94e20a9e1ee4d096",
@@ -2176,7 +2189,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-lishui-public",
       "recordType": "notice",
       "positionTables": [
@@ -2185,7 +2198,7 @@ export const recruitmentFeed = {
           "url": "http://www.njls.gov.cn/lsqrmzf/202603/P020260319616426649904.xls"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-21a73f8d6b13342872f0",
@@ -2261,10 +2274,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-njou",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-f91a4a962909cef6d41d",
@@ -2280,11 +2293,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-2e599617a3c9d97c1ebf",
@@ -2300,11 +2312,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-d02924ace81c8ffc8deb",
@@ -2320,10 +2331,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-employer-anpe",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-57d4118bc5707d9b74e3",
@@ -2339,10 +2350,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-employer-anpe",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-a6217e692cf3778c98da",
@@ -2358,10 +2369,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-employer-anpe",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-d4eb991ef14f4bd64956",
@@ -2377,10 +2388,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-employer-anpe",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-2afb108b91f3bd188f9b",
@@ -2396,10 +2407,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-employer-anpe",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-b62c2f0c44fd97938b57",
@@ -2415,10 +2426,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-chengdu-mountain",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-63ab5a21c0d8e4393d0e",
@@ -2434,10 +2445,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-chengdu-mountain",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-36904719b62f709283a3",
@@ -2456,7 +2467,8 @@ export const recruitmentFeed = {
       "checked": "2026-12-06",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-bb9794b252649cbd7213",
@@ -2467,12 +2479,12 @@ export const recruitmentFeed = {
       "requirement": "为更好地选拔优秀人才，充实人员队伍，优化人员结构，南京邮电大学现面向社会公开招聘工作人员，有关事项公告如下： 一、应聘基本条件 1.拥护党的路线、方针、政策，热爱祖国，热爱教育事业，遵纪守法，具有良好的思想政治素质。 2.有较强的事业心和责任感，有良好的职业道德，能够吃苦耐劳，具有团队合作精神，身心健康，工作细致，注重效率。 3.应聘人员须有国家认可的学历及相应学位，且与所需专业相对应；应届毕业生应于2025年12月31日前取得相应学历学位。 4.应聘人员年龄不超过35周岁…",
       "url": "https://rsc.njupt.edu.cn/2026/0123/c587a296751/page.htm",
       "published": "2026-01-23",
-      "applicationStart": "",
-      "deadline": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "closed": false,
-      "checked": "2026-12-05",
+      "applicationStart": "2026-01-23",
+      "deadline": "2026-02-28",
+      "windowVerified": true,
+      "applicationStatus": "closed",
+      "closed": true,
+      "checked": "2026-12-07",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -2481,8 +2493,7 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/81/e0/c107257b44df845ede3bc8be504b/41a21108-97a4-4e32-9abd-e707b1ebee49.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-40ed3ab10b431c8727dc",
@@ -2498,7 +2509,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-lishui-public",
       "recordType": "notice",
       "positionTables": [
@@ -2507,7 +2518,7 @@ export const recruitmentFeed = {
           "url": "http://www.njls.gov.cn/lsqrmzf/202601/P020260123600035917703.xls"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-405e24bfd12770c3f4fd",
@@ -2518,12 +2529,12 @@ export const recruitmentFeed = {
       "requirement": "为更好地选拔优秀人才，充实人员队伍，优化人员结构，南京邮电大学现面向社会公开招聘工作人员，有关事项公告如下： 一、应聘基本条件 1.拥护党的路线、方针、政策，热爱祖国，热爱教育事业，遵纪守法，具有良好的思想政治素质。 2.有较强的事业心和责任感，有良好的职业道德，能够吃苦耐劳，具有团队合作精神，身心健康，工作细致，注重效率。 3.应聘人员须有国家认可的学历及相应学位，且与所需专业相对应；应届毕业生应于2025年8月31日前取得相应学历学位。 4.应聘人员年龄不超过35周岁，…",
       "url": "https://rsc.njupt.edu.cn/2026/0109/c587a296177/page.htm",
       "published": "2026-01-09",
-      "applicationStart": "",
-      "deadline": "",
-      "windowVerified": false,
-      "applicationStatus": "unknown",
-      "closed": false,
-      "checked": "2026-12-05",
+      "applicationStart": "2026-01-09",
+      "deadline": "2026-01-18",
+      "windowVerified": true,
+      "applicationStatus": "closed",
+      "closed": true,
+      "checked": "2026-12-07",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -2532,8 +2543,7 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/26/cd/2e15455d4f0291e625a17fb03cf8/85cdea26-4d91-47aa-82bb-63045b8b2f63.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-bb7713c77d607bf60ef4",
@@ -2562,7 +2572,8 @@ export const recruitmentFeed = {
           "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109644041960868.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-83c72cc7f6217cefb00b",
@@ -2591,7 +2602,8 @@ export const recruitmentFeed = {
           "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109644715435483.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-159ee56670c16533b88b",
@@ -2620,7 +2632,8 @@ export const recruitmentFeed = {
           "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109588491378417.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-16b7e74e13dc03620ec8",
@@ -2636,7 +2649,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "nj-city-edu",
       "recordType": "notice",
       "positionTables": [
@@ -2649,8 +2662,7 @@ export const recruitmentFeed = {
           "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109557637646875.pdf"
         }
       ],
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-b99d36a45e8c3516229f",
@@ -2666,7 +2678,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "nj-city-edu",
       "recordType": "notice",
       "positionTables": [
@@ -2679,8 +2691,7 @@ export const recruitmentFeed = {
           "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109535441297760.xls"
         }
       ],
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-788b26cd97dec79c612a",
@@ -2696,7 +2707,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "nj-city-edu",
       "recordType": "notice",
       "positionTables": [
@@ -2705,8 +2716,7 @@ export const recruitmentFeed = {
           "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109503640076274.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-cb6f5b54a09056815ed5",
@@ -2722,7 +2732,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "nj-city-edu",
       "recordType": "notice",
       "positionTables": [
@@ -2731,8 +2741,7 @@ export const recruitmentFeed = {
           "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109491729165572.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-3372ac933dcc75285608",
@@ -2748,7 +2757,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "nj-city-edu",
       "recordType": "notice",
       "positionTables": [
@@ -2757,8 +2766,7 @@ export const recruitmentFeed = {
           "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260109397263929481.xls"
         }
       ],
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-167647c8592bbccbfa38",
@@ -2774,7 +2782,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-city-edu",
       "recordType": "notice",
       "positionTables": [
@@ -2783,7 +2791,7 @@ export const recruitmentFeed = {
           "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260108561341527768.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-09b698b36169701305f5",
@@ -2799,7 +2807,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "nj-city-edu",
       "recordType": "notice",
       "positionTables": [
@@ -2812,8 +2820,7 @@ export const recruitmentFeed = {
           "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260108624579190924.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-3169f6eaf20e54abab1f",
@@ -2829,7 +2836,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-city-edu",
       "recordType": "notice",
       "positionTables": [
@@ -2842,7 +2849,7 @@ export const recruitmentFeed = {
           "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202601/P020260108363988168520.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-bfe9bdffe8ab311e4f54",
@@ -2858,11 +2865,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-81c0e3263889ed88e947",
@@ -2878,7 +2884,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-employer-bus",
       "recordType": "notice",
       "positionTables": [
@@ -2887,7 +2893,7 @@ export const recruitmentFeed = {
           "url": "https://www.njgongjiao.com/uploads/file/20251210/6390099936167405966644875.docx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-70610291c34fbc0156c0",
@@ -2903,10 +2909,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-njou",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-e4e8e0f13f86db6be7f8",
@@ -2922,7 +2928,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-city-edu",
       "recordType": "notice",
       "positionTables": [
@@ -2931,7 +2937,7 @@ export const recruitmentFeed = {
           "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202511/P020251121400266365039.pdf"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-db33e920798c036610c0",
@@ -2967,11 +2973,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-ae4b66c954577bd55f95",
@@ -3008,10 +3013,10 @@ export const recruitmentFeed = {
       "deadlineTime": "17:00",
       "applicationStatus": "closed",
       "closed": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-employer-bus",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-23a855527a494b092669",
@@ -3027,10 +3032,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-nfls",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-764121832909a11ab394",
@@ -3041,7 +3046,7 @@ export const recruitmentFeed = {
       "url": "https://job-boards.greenhouse.io/genscript/jobs/4800713007",
       "requirement": "Unleash Your Potential with Gen-X at GenScript! GenScript Biotech, a global leader in life sciences services and products, is proud to present the Gen-X Program. We are on the lookout for brilliant minds in life sciences to join our dynami…",
       "published": "2025-07-27",
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "recordType": "notice",
       "sourceId": "nj-genscript-board",
       "activeListing": true,
@@ -3050,7 +3055,7 @@ export const recruitmentFeed = {
       "deadline": "",
       "closed": false,
       "applicationStatus": "unknown",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-2e456d4f9e9f23205b56",
@@ -3066,10 +3071,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-08247808844fba5914b2",
@@ -3085,11 +3090,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-7cde5c7b415d6f6c736d",
@@ -3145,10 +3149,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-dced1402d78998f83cf9",
@@ -3164,10 +3168,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-df008325923057fcd368",
@@ -3183,7 +3187,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -3192,7 +3196,7 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/e0/85/9c5da35244c082d4b17bf9c84a74/af750642-5c16-4703-9b82-33819c4c8cfd.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-76a91de99b244257ae05",
@@ -3208,7 +3212,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-city-edu",
       "recordType": "notice",
       "positionTables": [
@@ -3217,7 +3221,7 @@ export const recruitmentFeed = {
           "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202505/P020250526584349420543.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-34b0f8a10357a94720aa",
@@ -3233,10 +3237,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-niit",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-e7e0dad8a1fa56612b72",
@@ -3252,10 +3256,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-njou",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-7bfbc0b467b35ceb0185",
@@ -3271,10 +3275,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-cpu",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-61f41f4fc1a1e1d2be75",
@@ -3350,10 +3354,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-jmi",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-a85b6bc62f02888f4b77",
@@ -3369,7 +3373,7 @@ export const recruitmentFeed = {
       "windowVerified": true,
       "applicationStatus": "closed",
       "closed": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -3378,7 +3382,7 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/43/1b/ac68f9fc4009927e2eb392d94920/812f9129-f89b-42fc-b16c-dc64d7ff0b83.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-0227c845e85147121031",
@@ -3394,10 +3398,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-nfls",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-251c5e6d0c10008a9d39",
@@ -3413,10 +3417,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-chengdu-mountain",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-5a0fc31f9bd26d017c7a",
@@ -3432,10 +3436,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-nfls",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-ae83367d4f7b80d5e4dd",
@@ -3451,10 +3455,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-bcfc23bc85f7297e70d0",
@@ -3470,10 +3474,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-employer-niaot",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-a16d247f363cc66de71f",
@@ -3489,10 +3493,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-4d0ffa62bcefa0bf1cc7",
@@ -3508,10 +3512,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-46a11768090a3c12cbf8",
@@ -3527,7 +3531,7 @@ export const recruitmentFeed = {
       "windowVerified": true,
       "applicationStatus": "closed",
       "closed": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -3536,7 +3540,7 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/99/70/a6c4b3994013ba09c401c4e8ccbf/82d92b04-efca-4717-8cc5-815c963bbd3c.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-fbfe296a6cd6a32d4ade",
@@ -3552,10 +3556,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-nfls",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-37bfef973b327673b397",
@@ -3571,10 +3575,10 @@ export const recruitmentFeed = {
       "windowVerified": true,
       "applicationStatus": "closed",
       "closed": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-no1-middle",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-a798edcdb7823c2867d9",
@@ -3590,7 +3594,7 @@ export const recruitmentFeed = {
       "windowVerified": true,
       "applicationStatus": "closed",
       "closed": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -3599,7 +3603,7 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/64/22/7c6dabd54834b79dc774e48cca7d/603186a7-af73-4e01-affa-1901a472ea98.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-ce63a2095ab64fd15001",
@@ -3615,10 +3619,10 @@ export const recruitmentFeed = {
       "windowVerified": true,
       "applicationStatus": "closed",
       "closed": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-no1-middle",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-a4d86797f7e95a3eda0a",
@@ -3634,10 +3638,10 @@ export const recruitmentFeed = {
       "windowVerified": true,
       "applicationStatus": "closed",
       "closed": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-no1-middle",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-813b0f62a66728047863",
@@ -3653,10 +3657,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-5be2b19a670ff10a48b3",
@@ -3672,10 +3676,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-nfls",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-f20ea9e92e49ff01917f",
@@ -3691,10 +3695,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-51f69b502274cd53227f",
@@ -3710,10 +3714,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-bank-of-china",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-559fd768320dcba09b0e",
@@ -3729,7 +3733,7 @@ export const recruitmentFeed = {
       "windowVerified": true,
       "applicationStatus": "closed",
       "closed": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -3738,7 +3742,7 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/d6/68/f9be46c749cd9abe1cd5cdcdac81/38e6e847-5a7e-4b0a-9a87-b7c220bf6dc5.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-5e5435c5dd0d3e831925",
@@ -3754,7 +3758,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-njupt",
       "recordType": "notice",
       "positionTables": [
@@ -3763,7 +3767,7 @@ export const recruitmentFeed = {
           "url": "https://rsc.njupt.edu.cn/_upload/article/files/e7/38/23cad9d84f208674a35ab04a7fca/04c8dc52-0925-4650-ada3-9fe2a3597463.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-4774b47b4a71be0f4086",
@@ -3779,10 +3783,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-niit",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-67321fc20a1c619f2e7c",
@@ -3798,11 +3802,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-bdc5de6dfd030cd32851",
@@ -3819,7 +3822,7 @@ export const recruitmentFeed = {
       "conditionalVacancy": true,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-jmi",
       "recordType": "notice",
       "positionTables": [
@@ -3828,7 +3831,7 @@ export const recruitmentFeed = {
           "url": "https://www.jmi.edu.cn/_upload/article/files/33/30/c5b073c545f4a844724eebd36af7/9e68a1d0-32d7-4c68-b6cf-5d77131ca23f.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-46b6fe7435d68ed0d60e",
@@ -3844,10 +3847,10 @@ export const recruitmentFeed = {
       "windowVerified": true,
       "applicationStatus": "closed",
       "closed": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-no1-middle",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-29b804fd040c72637782",
@@ -3863,10 +3866,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-nanjing-palaeontology",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-62d2aba2f4dec3d6e408",
@@ -3882,10 +3885,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-niit",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-688a5020e895e349658e",
@@ -3901,11 +3904,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-7b463927b2a5eb9ebd3c",
@@ -3921,7 +3923,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-jmi",
       "recordType": "notice",
       "positionTables": [
@@ -3930,7 +3932,7 @@ export const recruitmentFeed = {
           "url": "https://www.jmi.edu.cn/_upload/article/files/3f/97/ca71683d4be9a3fdb7f01d924d2c/5a2bacba-e8de-4914-8a37-a5a38c2f1c63.xlsx"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-1deaa37979410cd1491c",
@@ -3946,11 +3948,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-47b7795e45fbb074a4fc",
@@ -3966,10 +3967,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-7eb620f542101c8d35ea",
@@ -3988,7 +3989,8 @@ export const recruitmentFeed = {
       "checked": "2026-12-06",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-0fd65162452d3428a1db",
@@ -4004,10 +4006,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-niit",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-258e56bf0766c07307d4",
@@ -4023,10 +4025,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-7ae2a7b981c54bf16c3e",
@@ -4042,10 +4044,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-e480e64ed5d0109adc0b",
@@ -4061,10 +4063,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-nanjing-palaeontology",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-50425689dd04abef4fc1",
@@ -4080,10 +4082,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-niit",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-0dc293aef75c92a9e728",
@@ -4099,10 +4101,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-b48a4d3aecf467102b9b",
@@ -4118,10 +4120,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-niit",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-1c7cda3b781436e524de",
@@ -4137,10 +4139,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-nanjing-lakes",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-73eaa843e0683a34cbdc",
@@ -4156,10 +4158,29 @@ export const recruitmentFeed = {
       "windowVerified": true,
       "applicationStatus": "closed",
       "closed": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-employer-bus",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
+    },
+    {
+      "id": "notice-3e2b4668561d1b6e810a",
+      "title": "2026-12-07 中建国际2027届“筑世者”校园招聘",
+      "employer": "",
+      "city": "",
+      "roleIds": [],
+      "requirement": ">> >> >>",
+      "url": "https://yan.sicau.edu.cn/info/1038/20979.htm",
+      "published": "",
+      "applicationStart": "",
+      "deadline": "",
+      "windowVerified": false,
+      "applicationStatus": "unknown",
+      "closed": false,
+      "checked": "2026-12-07",
+      "sourceId": "general-sicau-employment",
+      "recordType": "notice",
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-98ebbc92719898de52e8",
@@ -4178,7 +4199,8 @@ export const recruitmentFeed = {
       "checked": "2026-12-06",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-ed519be53cedf8a85fc2",
@@ -4197,7 +4219,8 @@ export const recruitmentFeed = {
       "checked": "2026-12-06",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-98483d3c588fbb7bfc7f",
@@ -4216,7 +4239,8 @@ export const recruitmentFeed = {
       "checked": "2026-12-06",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-786d62c80ccecc9e2eba",
@@ -4235,7 +4259,8 @@ export const recruitmentFeed = {
       "checked": "2026-12-06",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-4a2235561f4f8d28ec9b",
@@ -4254,7 +4279,8 @@ export const recruitmentFeed = {
       "checked": "2026-12-06",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-3c83a3f953c078c414a1",
@@ -4279,7 +4305,8 @@ export const recruitmentFeed = {
           "url": "https://yan.sicau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1553038503&wbfileid=5DE3BAB039651C2F65E253842E312B8C"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-9fb82c823d3681b08108",
@@ -4295,11 +4322,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-3dad6277036440188251",
@@ -4315,11 +4341,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-84a9f8f79420a8e4e99e",
@@ -4335,11 +4360,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-ac209b5706f86d9f7d77",
@@ -4355,11 +4379,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-f5ef9412819687cdb20f",
@@ -4375,11 +4398,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-66ec9cf67b5fbb86c000",
@@ -4395,7 +4417,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-05",
+      "checked": "2026-12-07",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
       "positionTables": [
@@ -4404,8 +4426,7 @@ export const recruitmentFeed = {
           "url": "https://yan.sicau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1553038503&wbfileid=01E64E4C66987D1531B71C247B71B122"
         }
       ],
-      "lastAttempt": "2026-12-05T16:08:05+08:00",
-      "availability": "stale"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-241c995b3b5cadd48338",
@@ -4424,7 +4445,8 @@ export const recruitmentFeed = {
       "checked": "2026-12-06",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "availability": "stale"
     },
     {
       "id": "notice-965027fc510596fa125f",
@@ -4440,7 +4462,7 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
       "positionTables": [
@@ -4449,7 +4471,7 @@ export const recruitmentFeed = {
           "url": "https://yan.sicau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1553038503&wbfileid=88A55BB80AC8B02EA3CC10D669738A7E"
         }
       ],
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-631fc941c323486e70b3",
@@ -4465,10 +4487,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-8d42351ac74384d23a10",
@@ -4484,10 +4506,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "general-sicau-employment",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-9543f6695e5d3c2c2409",
@@ -4506,7 +4528,7 @@ export const recruitmentFeed = {
       "checked": "2026-12-01",
       "sourceId": "nj-nis-2027-design",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00",
+      "lastAttempt": "2026-12-07T16:40:43+08:00",
       "availability": "stale"
     },
     {
@@ -4525,10 +4547,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-market-hecingp-social",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-03f0d31c612df39b1d5f",
@@ -4546,10 +4568,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-market-hecingp-social",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-ab718c960fed4a03959e",
@@ -4565,10 +4587,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-market-hecingp-social",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-2009dcc0649b596980ed",
@@ -4584,10 +4606,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-market-hecingp-social",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-9c3efcef7c411f980271",
@@ -4603,10 +4625,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-market-hecingp-social",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-5d53303a6c3db5c65697",
@@ -4624,10 +4646,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-market-hecingp-social",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-858b42f346174b618e6c",
@@ -4643,10 +4665,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-market-hecingp-social",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-a2eca5d3d40ffce26608",
@@ -4662,10 +4684,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-market-hecingp-social",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-46f17f204c158d6c43fc",
@@ -4681,10 +4703,10 @@ export const recruitmentFeed = {
       "windowVerified": false,
       "applicationStatus": "unknown",
       "closed": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "sourceId": "nj-hankai-page",
       "recordType": "notice",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     },
     {
       "id": "notice-6ed5216710fb607213c9",
@@ -5095,7 +5117,7 @@ export const recruitmentFeed = {
       "url": "https://jobs.lever.co/cargo-partner/7f1dd88d-f699-4486-aa9b-ecf7072917ef",
       "requirement": "1.To achieve sales target and independently deal with task in Food and Beverage vertical 2.To develop new customers 3.To maintain existing customers, establish and improve customer information 4.To be responsible for account receivable of …",
       "published": "",
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "recordType": "notice",
       "sourceId": "nj-cargo-partner-board",
       "activeListing": true,
@@ -5104,7 +5126,7 @@ export const recruitmentFeed = {
       "deadline": "",
       "closed": false,
       "applicationStatus": "unknown",
-      "lastAttempt": "2026-12-06T15:53:26+08:00"
+      "lastAttempt": "2026-12-07T16:40:43+08:00"
     }
   ]
 };
